@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quantum foundations map</title>
+<meta name="claude:search" content="An interactive radial research map of the mathematical foundations of quantum information: complex numbers, Hilbert spaces, distances between states, measurement, entanglement, channels, entropy and reconstructions. Each node is a theorem, partial result, open question or contested claim, marked by status, with what it does not say and its sources. Search, filter by status or paper, and follow a trail of opened nodes, like a frontier map or knowledge tree.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111315);--ink:light-dark(#15171a,#e9eaec);--mut:light-dark(#5b5f66,#a2a7ae);--rule:light-dark(#e1e3e6,#2c2f34);--soft:light-dark(#f4f5f6,#1a1d21);--acc:light-dark(#0d7680,#5cc0c8);--lk:light-dark(#c3c7cc,#3b3f45)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1400px;margin:0 auto}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(26px,3vw,34px);margin-bottom:6px}
+header p{max-width:68ch;margin:14px 0 0;font-size:17px}
+.kick{color:var(--mut);font-size:14px;margin:0 0 10px}
+.stats{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;margin-top:14px;color:var(--mut);font-size:14px}
+.stats b{color:var(--ink);font-weight:600}
+main{display:grid;grid-template-columns:270px minmax(0,1fr);border-block:1px solid var(--rule)}
+aside{padding:20px 18px;border-right:1px solid var(--rule);font-size:14px}
+aside label,aside h3{display:block;font:600 14px/1.3 Inter,sans-serif;margin:18px 0 8px}
+aside label:first-child{margin-top:0}
+input,select{width:100%;font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:6px;padding:10px 12px;min-height:44px}
+input:focus-visible,select:focus-visible,button:focus-visible,.n:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.legend{list-style:none;margin:0;padding:0}
+.legend button{display:grid;grid-template-columns:18px 1fr;gap:2px 8px;width:100%;text-align:left;background:none;border:0;color:inherit;font:inherit;padding:6px 4px;border-radius:6px;cursor:pointer;min-height:44px}
+.legend button:hover{background:var(--soft)}
+.legend button.off{opacity:.38}
+.legend b{font-weight:600}.legend b span{color:var(--mut);font-weight:400;margin-left:4px}
+.legend small{grid-column:2;color:var(--mut);font-size:13px;line-height:1.35}
+.note{color:var(--mut);font-size:13px;margin:8px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:13px Inter,sans-serif;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:99px;padding:4px 10px;cursor:pointer;min-height:32px}
+.chip:hover{border-color:var(--acc)}
+.mapw{position:relative;height:clamp(560px,86vh,920px);background:var(--bg)}
+svg#map{width:100%;height:100%;display:block;touch-action:none;cursor:grab;user-select:none}
+svg#map.drag{cursor:grabbing}
+.lk{fill:none;stroke:var(--lk);stroke-width:1}
+.lk.on{stroke:var(--acc);stroke-width:2}
+.lk.dim{opacity:.25}
+.n{cursor:pointer}
+.n text{font:10.5px Inter,sans-serif;fill:var(--ink)}
+.n.fr text{font-weight:600}
+.n.dim{opacity:.14}
+.n.sel text{fill:var(--acc);font-weight:600;font-size:12px}
+.n:hover text{fill:var(--acc)}
+.hub text{font:600 13px "Source Serif 4",Georgia,serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:5px;stroke-linejoin:round}
+.hub circle{fill:var(--ink)}
+.tools{position:absolute;top:14px;right:14px;display:flex;gap:6px}
+.tools button{font:500 14px Inter,sans-serif;background:var(--bg);color:var(--ink);border:1px solid var(--rule);border-radius:6px;min-width:44px;min-height:40px;padding:0 12px;cursor:pointer}
+.tools button:hover{border-color:var(--acc)}
+.hint{position:absolute;bottom:10px;right:14px;color:var(--mut);font-size:13px;margin:0;background:var(--bg);padding:2px 6px}
+.card{position:absolute;top:14px;left:14px;width:min(400px,calc(100% - 28px));max-height:calc(100% - 28px);overflow:auto;background:var(--bg);border:1px solid var(--rule);border-radius:10px;box-shadow:0 10px 30px light-dark(#0002,#0008);padding:18px 20px 20px;font-size:15px}
+.card[hidden]{display:none}
+.card .x{position:absolute;top:8px;right:8px;width:40px;height:40px;border:0;background:none;color:var(--mut);font-size:24px;cursor:pointer;border-radius:6px}
+.card .x:hover{background:var(--soft)}
+.card .meta{display:flex;align-items:center;gap:6px;color:var(--mut);font-size:13px;margin:0 36px 8px 0}
+.card h3{font-size:24px;margin:0 30px 10px 0}
+.card .claim{font-size:16px;margin:0 0 4px}
+.card h4{font:600 13px Inter,sans-serif;color:var(--mut);margin:16px 0 4px}
+.card p{margin:0}
+.card ul{margin:0;padding-left:18px}
+.card li{margin:4px 0}
+.card .nogo{border-left:3px solid var(--acc);padding-left:10px}
+.srcbtn{font:inherit;color:var(--acc);background:none;border:0;padding:0;cursor:pointer;text-align:left;text-decoration:underline;text-underline-offset:2px}
+.browse{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:28px 36px;margin-top:22px}
+.browse h3{font:600 15px Inter,sans-serif;padding-bottom:8px;border-bottom:1px solid var(--ink);margin-bottom:6px;display:flex;justify-content:space-between}
+.browse h3 span{color:var(--mut);font-weight:400}
+.browse ul{list-style:none;margin:0;padding:0}
+.browse button{display:grid;grid-template-columns:16px 1fr;gap:8px;width:100%;text-align:left;background:none;border:0;color:inherit;font:15px/1.4 Inter,sans-serif;padding:7px 2px;cursor:pointer;border-radius:4px}
+.browse button:hover{background:var(--soft)}
+.browse svg,.legend svg,.meta svg{margin-top:3px;flex:none}
+.lede{color:var(--mut);max-width:68ch;margin:0}
+.lit{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:0 40px}
+.lit li{display:grid;grid-template-columns:56px 1fr;gap:12px;padding:14px 0;border-top:1px solid var(--rule)}
+.lit .yr{font:600 20px "Source Serif 4",Georgia,serif;color:var(--acc)}
+.lit .t{font-weight:600}
+.lit .r{color:var(--mut);font-size:14px}
+.lit button{margin-top:6px;font:14px Inter,sans-serif}
+footer{color:var(--mut);font-size:14px}
+footer p{margin:0;max-width:80ch}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}aside{border-right:0;border-bottom:1px solid var(--rule)}.mapw{height:min(110vw,640px);min-height:440px}.card{position:fixed;inset:auto 10px 10px 10px;width:auto;max-height:62vh;z-index:5}}
+@media(prefers-reduced-motion:no-preference){.card{animation:in .15s ease-out}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<p class="kick">Frontier map · Mathematical foundations of quantum information</p>
+<h1>Quantum foundations</h1>
+<p>Every assumption behind quantum information, from complex amplitudes to the tensor product to the Born rule, set out as a claim or a question. The map shows what is proved, what holds only under extra assumptions, what is contested, and what is still open. It is built from the probing questions in this project's questions.md.</p>
+<div class="stats"><span>Last reviewed 13 December 2026.</span><span id="stats"></span></div>
+</div></header>
+
+<main>
+<aside>
+<label for="q">Find a node</label>
+<input id="q" type="search" placeholder="Gleason, Tsirelson, purification…" autocomplete="off">
+<label for="show">Show</label>
+<select id="show"><option value="all">Everything</option><option value="frontier">Only the frontier</option><option value="unseen">Only what I haven't opened</option></select>
+<label for="src">Source</label>
+<select id="src"><option value="">All sources</option></select>
+<h3>What the field knows</h3>
+<ul class="legend" id="legend"></ul>
+<p class="note">Hollow, dashed and diamond marks are the frontier. Click a status to hide it.</p>
+<h3>My trail</h3>
+<div class="chips" id="trail"></div>
+</aside>
+<div class="mapw" id="mapw">
+<svg id="map" role="img" aria-label="Radial map of claims and questions about the foundations of quantum information"></svg>
+<div class="tools"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="fit">Fit map</button></div>
+<p class="hint">Drag to pan · Ctrl + scroll to zoom</p>
+<div class="card" id="card" hidden></div>
+</div>
+</main>
+
+<section class="band"><div class="wrap">
+<h2>Browse every node</h2>
+<p class="lede">Grouped by branch. Selecting one opens it on the map.</p>
+<div class="browse" id="browse"></div>
+</div></section>
+
+<section class="band" style="background:var(--soft)"><div class="wrap">
+<h2>Key literature</h2>
+<p class="lede">The papers and books behind the map, oldest first. Each one can be picked out on the map.</p>
+<ul class="lit" id="lit"></ul>
+</div></section>
+
+<footer class="band"><div class="wrap"><p>Statuses summarise the literature as cited; a status records what a source proves or claims, not a verdict on the interpretation. Questions marked Open or Contested come directly from questions.md and are meant to be argued with.</p></div></footer>
+
+<script>
+{
+const B=[["num","Numbers & spaces"],["geo","Inner product & distance"],["sta","States & observables"],["mea","Measurement & probability"],["com","Composition & correlation"],["dyn","Dynamics & information"],["rec","Reconstructions & tests"]];
+const ST={est:["Established","Proved, derived or demonstrated, with a source."],par:["Partial","Settled in some cases, or only under extra assumptions."],con:["Conjectured","Stated as a conjecture, not proved in general."],open:["Open","Posed as an unresolved question."],cont:["Contested","Answers exist but rest on interpretation; no consensus."],clm:["Claimed","A recent result not yet fully absorbed or checked."],nogo:["No-go","Shown impossible, or the naive statement is false."]};
+const FR=new Set(["con","open","cont","clm"]);
+const SEC=["","Scalars: why the complex numbers?","Vector spaces and Hilbert spaces","Inner product, norm, and distance","States","Observables","Measurement and the Born rule","Composite systems and the tensor product","Entanglement and nonlocality","Dynamics and channels","Information and entropy","Probability and logic","Reconstructions and alternative frameworks","Infinite dimensions, continuity, and limits","Physics vs. mathematics","Computation and complexity"];
+const S={
+hw12:[2012,"Hardy & Wootters","Limited holism and real-vector-space quantum theory","Found. Phys. 42, 454 (2012)"],
+renou21:[2021,"Renou et al.","Quantum theory based on real numbers can be experimentally falsified","Nature 600, 625 (2021)"],
+stu60:[1960,"Stueckelberg","Quantum theory in real Hilbert space","Helv. Phys. Acta 33, 727 (1960)"],
+adler95:[1995,"Adler","Quaternionic Quantum Mechanics and Quantum Fields","Oxford University Press (1995)"],
+sw12:[2012,"Schumacher & Westmoreland","Modal quantum theory","Found. Phys. 42, 918 (2012)"],
+wein89:[1989,"Weinberg","Testing quantum mechanics","Ann. Phys. 194, 336 (1989)"],
+gisin90:[1990,"Gisin","Weinberg's non-linear quantum mechanics and supraluminal communications","Phys. Lett. A 143, 1 (1990)"],
+kibble79:[1979,"Kibble","Geometrization of quantum mechanics","Commun. Math. Phys. 65, 189 (1979)"],
+as99:[1999,"Ashtekar & Schilling","Geometrical formulation of quantum mechanics","On Einstein's Path, Springer (1999); arXiv:gr-qc/9706069"],
+gallego10:[2010,"Gallego, Brunner, Hadley & Acín","Device-independent tests of classical and quantum dimensions","Phys. Rev. Lett. 105, 230501 (2010)"],
+wiel49:[1949,"Wielandt","Über die Unbeschränktheit der Operatoren der Quantenmechanik","Math. Ann. 121, 21 (1949)"],
+vn31:[1931,"von Neumann","Die Eindeutigkeit der Schrödingerschen Operatoren","Math. Ann. 104, 570 (1931)"],
+jvn35:[1935,"Jordan & von Neumann","On inner products in linear, metric spaces","Ann. Math. 36, 719 (1935)"],
+aar04:[2004,"Aaronson","Is quantum mechanics an island in theoryspace?","arXiv:quant-ph/0401062"],
+wig31:[1931,"Wigner","Gruppentheorie und ihre Anwendung auf die Quantenmechanik der Atomspektren","Vieweg (1931)"],
+barg64:[1964,"Bargmann","Note on Wigner's theorem on symmetry operations","J. Math. Phys. 5, 862 (1964)"],
+hel69:[1969,"Helstrom","Quantum detection and estimation theory","J. Stat. Phys. 1, 231 (1969)"],
+uhl76:[1976,"Uhlmann","The transition probability in the state space of a *-algebra","Rep. Math. Phys. 9, 273 (1976)"],
+fvdg99:[1999,"Fuchs & van de Graaf","Cryptographic distinguishability measures for quantum-mechanical states","IEEE Trans. Inf. Theory 45, 1216 (1999)"],
+petz96:[1996,"Petz","Monotone metrics on matrix spaces","Linear Algebra Appl. 244, 81 (1996)"],
+chen82:[1982,"Čencov","Statistical Decision Rules and Optimal Inference","AMS Translations of Math. Monographs 53 (1982)"],
+hp91:[1991,"Hiai & Petz","The proper formula for relative entropy and its asymptotics in quantum probability","Commun. Math. Phys. 143, 99 (1991)"],
+on00:[2000,"Ogawa & Nagaoka","Strong converse and Stein's lemma in quantum hypothesis testing","IEEE Trans. Inf. Theory 46, 2428 (2000)"],
+pbr12:[2012,"Pusey, Barrett & Rudolph","On the reality of the quantum state","Nat. Phys. 8, 475 (2012)"],
+hardy04:[2004,"Hardy","Quantum ontological excess baggage","Stud. Hist. Phil. Mod. Phys. 35, 267 (2004)"],
+cfs02:[2002,"Caves, Fuchs & Schack","Quantum probabilities as Bayesian probabilities","Phys. Rev. A 65, 022305 (2002)"],
+hjw93:[1993,"Hughston, Jozsa & Wootters","A complete classification of quantum ensembles having a given density matrix","Phys. Lett. A 183, 14 (1993)"],
+me12:[2012,"Mari & Eisert","Positive Wigner functions render classical simulation of quantum computation efficient","Phys. Rev. Lett. 109, 230503 (2012)"],
+gns43:[1943,"Gelfand & Naimark","On the imbedding of normed rings into the ring of operators in Hilbert space","Mat. Sb. 12, 197 (1943)"],
+jnw34:[1934,"Jordan, von Neumann & Wigner","On an algebraic generalization of the quantum mechanical formalism","Ann. Math. 35, 29 (1934)"],
+bb98:[1998,"Bender & Boettcher","Real spectra in non-Hermitian Hamiltonians having PT symmetry","Phys. Rev. Lett. 80, 5243 (1998)"],
+most02:[2002,"Mostafazadeh","Pseudo-Hermiticity versus PT symmetry","J. Math. Phys. 43, 205 (2002)"],
+ks67:[1967,"Kochen & Specker","The problem of hidden variables in quantum mechanics","J. Math. Mech. 17, 59 (1967)"],
+bell64:[1964,"Bell","On the Einstein Podolsky Rosen paradox","Physics 1, 195 (1964)"],
+hensen15:[2015,"Hensen et al.","Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres","Nature 526, 682 (2015)"],
+howard14:[2014,"Howard, Wallman, Veitch & Emerson","Contextuality supplies the magic for quantum computation","Nature 510, 351 (2014)"],
+gleason57:[1957,"Gleason","Measures on the closed subspaces of a Hilbert space","J. Math. Mech. 6, 885 (1957)"],
+busch03:[2003,"Busch","Quantum states and generalized observables: a simple proof of Gleason's theorem","Phys. Rev. Lett. 91, 120403 (2003)"],
+deut99:[1999,"Deutsch","Quantum theory of probability and decisions","Proc. R. Soc. A 455, 3129 (1999)"],
+wall12:[2012,"Wallace","The Emergent Multiverse","Oxford University Press (2012)"],
+zurek05:[2005,"Zurek","Probabilities from entanglement, Born's rule from envariance","Phys. Rev. A 71, 052105 (2005)"],
+sorkin94:[1994,"Sorkin","Quantum mechanics as quantum measure theory","Mod. Phys. Lett. A 9, 3119 (1994)"],
+sinha10:[2010,"Sinha et al.","Ruling out multi-order interference in quantum mechanics","Science 329, 418 (2010)"],
+naimark40:[1940,"Naimark","Spectral functions of a symmetric operator","Izv. Akad. Nauk SSSR Ser. Mat. 4, 277 (1940)"],
+luders51:[1951,"Lüders","Über die Zustandsänderung durch den Meßprozeß","Ann. Phys. 8, 322 (1951)"],
+ozawa84:[1984,"Ozawa","Quantum measuring processes of continuous observables","J. Math. Phys. 25, 79 (1984)"],
+grw86:[1986,"Ghirardi, Rimini & Weber","Unified dynamics for microscopic and macroscopic systems","Phys. Rev. D 34, 470 (1986)"],
+donadi21:[2021,"Donadi et al.","Underground test of gravity-related wave function collapse","Nat. Phys. 17, 74 (2021)"],
+fr18:[2018,"Frauchiger & Renner","Quantum theory cannot consistently describe the use of itself","Nat. Commun. 9, 3711 (2018)"],
+bong20:[2020,"Bong et al.","A strong no-go theorem on the Wigner's friend paradox","Nat. Phys. 16, 1199 (2020)"],
+bvn36:[1936,"Birkhoff & von Neumann","The logic of quantum mechanics","Ann. Math. 37, 823 (1936)"],
+zanardi01:[2001,"Zanardi","Virtual quantum subsystems","Phys. Rev. Lett. 87, 077901 (2001)"],
+cs21:[2021,"Carroll & Singh","Quantum mereology: factorizing Hilbert space into subsystems with quasiclassical dynamics","Phys. Rev. A 103, 022213 (2021)"],
+mipre:[2020,"Ji, Natarajan, Vidick, Wright & Yuen","MIP* = RE","arXiv:2001.04383"],
+werner89:[1989,"Werner","Quantum states with Einstein-Podolsky-Rosen correlations admitting a hidden-variable model","Phys. Rev. A 40, 4277 (1989)"],
+gurvits03:[2003,"Gurvits","Classical deterministic complexity of Edmonds' problem and quantum entanglement","Proc. STOC 2003, 10"],
+peres96:[1996,"Peres","Separability criterion for density matrices","Phys. Rev. Lett. 77, 1413 (1996)"],
+hhh96:[1996,"Horodecki, Horodecki & Horodecki","Separability of mixed states: necessary and sufficient conditions","Phys. Lett. A 223, 1 (1996)"],
+hhh98:[1998,"Horodecki, Horodecki & Horodecki","Mixed-state entanglement and distillation: is there a bound entanglement in nature?","Phys. Rev. Lett. 80, 5239 (1998)"],
+tsir80:[1980,"Cirel'son (Tsirelson)","Quantum generalizations of Bell's inequality","Lett. Math. Phys. 4, 93 (1980)"],
+pr94:[1994,"Popescu & Rohrlich","Quantum nonlocality as an axiom","Found. Phys. 24, 379 (1994)"],
+ic09:[2009,"Pawłowski et al.","Information causality as a physical principle","Nature 461, 1101 (2009)"],
+nw10:[2010,"Navascués & Wunderlich","A glance beyond the quantum model","Proc. R. Soc. A 466, 881 (2010)"],
+vd05:[2005,"van Dam","Implausible consequences of superstrong nonlocality","arXiv:quant-ph/0501159"],
+aq15:[2015,"Navascués, Guryanova, Hoban & Acín","Almost quantum correlations","Nat. Commun. 6, 6288 (2015)"],
+bbps96:[1996,"Bennett, Bernstein, Popescu & Schumacher","Concentrating partial entanglement by local operations","Phys. Rev. A 53, 2046 (1996)"],
+vc01:[2001,"Vidal & Cirac","Irreversibility in asymptotic manipulations of entanglement","Phys. Rev. Lett. 86, 5803 (2001)"],
+stone32:[1932,"Stone","On one-parameter unitary groups in Hilbert space","Ann. Math. 33, 643 (1932)"],
+stine55:[1955,"Stinespring","Positive functions on C*-algebras","Proc. Amer. Math. Soc. 6, 211 (1955)"],
+choi75:[1975,"Choi","Completely positive linear maps on complex matrices","Linear Algebra Appl. 10, 285 (1975)"],
+pech94:[1994,"Pechukas","Reduced dynamics need not be completely positive","Phys. Rev. Lett. 73, 1060 (1994)"],
+lind76:[1976,"Lindblad","On the generators of quantum dynamical semigroups","Commun. Math. Phys. 48, 119 (1976)"],
+blp09:[2009,"Breuer, Laine & Piilo","Measure for the degree of non-Markovian behavior of quantum processes in open systems","Phys. Rev. Lett. 103, 210401 (2009)"],
+rhp10:[2010,"Rivas, Huelga & Plenio","Entanglement and non-Markovianity of quantum evolutions","Phys. Rev. Lett. 105, 050403 (2010)"],
+pauli33:[1933,"Pauli","Die allgemeinen Prinzipien der Wellenmechanik","Handbuch der Physik 24 (1933)"],
+ocb12:[2012,"Oreshkov, Costa & Brukner","Quantum correlations with no causal order","Nat. Commun. 3, 1092 (2012)"],
+wz82:[1982,"Wootters & Zurek","A single quantum cannot be cloned","Nature 299, 802 (1982)"],
+bcfjs96:[1996,"Barnum, Caves, Fuchs, Jozsa & Schumacher","Noncommuting mixed states cannot be broadcast","Phys. Rev. Lett. 76, 2818 (1996)"],
+pb00:[2000,"Pati & Braunstein","Impossibility of deleting an unknown quantum state","Nature 404, 164 (2000)"],
+holevo73:[1973,"Holevo","Bounds for the quantity of information transmitted by a quantum communication channel","Probl. Inf. Transm. 9, 177 (1973)"],
+schu95:[1995,"Schumacher","Quantum coding","Phys. Rev. A 51, 2738 (1995)"],
+lr73:[1973,"Lieb & Ruskai","Proof of the strong subadditivity of quantum-mechanical entropy","J. Math. Phys. 14, 1938 (1973)"],
+how05:[2005,"Horodecki, Oppenheim & Winter","Partial quantum information","Nature 436, 673 (2005)"],
+renner05:[2005,"Renner","Security of quantum key distribution (PhD thesis)","ETH Zurich; arXiv:quant-ph/0512258"],
+land61:[1961,"Landauer","Irreversibility and heat generation in the computing process","IBM J. Res. Dev. 5, 183 (1961)"],
+berut12:[2012,"Bérut et al.","Experimental verification of Landauer's principle linking information and thermodynamics","Nature 483, 187 (2012)"],
+wheeler90:[1990,"Wheeler","Information, physics, quantum: the search for links","Complexity, Entropy and the Physics of Information, Addison-Wesley (1990)"],
+gott98:[1998,"Gottesman","The Heisenberg representation of quantum computers","arXiv:quant-ph/9807006"],
+bv97:[1997,"Bernstein & Vazirani","Quantum complexity theory","SIAM J. Comput. 26, 1411 (1997)"],
+bek81:[1981,"Bekenstein","Universal upper bound on the entropy-to-energy ratio for bounded systems","Phys. Rev. D 23, 287 (1981)"],
+hardy01:[2001,"Hardy","Quantum theory from five reasonable axioms","arXiv:quant-ph/0101012"],
+cdp11:[2011,"Chiribella, D'Ariano & Perinotti","Informational derivation of quantum theory","Phys. Rev. A 84, 012311 (2011)"],
+mm11:[2011,"Masanes & Müller","A derivation of quantum theory from physical requirements","New J. Phys. 13, 063001 (2011)"],
+db09:[2009,"Dakić & Brukner","Quantum theory and beyond: is entanglement special?","arXiv:0911.0695"],
+barrett07:[2007,"Barrett","Information processing in generalized probabilistic theories","Phys. Rev. A 75, 032304 (2007)"],
+ac04:[2004,"Abramsky & Coecke","A categorical semantics of quantum protocols","Proc. LICS 2004, 415"],
+hk22:[2022,"Heunen & Kornell","Axioms for the category of Hilbert spaces","Proc. Natl. Acad. Sci. 119, e2117024119 (2022)"],
+soler95:[1995,"Solèr","Characterization of Hilbert spaces by orthomodular spaces","Commun. Algebra 23, 219 (1995)"],
+mazurek21:[2021,"Mazurek, Pusey, Resch & Spekkens","Experimentally bounding deviations from quantum theory in the landscape of generalized probabilistic theories","PRX Quantum 2, 020302 (2021)"],
+cr11:[2011,"Colbeck & Renner","No extension of quantum theory can have improved predictive power","Nat. Commun. 2, 411 (2011)"]
+};
+const D=[
+["local-tomography","num","Complex from local tomography","est",1,"Among real, complex and quaternionic Hilbert-space theories, only the complex one has states of composite systems fixed by local measurements and their correlations.","It assumes the Hilbert-space framework from the start; it does not explain why amplitudes form a field at all.","hw12"],
+["real-falsified","num","Real QT falsified in networks","est",1,"Real-amplitude quantum theory with tensor-product composition and independent sources predicts different correlations from complex QT in an entanglement-swapping network; experiments side with complex QT.","It rules out only real theories that compose by the standard tensor product with independent sources. Real theories with other composition rules survive.","renou21"],
+["real-single","num","Real QT mimics single systems","est",1,"A complex Hilbert space of dimension d can be represented as a real one of dimension 2d with a fixed complex structure, reproducing every single-system prediction.","The simulation fails to respect locality for composite systems; that is where real and complex theories split.","stu60 hw12"],
+["quaternions","num","Quaternions vs tensor products","par",1,"Quaternionic Hilbert spaces have no natural tensor product, so composite systems are hard to describe consistently.","Not proved impossible: restricted constructions of quaternionic composites exist, at a cost.","adler95"],
+["finite-field","num","Modal QT over finite fields","par",1,"A toy quantum theory over finite fields keeps superposition, interference-like effects and no-cloning, but has no numerical probabilities.","It shows which features need an ordered field and which do not; it is not a candidate theory of nature.","sw12"],
+["nonlinear-signal","num","Nonlinear evolution signals","nogo",2,"Deterministic nonlinear evolution of pure states, combined with standard measurement, allows superluminal signalling.","Nonlinear stochastic modifications (collapse models) escape this argument.","wein89 gisin90"],
+["linearity-exact","num","Is linearity exact?","open",2,"Whether quantum dynamics is exactly linear, or linear only to the precision tested so far, is not settled.","No accepted experimental deviation is known.","wein89"],
+["global-phase","num","Global phase is invisible","est",2,"Vectors differing by a global phase give identical probabilities, so physical pure states are rays in projective space.","Relative phases between superposed components are observable, and phases become visible again when a system is part of a larger one.",""],
+["kahler","num","Kähler geometry of states","est",2,"Projective Hilbert space carries a Fubini–Study metric and a symplectic form, and Schrödinger evolution is a Hamiltonian flow on it.","The geometry alone does not produce the measurement postulates; they are added on top.","kibble79 as99"],
+["dimension-witness","num","Device-independent dimension","est",2,"Lower bounds on the dimension of a system can be certified from measurement statistics alone, without trusting the devices.","Only lower bounds; upper bounds need further assumptions.","gallego10"],
+["need-infinite","num","Does QI need infinite dimensions?","open",13,"Whether any core result of quantum information truly needs infinite-dimensional Hilbert spaces, rather than finite approximations, is unresolved.","Continuous-variable systems are infinite-dimensional, but many results reduce to finite cut-offs.",""],
+["ccr-unbounded","num","CCR need unbounded operators","est",13,"The relation [x,p]=iħ cannot hold for bounded operators, so position and momentum must be unbounded.","The Weyl (exponentiated) form uses only bounded unitaries and avoids domain problems.","wiel49"],
+["stone-vn","num","Stone–von Neumann uniqueness","est",13,"For finitely many degrees of freedom, all irreducible representations of the Weyl relations are unitarily equivalent.","It fails for infinitely many degrees of freedom, as in field theory and the thermodynamic limit.","vn31"],
+["finitist","num","A finitist quantum theory?","open",13,"Whether a fully discrete, finitist quantum theory could reproduce every observation is open.","Finite-dimensional quantum information already avoids most continuum issues; spacetime and continuous symmetries do not.",""],
+["parallelogram","geo","Parallelogram law","est",3,"A norm comes from an inner product exactly when it satisfies the parallelogram law.","It says nothing about why physics should pick such a norm.","jvn35"],
+["lp-isometries","geo","Only ℓ1 and ℓ2 survive","est",3,"For p other than 1 and 2, the only linear maps preserving the ℓp norm are signed permutations, so no rich reversible dynamics exist.","It assumes linear dynamics on finite-dimensional vectors; it does not exclude non-norm-based theories.","aar04"],
+["wigner-thm","geo","Wigner's theorem","est",3,"Bijections of rays that preserve transition probabilities come from unitary or antiunitary operators.","It needs a bijection on all rays; it says that only the squared modulus of the inner product is needed, not why.","wig31 barg64"],
+["inner-physical","geo","Is the inner product physical?","par",3,"Only the squared modulus is directly observable, but phases of cyclic products of inner products (Bargmann invariants) are measurable as geometric phases.","Whether the full complex inner product is physical or derived remains debated.","barg64"],
+["helstrom","geo","Trace distance = discrimination","est",3,"The optimal single-shot probability of telling two equally likely states apart is set by their trace distance.","It concerns one copy; many-copy discrimination is governed by other quantities.","hel69"],
+["uhlmann","geo","Fidelity and Bures metrics","est",3,"Fidelity equals the maximal overlap of purifications; it is not a metric, but the Bures distance and Bures angle built from it are.","It does not say which of these is the natural distance.","uhl76"],
+["fvdg","geo","Trace distance ↔ fidelity","est",3,"Trace distance and fidelity bound each other from above and below, so they define the same topology.","The bounds are not tight in general; the two can rank pairs of states differently.","fvdg99"],
+["petz","geo","Petz: many monotone metrics","est",3,"Riemannian metrics on density matrices that contract under every channel are in one-to-one correspondence with operator monotone functions; there are infinitely many.","Unlike the classical case, monotonicity does not single out one metric.","petz96"],
+["chentsov","geo","Classical Fisher is unique","est",3,"On classical probability distributions, the Fisher information metric is the unique metric contracting under all Markov maps (up to scale).","The quantum analogue has no unique answer; that is the puzzle.","chen82"],
+["stein","geo","Relative entropy from Stein","est",3,"In asymmetric hypothesis testing with many copies, the optimal error exponent is the quantum relative entropy.","Relative entropy is not symmetric and not a metric; its meaning is tied to this task.","hp91 on00"],
+["right-distance","geo","Which distance is correct?","open",3,"Whether one distance between quantum states is fundamental, or each is right only for its own task, is open.","Each distance has a clear operational meaning in its own setting.",""],
+["resource-distance","geo","Distances from conversion cost","open",3,"Defining distance by the resources needed to convert one state into another, rather than by distinguishability, is largely unexplored.","Resource theories define monotones, not metrics, in general.",""],
+["pbr","sta","PBR theorem","est",4,"If independently prepared systems have independent physical states, the quantum state cannot be merely knowledge about an underlying physical state.","It drops if preparation independence is denied, and does not touch views that reject ontological models altogether.","pbr12"],
+["excess-baggage","sta","Ontological excess baggage","est",4,"Any ontological model of even a single qubit needs infinitely many physical states.","It restricts hidden-variable models; it does not decide what the state is.","hardy04"],
+["what-state","sta","What is a quantum state?","cont",4,"Whether a state is physical, knowledge, a betting rule or a summary of preparations divides ψ-ontic, ψ-epistemic and QBist views.","Theorems constrain the options under stated assumptions; none settles the question.","cfs02 pbr12"],
+["hjw","sta","Ensembles of one density matrix","est",4,"Every ensemble of pure states with a given density matrix can be produced by measuring a fixed purification of it.","Whether ensemble differences are physical or only a choice of description is not decided by the theorem.","hjw93"],
+["purification","sta","Purification","est",4,"Every mixed state is the reduced state of a pure state on a larger system, unique up to an isometry on the extra system.","Whether that larger system is physically there is a matter of interpretation.",""],
+["wigner-negativity","sta","Negativity as a resource","est",4,"Circuits whose states and operations have non-negative Wigner functions can be simulated efficiently on a classical computer.","Shown for specific settings (odd dimensions, continuous variables); negativity is necessary there, not sufficient.","me12"],
+["singular-states","sta","Singular states","open",4,"In infinite dimensions there are positive normalised functionals that are not given by density operators; their physical meaning is unclear.","Their existence needs non-constructive mathematics (Hahn–Banach).",""],
+["gns","sta","States as functionals (GNS)","est",4,"A state on a C*-algebra of observables determines a Hilbert space representation through the GNS construction.","It shows Hilbert spaces can be derived from algebras; it does not show algebras are more fundamental.","gns43"],
+["jordan","sta","Jordan algebra classification","est",5,"Finite-dimensional formally real Jordan algebras are sums of self-adjoint matrices over R, C or H, spin factors, and one exceptional algebra.","It narrows the options but does not single out the complex case.","jnw34"],
+["pt-symmetry","sta","Is self-adjointness needed?","par",5,"Some non-Hermitian PT-symmetric Hamiltonians have real spectra; with a modified inner product they are equivalent to Hermitian ones.","Whether this is new physics or Hermitian QM in disguise is still argued.","bb98 most02"],
+["kochen-specker","sta","Kochen–Specker","nogo",5,"In dimension three or more, no assignment of definite values to all observables can be independent of which compatible observables are measured with them.","It rules out non-contextual values, not hidden variables as such.","ks67"],
+["bell","sta","Bell nonlocality","nogo",5,"No local hidden-variable model reproduces quantum correlations; loophole-free experiments confirm the violation.","It assumes measurement independence and single definite outcomes.","bell64 hensen15"],
+["which-assumption","sta","Which assumption to drop?","cont",5,"Locality, free choice, single outcomes or realism: which one quantum theory forces us to give up depends on interpretation.","The theorems fix the menu, not the choice.","bell64 ks67"],
+["contextuality-magic","sta","Contextuality supplies magic","est",5,"For qudits of odd prime dimension, contextuality is necessary for universal quantum computation by magic-state injection.","The qubit case behaves differently; it is not a general explanation of quantum advantage.","howard14"],
+["gleason","mea","Gleason's theorem","est",6,"In dimension three or more, every probability measure on projections has the form tr(ρP).","It fails in dimension two and assumes probabilities are non-contextual.","gleason57"],
+["busch","mea","Gleason for POVMs","est",6,"Taking POVM effects as the events, the Born rule follows in every dimension, including two.","Assuming POVMs and effect-only dependence already does much of the work.","busch03"],
+["decision-born","mea","Born rule from decisions","cont",6,"In many-worlds, rational agents should weight branches by squared amplitudes (Deutsch–Wallace).","Critics argue the derivation presupposes what it sets out to prove.","deut99 wall12"],
+["envariance","mea","Born rule from envariance","cont",6,"Symmetries of entangled states under swaps on the environment are used to derive the Born rule.","Whether the argument is free of circularity is disputed.","zurek05"],
+["third-order","mea","No third-order interference","est",6,"The Born rule implies no interference beyond pairs of paths; triple-slit experiments find none to within their precision.","A tested bound, not a proof that the rule is exact.","sorkin94 sinha10"],
+["born-exact","mea","Is the Born rule exact?","open",6,"Whether small deviations from the Born rule exist is open.","No deviation has been seen.","sorkin94"],
+["naimark","mea","Naimark dilation","est",6,"Every POVM is a projective measurement on a larger system.","Whether POVMs or projective measurements are fundamental is a choice the theorem does not make.","naimark40"],
+["povm-realizable","mea","Is every POVM realizable?","open",6,"Whether every mathematically valid measurement, especially in infinite dimensions, can be implemented physically is unresolved.","Finite-dimensional POVMs are implementable in principle.",""],
+["luders","mea","Lüders rule","par",6,"The projection postulate follows from assuming ideal, minimally disturbing measurements.","For general measurements the update is not fixed by the observable alone.","luders51"],
+["instruments","mea","CP instruments = models","est",6,"Every completely positive instrument comes from a measurement model in which the system interacts with a probe that is then measured.","It assumes complete positivity rather than deriving it.","ozawa84"],
+["collapse","mea","Is collapse physical?","cont",6,"Decoherence, many-worlds, QBism, relational QM and collapse models give different answers.","Only collapse models predict new effects that experiments can test.","grw86"],
+["diosi-penrose","mea","Parameter-free DP collapse","nogo",6,"The parameter-free Diósi–Penrose gravity-collapse model is excluded by an underground search for its predicted radiation.","Versions with extra parameters survive; GRW-type models are constrained, not excluded.","donadi21"],
+["frauchiger-renner","mea","Frauchiger–Renner","nogo",6,"No theory can be universally valid quantum theory, consistent between agents and single-outcome all at once.","Which assumption fails is contested; the theorem fixes only the trilemma.","fr18"],
+["local-friendliness","mea","Local friendliness","nogo",6,"Extended Wigner's-friend inequalities are violated experimentally, ruling out absoluteness of observed events together with locality and free choice.","In the experiment the friends are photons, so whether they count as observers is debated.","bong20"],
+["quantum-logic","mea","Quantum logic","est",11,"The lattice of closed subspaces is orthomodular but not distributive.","Whether this is a fact about logic or about propositions is disputed.","bvn36"],
+["probability-interp","mea","Which kind of probability?","cont",11,"Quantum probabilities are read as frequencies, as Bayesian degrees of belief, or as propensities.","Each reading has open problems with single-case probabilities.","cfs02"],
+["tensor-derived","com","Tensor product from axioms","par",7,"In operational reconstructions, the tensor-product rule follows from local tomography and related axioms.","Drop local tomography and other composition rules become possible.","hardy01 mm11"],
+["mip-re","com","MIP* = RE","clm",7,"Commuting-operator and tensor-product models of correlations differ, refuting the Connes embedding conjecture and answering Tsirelson's problem in the negative.","It is a very long proof; which subsystem model nature uses is not settled by it.","mipre"],
+["tsirelson-finite","com","Equivalence in finite dimensions","est",7,"In finite dimensions, commuting-operator and tensor-product descriptions of two parties give the same correlations.","The equivalence breaks in infinite dimensions.",""],
+["virtual-subsystems","com","Subsystems are chosen","est",7,"A tensor-product structure is induced by a choice of commuting algebras of accessible observables; different choices give different subsystems.","Physics may still prefer a factorization fixed by locality.","zanardi01"],
+["mereology","com","Preferred factorization?","open",7,"Whether nature selects a preferred split into subsystems, for example the one giving quasiclassical dynamics, is open.","Proposals exist, none accepted.","cs21"],
+["identical-particles","com","Entanglement of identical particles","cont",7,"Several inequivalent definitions of entanglement exist for bosons and fermions.","No consensus on which is physical.",""],
+["exponential","com","Is the exponential space real?","cont",7,"Whether the exponential size of composite state space is physically real or only representational is disputed.","Computational advantage hints that it does work; the interpretation is not settled.",""],
+["werner","com","Entangled yet local","est",8,"Some entangled Werner states admit a local hidden-variable model for all projective measurements.","Entanglement and Bell nonlocality are different resources.","werner89"],
+["separability-np","com","Separability is NP-hard","est",8,"Deciding whether a given mixed state is separable is NP-hard.","Efficient tests exist for special cases.","gurvits03"],
+["ppt","com","PPT criterion","est",8,"A positive partial transpose is necessary for separability, and sufficient only in 2×2 and 2×3 dimensions.","In higher dimensions PPT states can be entangled.","peres96 hhh96"],
+["bound-entanglement","com","Bound entanglement","est",8,"Some entangled states cannot be distilled into pure entanglement by local operations.","Known examples have a positive partial transpose.","hhh98"],
+["npt-bound","com","NPT bound entanglement","con",8,"It is conjectured that some states with a negative partial transpose are still undistillable.","Unproved after decades; candidate states exist.","hhh98"],
+["tsirelson-bound","com","Tsirelson bound","est",8,"Quantum CHSH correlations reach at most 2√2.","It describes the bound but not why nature stops there.","tsir80"],
+["pr-box","com","PR boxes","est",8,"No-signalling alone allows CHSH value 4, beyond the quantum maximum.","No-signalling is not the principle that selects quantum theory.","pr94"],
+["info-causality","com","Information causality","par",8,"Information causality excludes correlations beyond the Tsirelson bound in the CHSH setting.","It is not known to recover the full quantum set.","ic09"],
+["macro-locality","com","Macroscopic locality","par",8,"Requiring a classical limit for coarse-grained correlations excludes many super-quantum boxes.","The set it allows is larger than the quantum set.","nw10"],
+["comm-complexity","com","Trivial communication complexity","par",8,"PR boxes would make every distributed computation trivial in communication.","It excludes PR boxes, not all super-quantum correlations.","vd05"],
+["almost-quantum","com","Almost-quantum correlations","nogo",8,"A set of correlations strictly larger than the quantum set satisfies all bipartite principles known in 2015.","The principles studied then cannot single out quantum correlations.","aq15"],
+["why-tsirelson","com","Why 2√2?","open",8,"A physical principle that yields exactly the quantum set of correlations is not known.","Several principles each explain part of it.","ic09 aq15"],
+["pure-entanglement","com","Pure states: one number","est",8,"Asymptotically, pure bipartite states convert reversibly at a rate set by their entanglement entropy.","Single-copy conversions need majorization and are not reversible.","bbps96"],
+["irreversibility","com","Mixed-state irreversibility","est",8,"For some mixed states the entanglement needed to make them exceeds what can be distilled from them.","There is no single entanglement measure for mixed states.","vc01"],
+["stone","dyn","Stone's theorem","est",9,"Continuous one-parameter unitary groups correspond exactly to self-adjoint generators.","It assumes continuous time and strong continuity.","stone32"],
+["unitarity","dyn","Why unitarity?","par",9,"Wigner's theorem plus continuity in time gives unitary evolution for closed systems.","Closed systems are an idealisation; whether evolution is exactly unitary (black holes) is debated.","wig31 barg64"],
+["continuous-time","dyn","Is continuous time assumed?","open",9,"Whether quantum theory needs a continuous time parameter is open.","Discrete-time quantum walks and circuits work but presuppose an outside clock.",""],
+["stinespring","dyn","Stinespring dilation","est",9,"Every channel is a unitary on a larger system followed by discarding part of it.","Whether the larger system is physical is a choice; the theorem only provides it.","stine55"],
+["choi","dyn","Choi's theorem","est",9,"A linear map is completely positive exactly when its Choi matrix is positive.","It characterises CP maps; it does not say why physical maps must be CP.","choi75"],
+["cp-correlations","dyn","CP needs uncorrelated ancilla","par",9,"With initial system-environment correlations, the reduced dynamics need not be completely positive.","How to describe such dynamics generally is still debated.","pech94"],
+["gksl","dyn","Lindblad form","est",9,"The generators of Markovian quantum dynamical semigroups have the Lindblad form.","Markovianity is an approximation; many real systems violate it.","lind76"],
+["non-markov","dyn","Non-Markovianity","par",9,"Several inequivalent measures of non-Markovianity exist, based on distinguishability or divisibility.","No agreed single definition.","blp09 rhp10"],
+["larger-hilbert","dyn","The larger Hilbert space","cont",9,"Whether treating every mixed state and channel as part of a larger pure unitary system is metaphysics or physics is disputed.","Mathematically always possible.","stine55"],
+["time-operator","dyn","No time operator","nogo",9,"No self-adjoint time operator is conjugate to a Hamiltonian bounded below.","Time observables as POVMs exist.","pauli33"],
+["causal-order","dyn","Indefinite causal order","par",9,"Process matrices allow correlations that are not compatible with any definite causal order of operations.","Whether such processes are physically realisable in full is debated.","ocb12"],
+["no-cloning","dyn","No-cloning","est",10,"No physical process copies an unknown quantum state.","It assumes linearity; approximate cloning is possible.","wz82"],
+["no-broadcasting","dyn","No-broadcasting","est",10,"Non-commuting mixed states cannot be broadcast.","Commuting states can.","bcfjs96"],
+["no-deleting","dyn","No-deleting","est",10,"An unknown state cannot be deleted against a copy of itself by a unitary process.","It is a consequence of linearity and unitarity.","pb00"],
+["holevo","dyn","Holevo bound","est",10,"n qubits carry at most n classical bits of accessible information.","Entanglement-assisted protocols can double that rate.","holevo73"],
+["schumacher","dyn","Schumacher compression","est",10,"Quantum sources compress to their von Neumann entropy in qubits per symbol.","Asymptotic; one-shot rates differ.","schu95"],
+["ssa","dyn","Strong subadditivity","est",10,"Von Neumann entropy satisfies strong subadditivity.","The proof is notoriously hard; the structure it reflects is not fully understood.","lr73"],
+["negative-conditional","dyn","Negative conditional entropy","est",10,"Negative conditional entropy measures how much entanglement is gained in state merging.","It gives the quantity an operational meaning but does not explain it fully.","how05"],
+["one-shot","dyn","One-shot entropies","par",10,"Smooth min- and max-entropies govern single-use tasks where von Neumann entropy fails.","How the many entropies fit together is still being worked out.","renner05"],
+["landauer","dyn","Landauer's principle","est",10,"Erasing one bit costs at least kT ln 2 of heat; experiments confirm the bound.","It does not by itself establish that information is physical in a deeper sense.","land61 berut12"],
+["it-from-bit","dyn","It from bit?","cont",10,"Whether physics is fundamentally informational is a programme, not a result.","Not well defined enough to test.","wheeler90"],
+["gottesman-knill","dyn","Gottesman–Knill","est",15,"Stabilizer circuits can be simulated efficiently classically, though they create entanglement.","Entanglement alone does not give a speedup.","gott98"],
+["speedup-source","dyn","Source of quantum speedup","open",15,"Which resource gives quantum computers their power remains open.","Several resources are each necessary in some settings.","howard14 gott98"],
+["bqp-physical","dyn","Is BQP physical?","open",15,"Whether the quantum extended Church–Turing thesis holds is open.","Built on the assumption that quantum theory holds at scale.","bv97"],
+["bekenstein","dyn","Bekenstein bound","cont",15,"Gravity is proposed to limit how much information a region can hold.","Its status in quantum field theory and its link to the Holevo bound are debated.","bek81"],
+["hardy-axioms","rec","Hardy's five axioms","est",12,"Quantum theory follows from five operational axioms, with continuity separating it from classical theory.","One axiom, simplicity, has been criticised as ad hoc.","hardy01"],
+["cdp","rec","Informational derivation","est",12,"Six informational principles, chief among them purification, single out finite-dimensional quantum theory.","Purification is a strong postulate whose physical motivation is debated.","cdp11"],
+["masanes-muller","rec","Masanes–Müller","est",12,"Five physical requirements give finite-dimensional quantum theory.","It assumes finite dimensions and local tomography.","mm11"],
+["dakic-brukner","rec","Dakić–Brukner","est",12,"Quantum theory follows from axioms about information capacity and local tomography.","It also relies on continuity.","db09"],
+["which-axiom","rec","Which axiom does the work?","open",12,"Which single axiom carries the weight of singling out quantum theory differs between reconstructions.","No consensus.",""],
+["reversibility","rec","Is continuous reversibility needed?","open",12,"Whether a consistent theory could have only discrete reversible dynamics is open.","Classical theory is discrete; continuity is what most reconstructions use to tell them apart.","hardy01"],
+["gpt","rec","Generalized probabilistic theories","par",12,"GPTs contain classical, quantum and many other theories, such as boxworld.","The landscape is only partly mapped.","barrett07"],
+["categorical","rec","Categorical QM","est",12,"Dagger compact categories capture teleportation and many protocols abstractly.","The axioms also fit non-quantum models such as relations.","ac04"],
+["heunen-kornell","rec","Hilbert spaces from categories","est",12,"Simple categorical axioms characterise the category of real or complex Hilbert spaces.","It rests on categorical choices, not physical ones.","hk22"],
+["soler","rec","Solèr's theorem","est",12,"An infinite-dimensional orthomodular space with an orthonormal sequence is a Hilbert space over R, C or H.","It explains Hilbert spaces from lattice structure, not why that structure is physical.","soler95"],
+["test-framework","rec","Testing the framework","par",14,"Experiments can bound how far nature lies from quantum theory inside the GPT landscape.","They test assumptions of the GPT framework, not of everything.","mazurek21 sinha10"],
+["complete","rec","Is quantum theory complete?","open",14,"Whether a deeper theory exists is open.","No extension can predict better under free choice.","cr11"],
+["no-extension","rec","No better extension","nogo",14,"Under a free-choice assumption, no extension of quantum theory gives better predictions.","It depends on that free-choice assumption.","cr11"],
+["operational-form","rec","Minimal operational formulation","open",12,"Whether there is an agreed minimal operational core of quantum theory, free of interpretation, is open.","Several candidates exist.",""],
+["physics-vs-math","rec","Physics or convention?","cont",14,"For many axioms, it is disputed whether they come from experiment, from a principle, or from mathematical convenience.","Clarifying this is the aim of this project.",""]
+];
+const N=D.map(a=>({id:a[0],b:a[1],l:a[2],st:a[3],sec:a[4],c:a[5],x:a[6],src:a[7]?a[7].split(" "):[]}));
+const byId=Object.fromEntries(N.map(n=>[n.id,n]));
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const ld=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
+const sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const seen=new Set(ld("qfm-seen",[]).filter(i=>byId[i]));
+let trail=ld("qfm-trail",[]).filter(i=>byId[i]);
+const state={sel:null,hide:new Set(),show:"all",src:"",q:""};
+const $=id=>document.getElementById(id);
+
+function mark(st,r=4.6){
+ const a="var(--acc)",k="var(--ink)",b="var(--bg)";
+ if(st==="est")return `<circle r="${r}" fill="${k}"/>`;
+ if(st==="par")return `<circle r="${r}" fill="${b}" stroke="${k}" stroke-width="1.3"/><path d="M0,${-r}A${r},${r} 0 0 1 0,${r}Z" fill="${k}"/>`;
+ if(st==="con")return `<circle r="${r}" fill="${b}" stroke="${a}" stroke-width="1.5" stroke-dasharray="2 1.7"/>`;
+ if(st==="open")return `<circle r="${r}" fill="${b}" stroke="${a}" stroke-width="1.8"/>`;
+ if(st==="cont")return `<path d="M0,${-r*1.25}L${r*1.25},0L0,${r*1.25}L${-r*1.25},0Z" fill="${b}" stroke="${a}" stroke-width="1.6"/>`;
+ if(st==="clm")return `<rect x="${-r*.9}" y="${-r*.9}" width="${r*1.8}" height="${r*1.8}" fill="${b}" stroke="${a}" stroke-width="1.6"/>`;
+ return `<path d="M${-r},${-r}L${r},${r}M${r},${-r}L${-r},${r}" stroke="${k}" stroke-width="1.8"/>`;
+}
+const icon=(st,s=14)=>`<svg width="${s}" height="${s}" viewBox="-7 -7 14 14" aria-hidden="true">${mark(st,4.6)}</svg>`;
+
+const R1=150,R2=330,GAP=2.4,slots=N.length+B.length*GAP;
+let k=0;const br={};
+const P=(r,a)=>[(r*Math.cos(a)).toFixed(1),(r*Math.sin(a)).toFixed(1)];
+for(const [key,name] of B){k+=GAP/2;const ns=N.filter(n=>n.b===key);for(const n of ns)n.a=(k++/slots)*2*Math.PI-Math.PI/2;k+=GAP/2;br[key]={name,ns,a:ns.reduce((s,n)=>s+n.a,0)/ns.length}}
+
+const vis=n=>!state.hide.has(n.st)&&(state.show!=="frontier"||FR.has(n.st))&&(state.show!=="unseen"||!seen.has(n.id))&&(!state.src||n.src.includes(state.src))&&(!state.q||(n.l+" "+n.c+" "+n.x+" "+n.id+" "+n.src.map(s=>S[s][1]).join(" ")).toLowerCase().includes(state.q));
+
+const svg=$("map");
+function draw(){
+ const sel=state.sel&&byId[state.sel];
+ let L="",G="",H="";
+ for(const [key] of B){
+  const b=br[key],[bx,by]=P(R1,b.a),on=sel&&sel.b===key;
+  L+=`<path class="lk${on?" on":""}" d="M0,0L${bx},${by}"/>`;
+  for(const n of b.ns){
+   const [x,y]=P(R2,n.a),[c1x,c1y]=P(R1+80,b.a),[c2x,c2y]=P(R2-70,n.a),v=vis(n),s=sel===n;
+   L+=`<path class="lk${s?" on":""}${v?"":" dim"}" d="M${bx},${by}C${c1x},${c1y} ${c2x},${c2y} ${x},${y}"/>`;
+   const deg=n.a*180/Math.PI,left=Math.cos(n.a)<0;
+   G+=`<g class="n${v?"":" dim"}${s?" sel":""}${FR.has(n.st)?" fr":""}" data-id="${n.id}" transform="translate(${x},${y})" tabindex="0" role="button" aria-label="${esc(n.l+" ("+ST[n.st][0]+")")}"><circle r="9" fill="transparent"/>${mark(n.st)}<text transform="rotate(${(left?deg+180:deg).toFixed(1)})" x="${left?-10:10}" dy=".34em" text-anchor="${left?"end":"start"}">${esc(n.l)}</text></g>`;
+  }
+  const c=Math.cos(b.a),s=Math.sin(b.a),[lx,ly]=P(R1+14,b.a),anc=c>.3?"start":c<-.3?"end":"middle";
+  H+=`<g class="hub"><circle cx="${bx}" cy="${by}" r="5"/><text x="${lx}" y="${(+ly+(anc==="middle"?(s>0?14:-6):4)).toFixed(1)}" text-anchor="${anc}">${esc(b.name)}</text></g>`;
+ }
+ H+=`<g class="hub"><circle r="6.5"/><text y="24" text-anchor="middle">Foundations</text></g>`;
+ svg.innerHTML=L+H+G;
+}
+
+let vb={x:-540,y:-540,w:1080,h:1080};
+const setVB=()=>svg.setAttribute("viewBox",`${vb.x} ${vb.y} ${vb.w} ${vb.h}`);
+const fit=()=>{vb={x:-540,y:-540,w:1080,h:1080};setVB()};
+const scl=()=>Math.max(vb.w/svg.clientWidth,vb.h/svg.clientHeight);
+function zoom(f,cx,cy){
+ if(cx==null){cx=vb.x+vb.w/2;cy=vb.y+vb.h/2}
+ const w=Math.min(2400,Math.max(160,vb.w*f)),r=w/vb.w;
+ vb={x:cx-(cx-vb.x)*r,y:cy-(cy-vb.y)*r,w,h:vb.h*r};setVB();
+}
+function toSvg(e){const r=svg.getBoundingClientRect(),s=scl();return[vb.x+vb.w/2+(e.clientX-r.left-r.width/2)*s,vb.y+vb.h/2+(e.clientY-r.top-r.height/2)*s]}
+$("zin").onclick=()=>zoom(.75);$("zout").onclick=()=>zoom(1.33);$("fit").onclick=fit;
+svg.addEventListener("wheel",e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();const[cx,cy]=toSvg(e);zoom(e.deltaY>0?1.12:.89,cx,cy)},{passive:false});
+let drag=null,moved=0;
+svg.addEventListener("pointerdown",e=>{drag={x:e.clientX,y:e.clientY};moved=0});
+window.addEventListener("pointermove",e=>{if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;moved+=Math.abs(dx)+Math.abs(dy);if(moved>4){svg.classList.add("drag");const s=scl();vb.x-=dx*s;vb.y-=dy*s;setVB()}drag={x:e.clientX,y:e.clientY}});
+window.addEventListener("pointerup",()=>{drag=null;svg.classList.remove("drag")});
+svg.addEventListener("click",e=>{if(moved>4)return;const g=e.target.closest(".n");if(g)select(g.dataset.id)});
+svg.addEventListener("keydown",e=>{const g=e.target.closest(".n");if(g&&(e.key==="Enter"||e.key===" ")){e.preventDefault();select(g.dataset.id)}});
+
+const card=$("card");
+function showCard(){
+ const n=state.sel&&byId[state.sel];
+ if(!n){card.hidden=true;return}
+ card.hidden=false;
+ card.innerHTML=`<button class="x" id="cx" aria-label="Close">×</button>
+<p class="meta">${esc(br[n.b].name)} · ${icon(n.st)} ${ST[n.st][0]}</p>
+<h3>${esc(n.l)}</h3>
+<p class="claim">${esc(n.c)}</p>
+<h4>What it does not say</h4><p class="${n.st==="nogo"?"":""}">${esc(n.x)}</p>
+<h4>The question behind it</h4><p>questions.md §${n.sec}: ${esc(SEC[n.sec])}</p>
+${n.src.length?`<h4>Source${n.src.length>1?"s":""}</h4><ul>${n.src.map(s=>`<li>${esc(S[s][1])} (${S[s][0]}). <i>${esc(S[s][2])}</i>. ${esc(S[s][3])}. <button class="srcbtn" data-src="${s}">Show its results</button></li>`).join("")}</ul>`:""}`;
+ $("cx").onclick=()=>{state.sel=null;history.replaceState(null,"",location.pathname+location.search);draw();showCard()};
+}
+card.addEventListener("click",e=>{const b=e.target.closest("[data-src]");if(b)setSrc(b.dataset.src)});
+
+function select(id,scroll){
+ if(!byId[id])return;
+ state.sel=id;seen.add(id);sv("qfm-seen",[...seen]);
+ trail=[...trail.filter(t=>t!==id),id].slice(-14);sv("qfm-trail",trail);
+ if(location.hash!=="#"+id)history.replaceState(null,"","#"+id);
+ draw();showCard();renderTrail();
+ if(scroll)$("mapw").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});
+}
+
+function renderLegend(){
+ $("legend").innerHTML=Object.entries(ST).map(([s,[t,d]])=>`<li><button data-st="${s}" class="${state.hide.has(s)?"off":""}" aria-pressed="${!state.hide.has(s)}">${icon(s,16)}<b>${t}<span>${N.filter(n=>n.st===s).length}</span></b><small>${d}</small></button></li>`).join("");
+}
+$("legend").addEventListener("click",e=>{const b=e.target.closest("[data-st]");if(!b)return;const s=b.dataset.st;state.hide.has(s)?state.hide.delete(s):state.hide.add(s);renderLegend();draw()});
+
+function renderTrail(){
+ $("trail").innerHTML=trail.length?trail.map(t=>`<button class="chip" data-id="${t}">${esc(byId[t].l)}</button>`).join("")+`<button class="chip" id="tclear">clear</button>`:`<p class="note" style="margin:0">Your path appears here as you open nodes.</p>`;
+}
+$("trail").addEventListener("click",e=>{if(e.target.id==="tclear"){trail=[];sv("qfm-trail",[]);renderTrail();return}const b=e.target.closest("[data-id]");if(b)select(b.dataset.id)});
+
+const srcIds=Object.keys(S).sort((a,b)=>S[a][0]-S[b][0]||S[a][1].localeCompare(S[b][1]));
+$("src").innerHTML+=srcIds.map(s=>`<option value="${s}">${S[s][0]} · ${esc(S[s][1])}</option>`).join("");
+function setSrc(s){state.src=s;$("src").value=s;draw();$("mapw").scrollIntoView({block:"start"})}
+$("src").onchange=e=>{state.src=e.target.value;draw()};
+$("show").onchange=e=>{state.show=e.target.value;draw()};
+$("q").oninput=e=>{state.q=e.target.value.trim().toLowerCase();draw()};
+
+$("stats").innerHTML=`<b>${N.length}</b> claims and questions · <b>${N.filter(n=>FR.has(n.st)).length}</b> on the frontier · <b>${srcIds.length}</b> sources`;
+
+$("browse").innerHTML=B.map(([key,name])=>`<div><h3>${esc(name)}<span>${br[key].ns.length}</span></h3><ul>${br[key].ns.map(n=>`<li><button data-id="${n.id}">${icon(n.st)}<span>${esc(n.c)}</span></button></li>`).join("")}</ul></div>`).join("");
+$("browse").addEventListener("click",e=>{const b=e.target.closest("[data-id]");if(b)select(b.dataset.id,true)});
+
+$("lit").innerHTML=srcIds.map(s=>{const c=N.filter(n=>n.src.includes(s)).length;return `<li><span class="yr">${S[s][0]}</span><div><div class="t">${esc(S[s][2])}</div><div class="r">${esc(S[s][1])} · ${esc(S[s][3])}</div><button class="srcbtn" data-src="${s}">Show its ${c} result${c>1?"s":""} on the map</button></div></li>`}).join("");
+$("lit").addEventListener("click",e=>{const b=e.target.closest("[data-src]");if(b)setSrc(b.dataset.src)});
+
+renderLegend();renderTrail();fit();draw();
+const fromHash=()=>{const h=location.hash.slice(1);if(byId[h]&&h!==state.sel)select(h)};
+window.addEventListener("hashchange",fromHash);fromHash();
+}
+</script>
+</body>
+</html>
