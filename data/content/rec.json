@@ -1,0 +1,571 @@
+[
+ {
+  "id": "hardy-axioms",
+  "problem": "Can finite-dimensional quantum theory be derived from a small set of operationally stated axioms about preparations, transformations and measurements, without postulating Hilbert spaces? Hardy characterises a system by two integers: $N$, the maximal number of perfectly distinguishable states, and $K$, the number of real parameters needed to specify a state (the number of probabilities needed for tomography). The axioms concern probabilities as limiting frequencies, simplicity ($K$ minimal for given $N$), subspaces, composition ($N_{AB}=N_AN_B$, $K_{AB}=K_AK_B$) and continuity of reversible transformations between pure states.",
+  "results": [
+   {
+    "text": "The axioms force $K=N^r$ for a positive integer $r$. Classical probability theory corresponds to $r=1$ and quantum theory to $r=2$, and the simplicity axiom then selects $r=2$ once classical theory is excluded.",
+    "sources": [
+     "hardy01"
+    ]
+   },
+   {
+    "text": "The single word 'continuous' in the fifth axiom separates the two cases: classical probability theory satisfies all five axioms if the requirement of a continuous reversible transformation between pure states is dropped, since classical pure states can only be permuted.",
+    "sources": [
+     "hardy01"
+    ]
+   },
+   {
+    "text": "The product rule $K_{AB}=K_AK_B$ is a form of local tomography: global states are determined by joint statistics of local measurements. Real-vector-space quantum theory violates it, which is why it is excluded by this composition axiom.",
+    "sources": [
+     "hardy01",
+     "hw12"
+    ]
+   },
+   {
+    "text": "The simplicity axiom, which picks the smallest allowed $r$, has been widely regarded as the least physical of the five; later reconstructions replace it with principles about composites or information.",
+    "sources": [
+     "mm11",
+     "cdp11"
+    ]
+   }
+  ],
+  "followups": [
+   "If the simplicity axiom is removed, is there any consistent theory with $r\\geq 3$ satisfying the remaining four axioms, or do the other axioms already exclude it?",
+   "Hardy identifies probabilities with limiting relative frequencies; does the reconstruction need that interpretation, or only a convex structure on states?",
+   "Why should $K$ be finite for a system with finite $N$, and is this an assumption about nature or about what we choose to call a system?",
+   "Does the subspace axiom (a system restricted to $M$ distinguishable states behaves like a system with $N=M$) smuggle in a lattice structure that already points to Hilbert spaces?"
+  ]
+ },
+ {
+  "id": "cdp",
+  "problem": "Chiribella, D'Ariano and Perinotti ask whether finite-dimensional complex quantum theory can be singled out among operational-probabilistic theories, where systems, tests and outcomes are composed in circuits, by principles about information processing. Five of their axioms are causality, perfect distinguishability, ideal compression, local distinguishability (local tomography) and pure conditioning. The sixth, purification, states that every state has a purification, unique up to a reversible transformation on the purifying system.",
+  "results": [
+   {
+    "text": "Within the operational-probabilistic framework, the six principles single out finite-dimensional quantum theory with complex Hilbert spaces, density matrices, POVM-type effects and completely positive maps.",
+    "sources": [
+     "cdp11"
+    ]
+   },
+   {
+    "text": "Classical probability theory satisfies the first five principles but not purification, so purification is the postulate that distinguishes quantum from classical theory in this reconstruction.",
+    "sources": [
+     "cdp11"
+    ]
+   },
+   {
+    "text": "Many familiar quantum features, such as no-cloning, teleportation and the existence of reversible transformations relating any two pure states, follow from purification together with the framework, rather than being postulated.",
+    "sources": [
+     "cdp11",
+     "wz82"
+    ]
+   },
+   {
+    "text": "Causality here means no signalling from the future: the probability of a preparation outcome does not depend on the choice of later measurement. This is a structural assumption built in before any quantum-specific principle.",
+    "sources": [
+     "cdp11"
+    ]
+   }
+  ],
+  "followups": [
+   "Purification guarantees that ignorance can always be seen as entanglement with an environment; is there an operational experiment that could test purification directly, as opposed to testing its consequences?",
+   "Which of the six principles fails for real-vector-space quantum theory, and is that failure physically meaningful or a matter of how composite systems are defined?",
+   "How much of the result depends on the circuit framework itself, for instance the assumption that parallel composition of systems is a symmetric monoidal product?",
+   "Is there a version of the derivation that avoids local tomography while still singling out complex quantum theory?"
+  ]
+ },
+ {
+  "id": "masanes-muller",
+  "problem": "Can quantum theory be derived from requirements on how physical systems behave, stated inside the framework of generalized probabilistic theories? Masanes and Müller postulate: finiteness (a system carrying one bit has a state space described by finitely many parameters), local tomography, equivalence of subsystems (systems with the same capacity are equivalent), symmetry (continuous reversible transformations connect any two pure states) and that all mathematically possible measurements are allowed.",
+  "results": [
+   {
+    "text": "Under these five requirements, the only theory is finite-dimensional complex quantum theory, with the usual state spaces and measurements.",
+    "sources": [
+     "mm11"
+    ]
+   },
+   {
+    "text": "A key step shows that the state space of a generalized bit must be a Euclidean ball, and local tomography together with the existence of non-trivial reversible interactions between two such bits forces the ball to be three-dimensional, the Bloch ball.",
+    "sources": [
+     "mm11",
+     "db09"
+    ]
+   },
+   {
+    "text": "Classical probability theory satisfies all requirements except continuous reversibility, while real-vector-space quantum theory fails local tomography, so these two postulates carry most of the weight against the nearest competitors.",
+    "sources": [
+     "mm11",
+     "hw12"
+    ]
+   },
+   {
+    "text": "The derivation is restricted to finite dimensions; it does not reconstruct infinite-dimensional or field-theoretic quantum mechanics.",
+    "sources": [
+     "mm11"
+    ]
+   }
+  ],
+  "followups": [
+   "The requirement that all mathematically well-defined measurements are physically allowed (no-restriction hypothesis) is strong; how much of the result survives if the effect space is allowed to be smaller than the dual of the state space?",
+   "What is the physical content of 'equivalence of subsystems', and is there a natural theory in which two systems of equal capacity are inequivalent?",
+   "Why should local tomography hold for nature, given that it is a statement about composites that is hard to test independently of the tensor-product rule?",
+   "Does the restriction to finite dimensions hide anything essential, for example for continuous-variable quantum information?"
+  ]
+ },
+ {
+  "id": "dakic-brukner",
+  "problem": "Can quantum theory be recovered from a few statements about information, without assuming its mathematical structure? Dakić and Brukner postulate that an elementary system carries at most one bit of information and that all systems with the same information capacity are equivalent, that the state of a composite system is determined by local measurements (local tomography), and that any two pure states are connected by a continuous reversible transformation.",
+  "results": [
+   {
+    "text": "The axioms imply that the state space of an elementary system is a Euclidean ball of some dimension $d$, with classical bits corresponding to the degenerate case without continuous reversible dynamics.",
+    "sources": [
+     "db09"
+    ]
+   },
+   {
+    "text": "Imposing local tomography on two-bit systems, together with continuous reversible dynamics and the existence of entangled states, singles out $d=3$, which gives the qubit and hence quantum theory.",
+    "sources": [
+     "db09"
+    ]
+   },
+   {
+    "text": "Continuity of reversible transformations does real work: without it, a theory of classical bits satisfies the remaining postulates.",
+    "sources": [
+     "db09",
+     "hardy01"
+    ]
+   }
+  ],
+  "followups": [
+   "Is 'at most one bit per elementary system' a physical principle or a definition of what is meant by elementary?",
+   "The title asks whether entanglement is special: if a theory with $d\\neq 3$ balls had no entangled states, would it be ruled out by any principle other than the demand for entanglement?",
+   "How does the derivation extend from qubits to systems of arbitrary finite dimension, and are additional assumptions needed there?",
+   "Could the dimension $d=3$ of the Bloch ball be related to the three dimensions of physical space, or is the coincidence purely formal?"
+  ]
+ },
+ {
+  "id": "which-axiom",
+  "problem": "Different reconstructions single out quantum theory with different axiom sets, and each typically has one axiom that separates quantum from classical theory and one that separates it from other non-classical theories. The question is whether there is an invariant answer to which assumption does the work, or whether the answer depends on the framework and on which competitors one is trying to exclude.",
+  "results": [
+   {
+    "text": "In Hardy's axioms, continuity of reversible transformations separates quantum from classical theory, while simplicity selects $K=N^2$ among non-classical alternatives.",
+    "sources": [
+     "hardy01"
+    ]
+   },
+   {
+    "text": "In the Chiribella–D'Ariano–Perinotti derivation, purification is the only postulate that classical theory violates.",
+    "sources": [
+     "cdp11"
+    ]
+   },
+   {
+    "text": "In Masanes–Müller and Dakić–Brukner, continuous reversibility excludes classical theory and local tomography fixes the Bloch ball to be three-dimensional.",
+    "sources": [
+     "mm11",
+     "db09"
+    ]
+   },
+   {
+    "text": "Real-vector-space quantum theory satisfies most of these postulates but violates local tomography, so it is a standard test case for which axiom excludes it; quaternionic quantum theory runs into trouble with the composition of systems.",
+    "sources": [
+     "hw12",
+     "stu60",
+     "adler95"
+    ]
+   },
+   {
+    "text": "Generalized probabilistic theories provide a common setting in which the axioms of different reconstructions can be compared, since they all start from convex state spaces and effects.",
+    "sources": [
+     "barrett07"
+    ]
+   }
+  ],
+  "followups": [
+   "Is there a single framework in which all major reconstructions can be stated, so that their axiom sets can be compared as logical statements rather than informally?",
+   "Is there a minimal axiom set, in the sense that dropping any one axiom admits a known explicit non-quantum theory, and are those counterexample theories physically reasonable?",
+   "Do the different 'decisive' axioms (purification, continuity, local tomography) imply one another under the shared background assumptions?",
+   "How much of the work is done by background assumptions common to all reconstructions, such as finite dimension, convexity and the no-restriction hypothesis, rather than the advertised axioms?"
+  ]
+ },
+ {
+  "id": "reversibility",
+  "problem": "Most reconstructions distinguish quantum from classical theory by demanding that any two pure states are connected by a continuous family of reversible transformations. The question is whether a self-consistent probabilistic theory could have only a discrete group of reversible dynamics, and if so, what principle, if any, would rule it out as a description of nature.",
+  "results": [
+   {
+    "text": "Classical probability theory is consistent with only discrete reversible dynamics: its pure states are the vertices of a simplex and reversible maps can only permute them. Hardy's axioms without the word 'continuous' admit it.",
+    "sources": [
+     "hardy01"
+    ]
+   },
+   {
+    "text": "The stabilizer subtheory of quantum mechanics, with Clifford unitaries as reversible dynamics, is a self-contained, efficiently classically simulable theory with a finite set of pure states and a discrete reversible group.",
+    "sources": [
+     "gott98"
+    ]
+   },
+   {
+    "text": "Modal quantum theory over finite fields keeps superposition and a version of entanglement but has no continuous dynamics, giving another discrete toy model.",
+    "sources": [
+     "sw12"
+    ]
+   },
+   {
+    "text": "Boxworld, the generalized no-signalling theory containing PR boxes, is a consistent GPT in which reversible transformations are very limited, showing that reversibility is a strong constraint rather than a generic feature.",
+    "sources": [
+     "pr94"
+    ]
+   }
+  ],
+  "followups": [
+   "Is continuity of reversible dynamics empirically distinguishable from a fine but discrete group of transformations, given finite experimental precision?",
+   "Does continuous time evolution, for example via a strongly continuous one-parameter group as in Stone's theorem, by itself force continuous transitivity on pure states, or only continuity of particular orbits?",
+   "In theories with only discrete reversibility, which information-processing tasks (teleportation, error correction, computation) fail or become trivial?",
+   "Could continuity be emergent, for instance as a limit of discrete dynamics on large systems, and would the reconstructions survive such a weakening?"
+  ]
+ },
+ {
+  "id": "gpt",
+  "problem": "Generalized probabilistic theories describe a system by a convex set of states, a set of effects assigning probabilities linearly to states, and rules for composition and transformations. The question is to map this landscape: which theories are consistent, where classical and quantum theory sit, and which features thought to be distinctively quantum are in fact generic to non-classical GPTs.",
+  "results": [
+   {
+    "text": "Classical probability theories are exactly the GPTs whose state spaces are simplices, which is equivalent to every state having a unique decomposition into pure states.",
+    "sources": []
+   },
+   {
+    "text": "No-cloning and no-broadcasting are generic: they hold in every non-classical GPT, not only in quantum theory.",
+    "sources": [
+     "barrett07"
+    ]
+   },
+   {
+    "text": "Boxworld, in which the bipartite state space includes all no-signalling correlations, contains PR boxes that exceed the Tsirelson bound $2\\sqrt{2}$ for the CHSH expression and reach the algebraic maximum of 4.",
+    "sources": [
+     "barrett07",
+     "pr94",
+     "tsir80"
+    ]
+   },
+   {
+    "text": "Principles such as non-trivial communication complexity, information causality and macroscopic locality exclude PR boxes, but none is known to single out exactly the quantum set of correlations; the almost-quantum set satisfies several of them.",
+    "sources": [
+     "vd05",
+     "ic09",
+     "nw10",
+     "aq15"
+    ]
+   },
+   {
+    "text": "Experimental work can fit a GPT to data without assuming quantum theory, and current photonic data are consistent with a qubit state and effect space within small error bounds.",
+    "sources": [
+     "mazurek21"
+    ]
+   }
+  ],
+  "followups": [
+   "Which features of quantum information (entanglement, teleportation, contextuality, computational speed-up) are generic in GPTs and which are specific to quantum theory?",
+   "Is the convexity of the state space a physical assumption about the possibility of mixing preparations, or a consequence of how probabilities are assigned?",
+   "How should composition be defined in a GPT when local tomography fails, and is there a canonical choice of tensor product?",
+   "Is there a natural measure on the space of GPTs relative to which quantum theory is special, or is 'special' only defined by the principles we choose?"
+  ]
+ },
+ {
+  "id": "categorical",
+  "problem": "Categorical quantum mechanics asks which parts of quantum theory follow from compositional structure alone. Systems are objects, processes are morphisms, sequential and parallel composition give a symmetric monoidal category, and a dagger and compact structure encode adjoints and maximally entangled states. The question is what this abstract structure captures, and what it misses.",
+  "results": [
+   {
+    "text": "In dagger compact categories with biproducts, the correctness of protocols such as teleportation, entanglement swapping and logic-gate teleportation can be proved by equational or diagrammatic reasoning, without reference to matrices.",
+    "sources": [
+     "ac04"
+    ]
+   },
+   {
+    "text": "The category of finite-dimensional complex Hilbert spaces and linear maps is dagger compact, but so is the category of sets and relations, so the axioms also fit models that are not quantum and are in some respects closer to possibilistic theories.",
+    "sources": [
+     "ac04"
+    ]
+   },
+   {
+    "text": "Additional structure, such as a characterization of the scalars and limits, can be imposed to recover Hilbert spaces themselves.",
+    "sources": [
+     "hk22"
+    ]
+   }
+  ],
+  "followups": [
+   "Which physically meaningful statement holds in the category of finite-dimensional Hilbert spaces but fails in the category of relations, and can it be stated categorically?",
+   "Does the compact structure, which makes every system have a dual and a 'cup' state, correctly model infinite-dimensional systems, where maximally entangled states are not normalizable?",
+   "How are probabilities and the Born rule recovered from categorical structure, and is this step any less ad hoc than in the Hilbert space formalism?",
+   "Is the diagrammatic calculus a complete reasoning tool for quantum theory, or are there valid quantum identities it cannot derive?"
+  ]
+ },
+ {
+  "id": "heunen-kornell",
+  "problem": "Can the category of Hilbert spaces and bounded linear maps be characterised by axioms that make no reference to numbers, continuity or completeness? Heunen and Kornell work with a dagger symmetric monoidal category and impose conditions on its unit object, its biproducts, equalisers, kernels and colimits, asking whether these purely categorical conditions force the category to be that of real or complex Hilbert spaces.",
+  "results": [
+   {
+    "text": "A dagger symmetric monoidal category whose monoidal unit is a simple separator, which has finite dagger biproducts and dagger equalisers, in which every dagger monomorphism is a dagger kernel, and in which directed colimits of dagger monomorphisms exist, is equivalent to the category of real or complex Hilbert spaces with bounded linear maps.",
+    "sources": [
+     "hk22"
+    ]
+   },
+   {
+    "text": "The real or complex numbers are not assumed; the field of scalars emerges from the axioms, with Solèr's theorem doing the key work of excluding other fields.",
+    "sources": [
+     "hk22",
+     "soler95"
+    ]
+   },
+   {
+    "text": "The characterisation includes infinite-dimensional Hilbert spaces, and the analytic notions of continuity and completeness appear only as consequences.",
+    "sources": [
+     "hk22"
+    ]
+   }
+  ],
+  "followups": [
+   "Which of the categorical axioms has a direct operational meaning, for example the existence of directed colimits?",
+   "What extra condition separates complex from real Hilbert spaces in this setting, and is it the same physical principle (local tomography) that does so in GPT reconstructions?",
+   "Could a similar characterisation be given for the category of completely positive maps, which is where physical processes live, rather than for linear maps?",
+   "Is the morphism class of bounded maps the right choice for physics, given that most physical observables are unbounded operators?"
+  ]
+ },
+ {
+  "id": "soler",
+  "problem": "Quantum logic and lattice-theoretic approaches can recover, via Piron's representation theorem, a description of propositions as closed subspaces of an orthomodular space over some division ring with involution. The remaining question is which division ring and which kind of space: Solèr's theorem gives a condition under which only the classical cases remain.",
+  "results": [
+   {
+    "text": "If an infinite-dimensional orthomodular space over a division ring with involution contains an infinite orthonormal sequence, then the division ring is $\\mathbb{R}$, $\\mathbb{C}$ or the quaternions $\\mathbb{H}$, and the space is a Hilbert space over it.",
+    "sources": [
+     "soler95"
+    ]
+   },
+   {
+    "text": "The approach starts from the lattice of propositions introduced in quantum logic, so the input is the structure of yes-no questions rather than vectors or numbers.",
+    "sources": [
+     "bvn36",
+     "soler95"
+    ]
+   },
+   {
+    "text": "Solèr's theorem is used as a key step in the categorical characterisation of Hilbert spaces by Heunen and Kornell.",
+    "sources": [
+     "hk22"
+    ]
+   },
+   {
+    "text": "The theorem says nothing in finite dimensions, where orthomodular spaces exist over many other fields, so it does not by itself explain why quantum information uses $\\mathbb{C}$.",
+    "sources": [
+     "soler95"
+    ]
+   }
+  ],
+  "followups": [
+   "What is the physical meaning of an infinite orthonormal sequence, and would a universe with only finite-dimensional systems lose this route to the real, complex and quaternionic numbers?",
+   "Once $\\mathbb{R}$, $\\mathbb{C}$ and $\\mathbb{H}$ are reached, what principle chooses $\\mathbb{C}$ among them, and is it a statement about single systems or about composition?",
+   "Why should the propositions of a physical system form an orthomodular lattice with the covering property in the first place?",
+   "Does the theorem have an operational counterpart in the GPT framework, connecting lattice axioms to convex state spaces?"
+  ]
+ },
+ {
+  "id": "test-framework",
+  "problem": "How can quantum theory be tested as a framework rather than through particular Hamiltonians or states? The idea is to embed it in a larger family of theories, such as generalized probabilistic theories or theories with higher-order interference, and design experiments whose outcomes bound the parameters measuring deviation from the quantum case, while keeping track of which framework assumptions are not being tested.",
+  "results": [
+   {
+    "text": "Quantum theory predicts that interference is at most of second order: the Sorkin parameter combining one-, two- and three-path intensities vanishes. A triple-slit experiment with single photons bounded this parameter to about $10^{-2}$ of the expected second-order interference term.",
+    "sources": [
+     "sorkin94",
+     "sinha10"
+    ]
+   },
+   {
+    "text": "A theory-agnostic tomography of single-photon polarisation in the GPT framework found state and effect spaces consistent with those of a qubit, putting quantitative bounds on how far the true GPT could be from quantum theory.",
+    "sources": [
+     "mazurek21"
+    ]
+   },
+   {
+    "text": "Network Bell-type experiments test real-number quantum theory against complex quantum theory, under assumptions that the sources are independent and that composites are described by tensor products.",
+    "sources": [
+     "renou21"
+    ]
+   },
+   {
+    "text": "Loophole-free Bell tests exclude local hidden-variable theories without relying on quantum theory being correct, providing a framework-independent constraint.",
+    "sources": [
+     "hensen15",
+     "bell64"
+    ]
+   }
+  ],
+  "followups": [
+   "Triple-slit tests must account for non-classical (looped) paths that can mimic a non-zero Sorkin parameter; how sure can one be that a null result tests the Born rule and not only the approximations made in modelling paths?",
+   "The GPT approach assumes that preparations and measurements can be freely combined and that probabilities are linear in states; what experiment could test those assumptions themselves?",
+   "Which feature of Hilbert space (complex scalars, tensor products, the Born rule, linearity of dynamics) is currently least tightly constrained by experiment?",
+   "What would a positive deviation look like in data, and how would one rule out systematic errors in a theory-agnostic analysis?"
+  ]
+ },
+ {
+  "id": "complete",
+  "problem": "Is quantum theory complete, in the sense that no deeper theory could give more accurate predictions of measurement outcomes? A precise version requires defining what an extension is (a theory reproducing quantum statistics after averaging over extra variables) and what assumptions are made about locality, free choice of measurement settings and the relation between the quantum state and reality.",
+  "results": [
+   {
+    "text": "Bell's theorem and its loophole-free tests rule out extensions that are local in Bell's sense, under the assumption that measurement settings are independent of hidden variables.",
+    "sources": [
+     "bell64",
+     "hensen15"
+    ]
+   },
+   {
+    "text": "Colbeck and Renner show that, assuming measurement settings can be chosen freely relative to a causal structure, no extension of quantum theory can improve predictions; quantum theory is maximally informative in this sense.",
+    "sources": [
+     "cr11"
+    ]
+   },
+   {
+    "text": "Under preparation independence, the PBR theorem excludes models in which the quantum state is merely knowledge about an underlying state, which is another constraint on candidate completions.",
+    "sources": [
+     "pbr12"
+    ]
+   },
+   {
+    "text": "Deterministic nonlocal completions such as Bohmian mechanics reproduce quantum predictions, so the no-go results constrain rather than exclude completions; they do so by violating the free-choice assumption as formulated relative to a relativistic causal order.",
+    "sources": [
+     "cr11"
+    ]
+   }
+  ],
+  "followups": [
+   "What would a deeper theory be required to reproduce: only quantum statistics, or also the Hilbert-space structure of composite systems and dynamics?",
+   "Could a completion improve predictions in a regime where quantum theory has not been tested, such as large masses or strong gravity, without contradicting existing no-go theorems?",
+   "Is 'complete' a statement about predictions, about ontology, or about computation, and do the no-go theorems address all three?",
+   "Do the results on objective collapse models and their experimental bounds count as tests of completeness, or of a different question?"
+  ]
+ },
+ {
+  "id": "no-extension",
+  "problem": "Colbeck and Renner ask whether any theory that extends quantum theory can give better predictions for measurement outcomes than quantum theory itself. An extension supplies extra information $Z$ alongside the quantum state; it is assumed to be compatible with quantum statistics, and measurement choices are assumed to be free, meaning uncorrelated with any variable not in their causal future in a given causal structure.",
+  "results": [
+   {
+    "text": "Under the free-choice assumption and the correctness of quantum predictions, any extra information $Z$ is statistically independent of measurement outcomes given the quantum description, so no extension can improve predictions.",
+    "sources": [
+     "cr11"
+    ]
+   },
+   {
+    "text": "The proof uses chained Bell inequalities on maximally entangled states and then extends to general states; it relies on quantum correlations being nonlocal.",
+    "sources": [
+     "cr11",
+     "bell64"
+    ]
+   },
+   {
+    "text": "The result does not rule out deterministic theories such as Bohmian mechanics, which violate the free-choice assumption as formulated, nor superdeterministic models.",
+    "sources": [
+     "cr11"
+    ]
+   },
+   {
+    "text": "Related constraints come from the PBR theorem, which uses preparation independence instead of free choice, and from Kochen–Specker contextuality, which excludes noncontextual value assignments.",
+    "sources": [
+     "pbr12",
+     "ks67"
+    ]
+   }
+  ],
+  "followups": [
+   "The free-choice assumption is stated relative to a causal structure; how does the result change if the causal structure is not fixed in advance, as in indefinite causal order?",
+   "Which steps of the proof require exact quantum predictions, and how robust is the conclusion to small experimental deviations?",
+   "Is the free-choice assumption a physical hypothesis, a methodological necessity for doing science, or a definition that makes the result nearly tautological?",
+   "Could an extension improve predictions for a restricted set of measurements, for example ones not involved in any Bell-type scenario?"
+  ]
+ },
+ {
+  "id": "operational-form",
+  "problem": "Is there an agreed minimal operational core of quantum theory: a description in terms of preparations, transformations, measurements and outcome probabilities, with no commitment to an interpretation? If so, which mathematical objects belong to it (density operators, effects, channels, composition rules), and which formulations are merely equivalent presentations of it?",
+  "results": [
+   {
+    "text": "In finite dimensions, a widely used operational formulation takes states to be density operators, measurements to be POVMs with outcome probabilities $\\operatorname{tr}(\\rho E)$, and transformations to be completely positive trace-non-increasing maps.",
+    "sources": [
+     "busch03",
+     "choi75"
+    ]
+   },
+   {
+    "text": "Naimark and Stinespring dilations show that POVMs and channels can be represented as projective measurements and unitary dynamics on a larger system, so the 'minimal' and the 'unitary plus projective' formulations are operationally equivalent.",
+    "sources": [
+     "naimark40",
+     "stine55"
+    ]
+   },
+   {
+    "text": "Generalized probabilistic theories and operational-probabilistic theories give frameworks in which quantum theory appears as one point in a space of operational theories.",
+    "sources": [
+     "barrett07",
+     "cdp11"
+    ]
+   },
+   {
+    "text": "Algebraic formulations based on C*-algebras of observables, with Hilbert spaces arising via the GNS construction, and lattice-based quantum logic give alternative cores that emphasise observables or propositions rather than procedures.",
+    "sources": [
+     "gns43",
+     "bvn36"
+    ]
+   }
+  ],
+  "followups": [
+   "Is the complete positivity of physical transformations part of the minimal core, or an extra assumption about the possibility of entanglement with ancillas?",
+   "Does an operational formulation need a primitive notion of time order or causal structure, and how does that interact with frameworks for indefinite causal order?",
+   "Does the operational core require the Born rule as an axiom, or can it be derived, for example from Gleason-type arguments using noncontextuality?",
+   "Which formulation handles infinite-dimensional systems and quantum fields without adding structure that has no operational meaning?"
+  ]
+ },
+ {
+  "id": "physics-vs-math",
+  "problem": "For each axiom of quantum theory, the question is where it comes from: direct experimental evidence, a physical principle such as causality, symmetry or consistency, or mathematical convenience. The project's aim is to sort the assumptions into these categories and to state explicitly the hidden assumptions on which no-go theorems and reconstructions rely.",
+  "results": [
+   {
+    "text": "The use of complex numbers has been argued to be experimentally testable in network scenarios, but only under the assumptions that independent sources produce product states and that composites are described by tensor products.",
+    "sources": [
+     "renou21",
+     "hw12"
+    ]
+   },
+   {
+    "text": "The Born rule can be derived from noncontextual probability assignments via Gleason's theorem in Hilbert spaces of dimension at least 3, or in all dimensions when POVMs are allowed, so the content of the rule moves into the assumption of noncontextuality.",
+    "sources": [
+     "gleason57",
+     "busch03"
+    ]
+   },
+   {
+    "text": "Hermiticity of observables can be traded for other conditions, such as PT symmetry or pseudo-Hermiticity with respect to a modified inner product, showing that self-adjointness is partly a statement about which inner product is chosen.",
+    "sources": [
+     "bb98",
+     "most02"
+    ]
+   },
+   {
+    "text": "Complete positivity of reduced dynamics depends on assumptions about initial system-environment correlations, so it is not an unconditional physical law.",
+    "sources": [
+     "pech94",
+     "stine55"
+    ]
+   },
+   {
+    "text": "Reconstructions show that many structural features follow from operational principles, but they also rely on common background assumptions such as finite dimension and the no-restriction hypothesis.",
+    "sources": [
+     "hardy01",
+     "cdp11",
+     "mm11"
+    ]
+   }
+  ],
+  "followups": [
+   "For a given no-go theorem, what is the full list of assumptions, including ones about free choice, independence of sources and composition, and which of them could be tested?",
+   "Is the tensor-product rule for composite systems an empirical fact, a principle such as local tomography, or a convention about how subsystems are defined?",
+   "Which mathematical conveniences, such as completeness, separability or unbounded operators, cannot be distinguished from alternatives by any finite set of experiments?",
+   "Are some seemingly physical assumptions really choices of representation, analogous to gauge choices, and how would one recognise that?"
+  ]
+ }
+]

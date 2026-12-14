@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Only ℓ1 and ℓ2 survive · Quantum foundations</title>
+<meta name="description" content="For p other than 1 and 2, the only linear maps preserving the ℓp norm are signed permutations, so no rich reversible dynamics exist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111315);--ink:light-dark(#15171a,#e9eaec);--mut:light-dark(#5b5f66,#a2a7ae);--rule:light-dark(#e1e3e6,#2c2f34);--soft:light-dark(#f4f5f6,#1a1d21);--acc:light-dark(#0d7680,#5cc0c8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main,nav.top,footer{max-width:780px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+nav.top{display:flex;flex-wrap:wrap;gap:4px 10px;padding-top:24px;font-size:14px;color:var(--mut)}
+a{color:var(--acc);text-underline-offset:2px}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08}
+h1{font-size:clamp(32px,5vw,46px);margin:14px 0 12px}
+h2{font-size:24px;margin:40px 0 10px;padding-top:14px;border-top:1px solid var(--rule)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--mut)}
+.lede{font-size:19px;margin:0}
+.caveat{background:var(--soft);border-radius:8px;padding:14px 16px;margin-top:18px;font-size:16px}
+.caveat b{display:block;font-size:14px;color:var(--mut);font-weight:600;margin-bottom:2px}
+ul.res{list-style:none;padding:0;margin:0}
+ul.res li{padding:12px 0;border-bottom:1px solid var(--rule)}
+ul.res li:last-child{border-bottom:0}
+sup a{text-decoration:none;font-size:13px;padding:0 1px}
+ol.fu{padding-left:24px;margin:0}
+ol.fu li{margin:10px 0;padding-left:4px}
+ol.fu li::marker{color:var(--acc);font-weight:600}
+ol.refs{padding-left:24px;font-size:15px;color:var(--mut)}
+ol.refs li{margin:6px 0}
+.rel{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.rel a{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule);border-radius:99px;padding:6px 12px;font-size:15px;color:var(--ink);text-decoration:none;min-height:40px}
+.rel a:hover{border-color:var(--acc)}
+.pn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:48px 0 0;padding-top:16px;border-top:1px solid var(--rule);font-size:15px}
+.pn a{text-decoration:none}.pn span{display:block;color:var(--mut);font-size:13px}.pn .n{text-align:right}
+footer{color:var(--mut);font-size:14px;padding-top:28px;padding-bottom:40px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{text-align:left;padding:9px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mut)}
+.scroll{overflow-x:auto}
+.katex{font-size:1.05em}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Breadcrumb"><a href="../../">Quantum foundations map</a><span>›</span><a href="../">All nodes</a><span>›</span><span>Inner product &amp; distance</span></nav>
+<main>
+<h1>Only ℓ1 and ℓ2 survive</h1>
+<p class="pill"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg> Established · Proved, derived or demonstrated, with a source.</p>
+<p class="lede" style="margin-top:14px">For p other than 1 and 2, the only linear maps preserving the ℓp norm are signed permutations, so no rich reversible dynamics exist.<sup><a href="#ref-1">[1]</a></sup></p>
+<div class="caveat"><b>What it does not say</b>It assumes linear dynamics on finite-dimensional vectors; it does not exclude non-norm-based theories.</div>
+<p style="font-size:15px;color:var(--mut);margin-top:14px">From questions.md §3: Inner product, norm, and distance · <a href="../../#lp-isometries">Show on the map</a></p>
+
+<h2>Problem statement</h2>
+<p>Suppose states are vectors in $\mathbb{R}^n$ or $\mathbb{C}^n$ whose physical normalization is an $\ell^p$ norm, and reversible dynamics are linear maps preserving that norm. For which $p$ does the group of such maps contain more than finitely many elements up to phases, so that continuous reversible evolution is possible?</p>
+
+<h2>Known results</h2>
+<ul class="res"><li>For $p\neq 2$ every linear isometry of finite-dimensional $\ell^p$ is a generalized permutation matrix (a permutation composed with unimodular, or for real scalars sign, multipliers); for $p=2$ the isometries form the full orthogonal or unitary group.<sup><a href="#ref-1">[1]</a></sup></li><li>This includes $p=1$ on the whole vector space; the extra freedom of classical probability appears only when one restricts to nonnegative vectors, where the maps preserving the 1-norm of probability vectors are the stochastic matrices, which are not reversible in general.<sup><a href="#ref-1">[1]</a></sup></li><li>In infinite dimensions, the surjective isometries of $L^p$ spaces with $p\neq 2$ are weighted composition operators (Banach, Lamperti), so the rigidity persists beyond finite dimension.</li><li>The argument is used as a heuristic for why quantum theory sits at $p=2$: it is the only $\ell^p$ choice with a continuous group of norm-preserving linear maps on all vectors.<sup><a href="#ref-1">[1]</a></sup></li></ul>
+
+<h2>Follow-up questions</h2>
+<ol class="fu"><li>Why should the conserved quantity under reversible dynamics be a norm of the state vector at all, rather than, say, the set of outcome probabilities computed some other way?</li><li>If probabilities are given by $|x_i|^p$, what goes wrong beyond the isometry group, for instance with composite systems or measurement updates, and do these obstacles independently single out $p=2$?</li><li>Does the rigidity survive if one allows nonlinear but continuous norm-preserving dynamics, and would such dynamics necessarily allow signalling?</li><li>Is there a family of non-$\ell^p$ norms (for example norms with large but finite symmetry groups) that supports a nontrivial reversible theory, and what would its state space look like?</li></ol>
+
+<h2>Related nodes</h2><ul class="rel"><li><a href="../parallelogram/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Parallelogram law</a></li><li><a href="../wigner-thm/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Wigner&#x27;s theorem</a></li><li><a href="../inner-physical/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.3"/><path d="M0,-4.6A4.6,4.6 0 0 1 0,4.6Z" fill="var(--ink)"/></svg>Is the inner product physical?</a></li><li><a href="../helstrom/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Trace distance = discrimination</a></li><li><a href="../uhlmann/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Fidelity and Bures metrics</a></li><li><a href="../fvdg/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Trace distance ↔ fidelity</a></li><li><a href="../petz/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Petz: many monotone metrics</a></li><li><a href="../chentsov/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Classical Fisher is unique</a></li><li><a href="../stein/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Relative entropy from Stein</a></li><li><a href="../right-distance/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.8"/></svg>Which distance is correct?</a></li><li><a href="../resource-distance/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.8"/></svg>Distances from conversion cost</a></li></ul>
+
+<h2>Sources</h2><ol class="refs"><li id=ref-1>Aaronson (2004). <i>Is quantum mechanics an island in theoryspace?</i>. arXiv:quant-ph/0401062.</li></ol>
+
+<nav class="pn" aria-label="Neighbouring nodes in this branch">
+<div><a href="../parallelogram/"><span>Previous</span>Parallelogram law</a></div>
+<div class="n"><a href="../wigner-thm/"><span>Next</span>Wigner&#x27;s theorem</a></div>
+</nav>
+</main>
+<footer><p>Part of the <a href="../../">quantum foundations map</a>. Built from data/map.json and data/content by build_problems.py; statuses summarise the cited literature, not a verdict on interpretation.</p></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>{try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}}</script>
+</body>
+</html>

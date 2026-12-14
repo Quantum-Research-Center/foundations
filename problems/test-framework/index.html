@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testing the framework · Quantum foundations</title>
+<meta name="description" content="Experiments can bound how far nature lies from quantum theory inside the GPT landscape.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111315);--ink:light-dark(#15171a,#e9eaec);--mut:light-dark(#5b5f66,#a2a7ae);--rule:light-dark(#e1e3e6,#2c2f34);--soft:light-dark(#f4f5f6,#1a1d21);--acc:light-dark(#0d7680,#5cc0c8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main,nav.top,footer{max-width:780px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+nav.top{display:flex;flex-wrap:wrap;gap:4px 10px;padding-top:24px;font-size:14px;color:var(--mut)}
+a{color:var(--acc);text-underline-offset:2px}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08}
+h1{font-size:clamp(32px,5vw,46px);margin:14px 0 12px}
+h2{font-size:24px;margin:40px 0 10px;padding-top:14px;border-top:1px solid var(--rule)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--mut)}
+.lede{font-size:19px;margin:0}
+.caveat{background:var(--soft);border-radius:8px;padding:14px 16px;margin-top:18px;font-size:16px}
+.caveat b{display:block;font-size:14px;color:var(--mut);font-weight:600;margin-bottom:2px}
+ul.res{list-style:none;padding:0;margin:0}
+ul.res li{padding:12px 0;border-bottom:1px solid var(--rule)}
+ul.res li:last-child{border-bottom:0}
+sup a{text-decoration:none;font-size:13px;padding:0 1px}
+ol.fu{padding-left:24px;margin:0}
+ol.fu li{margin:10px 0;padding-left:4px}
+ol.fu li::marker{color:var(--acc);font-weight:600}
+ol.refs{padding-left:24px;font-size:15px;color:var(--mut)}
+ol.refs li{margin:6px 0}
+.rel{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.rel a{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule);border-radius:99px;padding:6px 12px;font-size:15px;color:var(--ink);text-decoration:none;min-height:40px}
+.rel a:hover{border-color:var(--acc)}
+.pn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:48px 0 0;padding-top:16px;border-top:1px solid var(--rule);font-size:15px}
+.pn a{text-decoration:none}.pn span{display:block;color:var(--mut);font-size:13px}.pn .n{text-align:right}
+footer{color:var(--mut);font-size:14px;padding-top:28px;padding-bottom:40px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{text-align:left;padding:9px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mut)}
+.scroll{overflow-x:auto}
+.katex{font-size:1.05em}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Breadcrumb"><a href="../../">Quantum foundations map</a><span>›</span><a href="../">All nodes</a><span>›</span><span>Reconstructions &amp; tests</span></nav>
+<main>
+<h1>Testing the framework</h1>
+<p class="pill"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.3"/><path d="M0,-4.6A4.6,4.6 0 0 1 0,4.6Z" fill="var(--ink)"/></svg> Partial · Settled in some cases, or only under extra assumptions.</p>
+<p class="lede" style="margin-top:14px">Experiments can bound how far nature lies from quantum theory inside the GPT landscape.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></p>
+<div class="caveat"><b>What it does not say</b>They test assumptions of the GPT framework, not of everything.</div>
+<p style="font-size:15px;color:var(--mut);margin-top:14px">From questions.md §14: Physics vs. mathematics · <a href="../../#test-framework">Show on the map</a></p>
+
+<h2>Problem statement</h2>
+<p>How can quantum theory be tested as a framework rather than through particular Hamiltonians or states? The idea is to embed it in a larger family of theories, such as generalized probabilistic theories or theories with higher-order interference, and design experiments whose outcomes bound the parameters measuring deviation from the quantum case, while keeping track of which framework assumptions are not being tested.</p>
+
+<h2>Known results</h2>
+<ul class="res"><li>Quantum theory predicts that interference is at most of second order: the Sorkin parameter combining one-, two- and three-path intensities vanishes. A triple-slit experiment with single photons bounded this parameter to about $10^{-2}$ of the expected second-order interference term.<sup><a href="#ref-3">[3]</a></sup><sup><a href="#ref-2">[2]</a></sup></li><li>A theory-agnostic tomography of single-photon polarisation in the GPT framework found state and effect spaces consistent with those of a qubit, putting quantitative bounds on how far the true GPT could be from quantum theory.<sup><a href="#ref-1">[1]</a></sup></li><li>Network Bell-type experiments test real-number quantum theory against complex quantum theory, under assumptions that the sources are independent and that composites are described by tensor products.<sup><a href="#ref-4">[4]</a></sup></li><li>Loophole-free Bell tests exclude local hidden-variable theories without relying on quantum theory being correct, providing a framework-independent constraint.<sup><a href="#ref-5">[5]</a></sup><sup><a href="#ref-6">[6]</a></sup></li></ul>
+
+<h2>Follow-up questions</h2>
+<ol class="fu"><li>Triple-slit tests must account for non-classical (looped) paths that can mimic a non-zero Sorkin parameter; how sure can one be that a null result tests the Born rule and not only the approximations made in modelling paths?</li><li>The GPT approach assumes that preparations and measurements can be freely combined and that probabilities are linear in states; what experiment could test those assumptions themselves?</li><li>Which feature of Hilbert space (complex scalars, tensor products, the Born rule, linearity of dynamics) is currently least tightly constrained by experiment?</li><li>What would a positive deviation look like in data, and how would one rule out systematic errors in a theory-agnostic analysis?</li></ol>
+
+<h2>Related nodes</h2><ul class="rel"><li><a href="../complete/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.8"/></svg>Is quantum theory complete?</a></li><li><a href="../no-extension/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-4.6,-4.6L4.6,4.6M4.6,-4.6L-4.6,4.6" stroke="var(--ink)" stroke-width="1.8"/></svg>No better extension</a></li><li><a href="../physics-vs-math/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-5.75L5.75,0L0,5.75L-5.75,0Z" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.6"/></svg>Physics or convention?</a></li></ul>
+
+<h2>Sources</h2><ol class="refs"><li id=ref-1>Mazurek, Pusey, Resch &amp; Spekkens (2021). <i>Experimentally bounding deviations from quantum theory in the landscape of generalized probabilistic theories</i>. PRX Quantum 2, 020302 (2021).</li><li id=ref-2>Sinha et al. (2010). <i>Ruling out multi-order interference in quantum mechanics</i>. Science 329, 418 (2010).</li><li id=ref-3>Sorkin (1994). <i>Quantum mechanics as quantum measure theory</i>. Mod. Phys. Lett. A 9, 3119 (1994).</li><li id=ref-4>Renou et al. (2021). <i>Quantum theory based on real numbers can be experimentally falsified</i>. Nature 600, 625 (2021).</li><li id=ref-5>Hensen et al. (2015). <i>Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres</i>. Nature 526, 682 (2015).</li><li id=ref-6>Bell (1964). <i>On the Einstein Podolsky Rosen paradox</i>. Physics 1, 195 (1964).</li></ol>
+
+<nav class="pn" aria-label="Neighbouring nodes in this branch">
+<div><a href="../soler/"><span>Previous</span>Solèr&#x27;s theorem</a></div>
+<div class="n"><a href="../complete/"><span>Next</span>Is quantum theory complete?</a></div>
+</nav>
+</main>
+<footer><p>Part of the <a href="../../">quantum foundations map</a>. Built from data/map.json and data/content by build_problems.py; statuses summarise the cited literature, not a verdict on interpretation.</p></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>{try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}}</script>
+</body>
+</html>

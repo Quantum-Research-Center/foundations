@@ -1,0 +1,520 @@
+[
+ {
+  "id": "local-tomography",
+  "problem": "Local tomography asks whether the state of a composite system AB is uniquely fixed by the joint statistics of local measurements on A and B. Equivalently, writing $K$ for the number of real parameters of an unnormalized state, does $K_{AB} = K_A K_B$ hold? The question is which scalar field (real, complex, quaternionic) makes standard Hilbert-space quantum theory satisfy this.",
+  "results": [
+   {
+    "text": "For complex quantum theory a d-level system has $K = d^2$, and $K_{AB} = K_A K_B$ holds exactly: product observables span all Hermitian operators on the tensor product, so local statistics fix the joint state.",
+    "sources": []
+   },
+   {
+    "text": "In real quantum theory $K = d(d+1)/2$, and $K_{AB} > K_A K_B$. Some composite states differ only in correlations that local product measurements cannot see; the theory is bilocally but not locally tomographic.",
+    "sources": [
+     "hw12"
+    ]
+   },
+   {
+    "text": "In quaternionic quantum theory $K = d(2d-1)$ for a single system, and no standard composition rule gives $K_{AB} = K_A K_B$, so the counting fails in the other direction or composites are not well defined.",
+    "sources": [
+     "hw12",
+     "adler95"
+    ]
+   },
+   {
+    "text": "In axiomatic reconstructions, local tomography (or the equivalent product rule for $K$) is one of the assumptions that singles out complex quantum theory from the other options.",
+    "sources": [
+     "hardy01",
+     "mm11",
+     "cdp11",
+     "barrett07"
+    ]
+   }
+  ],
+  "followups": [
+   "If composites are not built by the tensor product, as in some Jordan-algebraic frameworks, does local tomography still pick out the complex numbers uniquely?",
+   "Is local tomography a property of nature or an operational convenience? Could an experiment show non-local-tomographic holism directly, without assuming the tensor product?",
+   "Which other axioms of the reconstructions does local tomography rely on to fix the field? Can it be swapped for something weaker, such as bilocal tomography plus another principle?",
+   "In infinite dimensions or for fermionic systems, where parity superselection breaks local tomography even in complex theory, what becomes of the argument?"
+  ]
+ },
+ {
+  "id": "real-falsified",
+  "problem": "Can real-amplitude quantum theory be told apart from complex quantum theory by experiment alone? Here real QT means states and operators on real Hilbert spaces with composites built by the real tensor product. In a standard Bell scenario with one source it reproduces every complex prediction, so the question is whether a richer causal structure separates them.",
+  "results": [
+   {
+    "text": "Renou et al. consider an entanglement-swapping network with two independent sources and three parties. They derive a Bell-type quantity whose complex-quantum maximum is $6\\sqrt{2} \\approx 8.49$, while real QT with independent sources and tensor-product composition is bounded by about 7.66.",
+    "sources": [
+     "renou21"
+    ]
+   },
+   {
+    "text": "With a single source, real QT reproduces all complex correlations: complex conjugation can be absorbed into an extra real qubit shared between the parties. This is why one needs a network with independent sources to separate the two.",
+    "sources": [
+     "renou21"
+    ]
+   },
+   {
+    "text": "Photonic and superconducting-qubit experiments reported in 2022 observed values above the real-QT bound, under the assumptions of source independence and the standard composition rule.",
+    "sources": []
+   },
+   {
+    "text": "The conclusion depends on the composition rule. Real theories that compose systems differently, or that allow correlated sources, are not ruled out by these experiments.",
+    "sources": [
+     "hw12"
+    ]
+   }
+  ],
+  "followups": [
+   "How well can source independence be justified in a laboratory, and how much correlation between the sources would bring the observed values under the real bound?",
+   "Is the real tensor product the only reasonable composition rule for a real theory? What would a real theory have to give up to fit the data?",
+   "Which loopholes (detection, locality, freedom of choice) were closed in the experiments, and does the real-versus-complex question need all of them?",
+   "Does an analogous network test separate complex quantum theory from quaternionic or Jordan-algebraic theories?"
+  ]
+ },
+ {
+  "id": "real-single",
+  "problem": "Can a real Hilbert space reproduce all predictions of complex quantum theory for a single system? The construction views $\\mathbb{C}^d$ as $\\mathbb{R}^{2d}$ with an operator $J$ satisfying $J^2 = -1$ that represents multiplication by $i$. The question is what $J$ does physically and where the equivalence breaks.",
+  "results": [
+   {
+    "text": "Stueckelberg showed that quantum theory can be written on a real Hilbert space if there is an operator $J$ with $J^2 = -1$ that commutes with all observables. That recovers complex theory, with $J$ playing the role of $i$.",
+    "sources": [
+     "stu60"
+    ]
+   },
+   {
+    "text": "Realification sends a d-dimensional complex system to a 2d-dimensional real one. Unitaries become orthogonal maps commuting with $J$, and Born probabilities are unchanged, so no single-system experiment can tell the two descriptions apart.",
+    "sources": []
+   },
+   {
+    "text": "For composite systems the construction needs one $J$ for the whole system, not one per subsystem, so the simulation is not local. Hardy and Wootters describe real theory as having limited holism: some correlations are invisible to local measurements.",
+    "sources": [
+     "hw12"
+    ]
+   },
+   {
+    "text": "One can simulate complex quantum theory inside real quantum theory by adding a single global rebit that encodes real and imaginary parts and is shared by all parties. This simulation is non-local in the sense that matters for network tests.",
+    "sources": [
+     "renou21"
+    ]
+   }
+  ],
+  "followups": [
+   "If $J$ must commute with every observable, is it a superselection rule? What physical quantity, if any, does it correspond to?",
+   "Is time-reversal symmetry, realized antiunitarily in complex theory, the natural place where the complex structure shows itself physically?",
+   "Can a real theory with a different rule for composing $J$s reproduce all multipartite complex predictions while staying local?",
+   "Does the rebit simulation cost something measurable, such as dimension, communication or entanglement, that could be tested directly?"
+  ]
+ },
+ {
+  "id": "quaternions",
+  "problem": "Can quantum theory be formulated on Hilbert spaces over the quaternions $\\mathbb{H}$, and does it describe composite systems consistently? $\\mathbb{H}$ is an associative division algebra but not commutative, so linear maps, eigenvalues and tensor products need care. The question is whether quaternionic theory is a real alternative or is ruled out structurally.",
+  "results": [
+   {
+    "text": "Solèr's theorem: an infinite-dimensional orthomodular space with an infinite orthonormal sequence is a Hilbert space over $\\mathbb{R}$, $\\mathbb{C}$ or $\\mathbb{H}$. Quaternions are therefore one of only three options allowed by the lattice-theoretic route.",
+    "sources": [
+     "soler95"
+    ]
+   },
+   {
+    "text": "The Jordan, von Neumann and Wigner classification of finite-dimensional formally real Jordan algebras includes quaternionic Hermitian matrices as a family of irreducible observable algebras.",
+    "sources": [
+     "jnw34"
+    ]
+   },
+   {
+    "text": "Single-system quaternionic quantum mechanics is well defined and developed in detail by Adler. The trouble is composition: two quaternionic modules have no natural quaternionic tensor product, because $\\mathbb{H} \\otimes_{\\mathbb{R}} \\mathbb{H}$ is the matrix algebra $M_4(\\mathbb{R})$, not a division algebra.",
+    "sources": [
+     "adler95"
+    ]
+   },
+   {
+    "text": "Parameter counting shows that quaternionic systems would violate local tomography: the single-system state space has dimension $d(2d-1)$, which does not multiply under composition.",
+    "sources": [
+     "hw12"
+    ]
+   },
+   {
+    "text": "Composite constructions do exist, but each needs extra structure, for example a preferred complex subfield or composites that are not themselves quaternionic. None is accepted as canonical.",
+    "sources": [
+     "adler95"
+    ]
+   }
+  ],
+  "followups": [
+   "Which composition axiom exactly fails for quaternions: associativity, symmetry of the tensor product, or the existence of product states with product statistics?",
+   "If the composite of two quaternionic systems is allowed to be real or complex, is the resulting theory consistent and empirically distinguishable from complex QT?",
+   "Do quaternionic theories fit the categorical axioms for Hilbert spaces, or do those axioms rule out $\\mathbb{H}$ explicitly?",
+   "Could quaternionic structure appear only as an effective description, for example for systems with time-reversal symmetry where $T^2 = -1$?"
+  ]
+ },
+ {
+  "id": "finite-field",
+  "problem": "Which features of quantum theory survive if amplitudes live in a finite field such as $\\mathbb{Z}_p$? Finite fields have no ordering and no positive-definite inner product, so there is no Born rule with numerical probabilities. Schumacher and Westmoreland's modal quantum theory keeps only the distinction between possible and impossible outcomes.",
+  "results": [
+   {
+    "text": "In modal quantum theory, states are nonzero vectors in a finite-dimensional vector space over a finite field, up to scalar. Dynamics are invertible linear maps, and measurement outcomes are labelled only as possible or impossible.",
+    "sources": [
+     "sw12"
+    ]
+   },
+   {
+    "text": "Several information-theoretic features survive in this setting, including no-cloning, superdense coding and teleportation. That suggests they rest on linearity and the tensor product, not on complex numbers or probabilities.",
+    "sources": [
+     "sw12"
+    ]
+   },
+   {
+    "text": "Without an order structure there is no notion of positivity, no convex mixing and no probability. Any probabilistic content has to come from structure that finite fields lack.",
+    "sources": [
+     "sw12"
+    ]
+   },
+   {
+    "text": "Interference can be mimicked: combining amplitudes can make an outcome impossible that would otherwise be possible, a modal analogue of destructive interference.",
+    "sources": [
+     "sw12"
+    ]
+   }
+  ],
+  "followups": [
+   "Is there a finite-field model in which a Bell-type argument goes through modally, so that some outcome pattern is impossible for every local model but possible in the theory?",
+   "Do features that survive in modal QT necessarily survive in any linear theory over any field? If so, are they really quantum features?",
+   "What is the weakest algebraic structure on the scalars, such as an ordered field or a semiring, that is needed to bring back the Born rule?",
+   "Could $p$-adic amplitudes, which have a valuation but no order compatible with the field operations, sit between modal and probabilistic quantum theory?"
+  ]
+ },
+ {
+  "id": "nonlinear-signal",
+  "problem": "Suppose pure states evolve under a deterministic nonlinear map, as in Weinberg's generalization of quantum mechanics, while the measurement postulates and the tensor-product structure stay as usual. Does this let distant parties signal? The key point is that one density matrix can come from different ensembles of pure states, and a nonlinear map can treat those ensembles differently.",
+  "results": [
+   {
+    "text": "Weinberg proposed a nonlinear generalization in which the Hamiltonian becomes a real function on states, homogeneous of degree one, and he gave precision tests of it.",
+    "sources": [
+     "wein89"
+    ]
+   },
+   {
+    "text": "Gisin showed that in Weinberg's theory a distant party can choose a measurement on one half of an entangled pair and so pick which ensemble the other half is in. Nonlinear evolution then makes those ensembles distinguishable locally, which allows superluminal signalling.",
+    "sources": [
+     "gisin90"
+    ]
+   },
+   {
+    "text": "The argument applies to any deterministic nonlinear evolution of pure states combined with standard collapse. That is why no-signalling is often used as a reason for linearity of dynamics at the level of ensembles.",
+    "sources": [
+     "gisin90"
+    ]
+   },
+   {
+    "text": "Collapse models like GRW avoid the argument. They are nonlinear and stochastic for individual state vectors, but their average evolution of density matrices is linear, so they do not signal.",
+    "sources": [
+     "grw86"
+    ]
+   },
+   {
+    "text": "Nonlinear quantum mechanics also has complexity-theoretic consequences: it would make NP-complete problems efficiently solvable, which is sometimes taken as further evidence against it.",
+    "sources": [
+     "aar04"
+    ]
+   }
+  ],
+  "followups": [
+   "Does the signalling argument still go through if the measurement postulate is changed along with the dynamics, for example if collapse is replaced by something nonlinear too?",
+   "Is linearity on ensembles (density matrices) derivable from no-signalling alone, and which extra assumptions, such as complete positivity or the tensor product, does that derivation use?",
+   "Could a nonlinearity that is only active above some mass or complexity threshold escape detection and still be consistent with relativity?",
+   "Do nonlinear theories that are explicitly non-relativistic, with a preferred frame, become consistent once signalling is allowed in that frame?"
+  ]
+ },
+ {
+  "id": "linearity-exact",
+  "problem": "Is the linearity of quantum dynamics exact or only very accurate? Candidate deviations include deterministic nonlinear Schrödinger equations, like Weinberg's, and stochastic nonlinear collapse models. The empirical question is how tightly the size of any nonlinear term is bounded, and in which regimes it might hide.",
+  "results": [
+   {
+    "text": "Weinberg's framework gives a parameterized family of nonlinear corrections and proposes precision spectroscopy tests. Atomic and ion experiments in the years after it bounded the nonlinear terms to extremely small fractions of the relevant energy scales.",
+    "sources": [
+     "wein89"
+    ]
+   },
+   {
+    "text": "Deterministic nonlinear pure-state dynamics generically lead to superluminal signalling, which is a strong theoretical constraint on that kind of deviation.",
+    "sources": [
+     "gisin90"
+    ]
+   },
+   {
+    "text": "Collapse models such as GRW are a testable form of nonlinearity that is designed to matter only for macroscopic superpositions.",
+    "sources": [
+     "grw86"
+    ]
+   },
+   {
+    "text": "Underground X-ray measurements ruled out the parameter-free version of the Diósi–Penrose gravity-related collapse model. Versions with free parameters remain possible.",
+    "sources": [
+     "donadi21"
+    ]
+   },
+   {
+    "text": "Tests within the space of generalized probabilistic theories bound deviations from quantum predictions for prepare-and-measure statistics, independently of any specific nonlinear model.",
+    "sources": [
+     "mazurek21"
+    ]
+   }
+  ],
+  "followups": [
+   "Which regime is least tested: very massive superpositions, very long coherence times, or strong gravitational fields? Which experiment would push there?",
+   "If a tiny nonlinearity were found, would it change the state space (not a vector space) or only the dynamics?",
+   "Is there a principled way to bound all possible nonlinear deviations at once, not one model at a time?",
+   "Does the success of quantum error correction on many-qubit devices already constrain nonlinear terms that grow with system size?"
+  ]
+ },
+ {
+  "id": "global-phase",
+  "problem": "Two vectors $\\psi$ and $e^{i\\theta}\\psi$ give the same probabilities $|\\langle \\phi|\\psi\\rangle|^2$ for every outcome, so pure states are usually identified with rays, points of projective Hilbert space. The question is whether global phase is unobservable in principle, or only relative to how the system is embedded and compared.",
+  "results": [
+   {
+    "text": "Born probabilities and expectation values $\\langle \\psi|A|\\psi\\rangle$ do not change under $\\psi \\mapsto e^{i\\theta}\\psi$, so the space of pure states is the projective space $\\mathbb{CP}^{d-1}$.",
+    "sources": []
+   },
+   {
+    "text": "Wigner's theorem: any bijection of rays that preserves transition probabilities comes from a unitary or antiunitary operator, unique up to a phase. Symmetries therefore act through projective representations.",
+    "sources": [
+     "wig31",
+     "barg64"
+    ]
+   },
+   {
+    "text": "A phase that is global for a subsystem becomes relative once the subsystem is put in superposition with another branch. The sign change of a spin-1/2 under a $2\\pi$ rotation, for example, is visible in interferometry.",
+    "sources": []
+   },
+   {
+    "text": "Phase can also be acquired geometrically: a cyclic evolution in projective space gives a phase that depends only on the path, and it is observable through interference.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Is there an operational test that shows the phase of a single system without using a reference system? If not, is unobservability simply relationality?",
+   "Superselection rules, like the one between bosons and fermions, forbid certain relative phases. Are they fundamental, or the result of not having the right reference frame?",
+   "If physical states are rays, why is the theory formulated on the vector space at all? What would a calculus defined directly on projective space look like?",
+   "Does the projective structure explain why symmetry groups appear through central extensions, such as SU(2) for rotations?"
+  ]
+ },
+ {
+  "id": "kahler",
+  "problem": "Projective Hilbert space $\\mathbb{CP}^{d-1}$ is a Kähler manifold: it has a Riemannian (Fubini–Study) metric, a symplectic form and a compatible complex structure. The question is how much of quantum mechanics can be phrased in this geometry alone, and whether the geometry could serve as the starting point instead of the linear structure.",
+  "results": [
+   {
+    "text": "Kibble showed that Schrödinger evolution is a Hamiltonian flow on projective space, with the expectation value of the Hamiltonian as the Hamiltonian function. Quantum dynamics thus looks like classical mechanics on a curved phase space.",
+    "sources": [
+     "kibble79"
+    ]
+   },
+   {
+    "text": "Ashtekar and Schilling showed that observables correspond to real functions on projective space whose Hamiltonian flows are also isometries of the Fubini–Study metric. Uncertainty relations and the probabilistic interpretation are coded in the metric.",
+    "sources": [
+     "as99"
+    ]
+   },
+   {
+    "text": "The Fubini–Study geodesic distance between two pure states is $\\arccos|\\langle \\psi|\\phi\\rangle|$, so transition probabilities are geometric quantities.",
+    "sources": [
+     "as99"
+    ]
+   },
+   {
+    "text": "Since general Hamiltonian functions are allowed in this setting, the geometric framework naturally hosts nonlinear generalizations like Weinberg's. Linearity corresponds to the extra requirement that the flow preserve the metric.",
+    "sources": [
+     "kibble79",
+     "wein89"
+    ]
+   }
+  ],
+  "followups": [
+   "Can the Born rule be derived from the Kähler geometry alone, or must it be added? What exactly does the geometry fix about probabilities?",
+   "Could one start from a general Kähler manifold and recover projective Hilbert space from physical requirements, such as no-signalling or composition?",
+   "How do composite systems look geometrically? Is the Segre embedding of product states the right geometric counterpart of the tensor product?",
+   "What happens to the geometric picture for mixed states, where there is no unique monotone metric?"
+  ]
+ },
+ {
+  "id": "dimension-witness",
+  "problem": "Can the Hilbert-space dimension of an unknown system be certified from observed statistics alone, without trusting the devices that prepare and measure it? A dimension witness is a linear function of the observed probabilities whose maximum over d-dimensional systems is below its maximum over higher-dimensional ones. The question is what can be certified and under which assumptions.",
+  "results": [
+   {
+    "text": "Gallego, Brunner, Hadley and Acín introduced device-independent dimension witnesses in the prepare-and-measure scenario. They distinguish classical from quantum systems of the same dimension, as well as different dimensions.",
+    "sources": [
+     "gallego10"
+    ]
+   },
+   {
+    "text": "Witnesses give lower bounds only: high-dimensional systems can always reproduce low-dimensional statistics, so an observed value can never prove that the dimension is at most d.",
+    "sources": [
+     "gallego10"
+    ]
+   },
+   {
+    "text": "In Bell scenarios, the Tsirelson bound and its generalizations relate maximal violations to the structure of the shared state. Some correlations can only be approached, not reached, in finite dimensions.",
+    "sources": [
+     "tsir80"
+    ]
+   },
+   {
+    "text": "MIP* = RE implies that the closure of finite-dimensional tensor-product correlations is strictly smaller than the commuting-operator set. There are therefore nonlocal games whose optimal quantum value needs unbounded dimension to approach.",
+    "sources": [
+     "mipre"
+    ]
+   }
+  ],
+  "followups": [
+   "Prepare-and-measure witnesses assume that the dimension of the communicated system is the resource being bounded. Is Hilbert-space dimension the right operational quantity, or is it information capacity?",
+   "How do shared randomness and memory effects between rounds change which dimension claims are certifiable?",
+   "Is there an operational definition of a qubit that does not mention a two-dimensional Hilbert space, for example the smallest system able to violate a given witness?",
+   "Could dimension witnesses distinguish real from complex quantum systems of the same dimension?"
+  ]
+ },
+ {
+  "id": "need-infinite",
+  "problem": "Quantum information theory is mostly developed in finite dimensions, while physics uses infinite-dimensional spaces (modes of light, particles in space, fields). The question is whether any core statement of quantum information truly needs infinite dimensions, or whether everything reduces to finite cut-offs with controlled error.",
+  "results": [
+   {
+    "text": "The canonical commutation relation cannot hold in finite dimensions: the trace of a commutator is zero, but the trace of $i\\hbar\\mathbb{1}$ is not. Continuous-variable systems are therefore infinite-dimensional by necessity.",
+    "sources": [
+     "wiel49"
+    ]
+   },
+   {
+    "text": "MIP* = RE shows that commuting-operator correlations can be strictly more than limits of finite-dimensional tensor-product correlations. This is a precise sense in which infinite-dimensional, non-tensor-product models matter.",
+    "sources": [
+     "mipre"
+    ]
+   },
+   {
+    "text": "In infinite dimensions the von Neumann entropy is discontinuous in trace norm and can be infinite. Continuity bounds and capacity formulas typically need energy constraints to stay meaningful.",
+    "sources": []
+   },
+   {
+    "text": "For finitely many bosonic modes, Stone–von Neumann uniqueness fixes the representation, so energy-bounded continuous-variable protocols can usually be approximated by finite-dimensional truncations.",
+    "sources": [
+     "vn31"
+    ]
+   }
+  ],
+  "followups": [
+   "Is there a finite-dimensional theory that reproduces all experimentally accessible continuous-variable results to any required accuracy? Would it treat the canonical commutation relation as only approximate?",
+   "Does the separation in MIP* = RE correspond to anything physically realizable, or only to the mathematics of commuting operators?",
+   "Which quantum information results depend on separability of the Hilbert space, and what breaks for non-separable spaces in field theory?",
+   "Do energy constraints play the same role in infinite dimensions as dimension in finite dimensions? Is there a precise dictionary?"
+  ]
+ },
+ {
+  "id": "ccr-unbounded",
+  "problem": "Can position and momentum satisfy $[x,p] = i\\hbar\\mathbb{1}$ as bounded operators on a Hilbert space? If not, they must be unbounded and defined only on dense domains, which brings in domain questions, self-adjoint extensions and the gap between symmetric and self-adjoint operators. The question is whether this is physics or an artifact of the formalism.",
+  "results": [
+   {
+    "text": "Wielandt (and independently Wintner) proved that no bounded operators on a Banach algebra with unit can satisfy $[x,p] = i\\hbar\\mathbb{1}$, so at least one of x and p must be unbounded.",
+    "sources": [
+     "wiel49"
+    ]
+   },
+   {
+    "text": "In finite dimensions the canonical commutation relation fails for an even simpler reason: taking the trace of both sides gives 0 on the left and $i\\hbar d$ on the right.",
+    "sources": []
+   },
+   {
+    "text": "The Weyl form uses the bounded unitaries $e^{iax}$ and $e^{ibp}$ and avoids domain problems. By Stone's theorem, these one-parameter unitary groups correspond to self-adjoint generators.",
+    "sources": [
+     "stone32",
+     "vn31"
+    ]
+   },
+   {
+    "text": "The commutation relation on a common dense domain does not imply the Weyl relations: there are known pairs of self-adjoint operators satisfying it on a dense invariant domain whose exponentials do not satisfy the Weyl form.",
+    "sources": []
+   },
+   {
+    "text": "The finite-dimensional analogue is the clock and shift matrices, which satisfy a Weyl-type relation with a root of unity. This is the basis of the discrete phase-space methods used in quantum information.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Is the commutation relation or its Weyl form the physically basic statement? Which one do experiments actually test?",
+   "Since no measurement ever yields an arbitrarily large position, should unboundedness be seen as an idealization? What is lost by working with bounded functions of x and p only?",
+   "Can discrete clock-and-shift systems in large dimension d approximate the continuous canonical commutation relation in a controlled way, and in what topology?",
+   "Are domain subtleties, such as the choice of self-adjoint extension, ever physically observable, for example as boundary conditions in a box?"
+  ]
+ },
+ {
+  "id": "stone-vn",
+  "problem": "Given a system with n canonical degrees of freedom, is the Hilbert-space representation of the canonical commutation relations unique? The Stone–von Neumann theorem answers this for the Weyl form. The question is when uniqueness holds, and what physics enters when it fails.",
+  "results": [
+   {
+    "text": "For finitely many degrees of freedom, every irreducible strongly continuous representation of the Weyl relations is unitarily equivalent to the Schrödinger representation on $L^2(\\mathbb{R}^n)$.",
+    "sources": [
+     "vn31",
+     "stone32"
+    ]
+   },
+   {
+    "text": "For infinitely many degrees of freedom, as in quantum field theory and the thermodynamic limit, there are uncountably many unitarily inequivalent representations, such as Fock and non-Fock ones. Choosing one is a physical input.",
+    "sources": []
+   },
+   {
+    "text": "Uniqueness also fails if configuration space is not $\\mathbb{R}^n$: for a particle on a circle, inequivalent representations are labelled by an angle that has the physical meaning of an Aharonov–Bohm flux.",
+    "sources": []
+   },
+   {
+    "text": "The finite-dimensional analogue holds: the discrete Heisenberg–Weyl group has an essentially unique irreducible representation of dimension d for each nontrivial central character.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "When uniqueness fails, as in field theory, is there a principled way to pick the right representation, or does the representation encode the physical vacuum and so become part of the state?",
+   "Does the algebraic approach, which works with the abstract algebra and lets representations come from states via GNS, make Hilbert space a derived concept rather than a basic one?",
+   "Is the uniqueness theorem the real reason quantum mechanics feels representation-independent, and does quantum information need anything stronger?",
+   "Do inequivalent representations have any operational meaning in a quantum information task, for example as distinct resources?"
+  ]
+ },
+ {
+  "id": "finitist",
+  "problem": "Could a theory with only finite-dimensional Hilbert spaces, discrete time and possibly finite scalar structures reproduce every observation? Continuum ingredients such as real and complex numbers, unbounded operators, continuous symmetries and infinite-dimensional spaces are then idealizations. The question is whether they can be removed in principle, and what would be lost.",
+  "results": [
+   {
+    "text": "Many axiomatic reconstructions derive finite-dimensional complex quantum theory from operational principles, so finite dimensions are a natural setting for the core of quantum information.",
+    "sources": [
+     "hardy01",
+     "mm11",
+     "cdp11"
+    ]
+   },
+   {
+    "text": "The Bekenstein bound suggests that a region of bounded size and energy holds only finitely much entropy, which supports finite effective dimension for bounded systems.",
+    "sources": [
+     "bek81"
+    ]
+   },
+   {
+    "text": "Solèr's theorem forces the scalar field to be $\\mathbb{R}$, $\\mathbb{C}$ or $\\mathbb{H}$ only in infinite dimensions. Finite-dimensional lattice-theoretic frameworks therefore allow more exotic scalars.",
+    "sources": [
+     "soler95"
+    ]
+   },
+   {
+    "text": "The canonical commutation relation cannot hold in finite dimensions, and noncompact simple groups such as the Lorentz group have no nontrivial finite-dimensional unitary representations. A finitist theory must treat both as emergent.",
+    "sources": [
+     "wiel49"
+    ]
+   },
+   {
+    "text": "Modal quantum theory over finite fields shows that much of the information-theoretic structure survives with finite scalars, at the cost of probabilities.",
+    "sources": [
+     "sw12"
+    ]
+   }
+  ],
+  "followups": [
+   "Can probabilities be treated as finite-precision frequencies so that finite scalars suffice, or does the Born rule need continuum values for consistency?",
+   "If Lorentz symmetry emerges only approximately in a finitist theory, what experimental signatures should appear, and at what scales?",
+   "Is the continuum required for the dynamics or only for the description? Can every continuous-time unitary be replaced by a discrete gate set without detectable error?",
+   "Does a finitist theory have to give up exact no-go theorems, like Bell's, or survive them because they only need finitely many outcomes?"
+  ]
+ }
+]

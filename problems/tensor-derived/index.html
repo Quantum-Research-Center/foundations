@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tensor product from axioms · Quantum foundations</title>
+<meta name="description" content="In operational reconstructions, the tensor-product rule follows from local tomography and related axioms.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111315);--ink:light-dark(#15171a,#e9eaec);--mut:light-dark(#5b5f66,#a2a7ae);--rule:light-dark(#e1e3e6,#2c2f34);--soft:light-dark(#f4f5f6,#1a1d21);--acc:light-dark(#0d7680,#5cc0c8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main,nav.top,footer{max-width:780px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+nav.top{display:flex;flex-wrap:wrap;gap:4px 10px;padding-top:24px;font-size:14px;color:var(--mut)}
+a{color:var(--acc);text-underline-offset:2px}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08}
+h1{font-size:clamp(32px,5vw,46px);margin:14px 0 12px}
+h2{font-size:24px;margin:40px 0 10px;padding-top:14px;border-top:1px solid var(--rule)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--mut)}
+.lede{font-size:19px;margin:0}
+.caveat{background:var(--soft);border-radius:8px;padding:14px 16px;margin-top:18px;font-size:16px}
+.caveat b{display:block;font-size:14px;color:var(--mut);font-weight:600;margin-bottom:2px}
+ul.res{list-style:none;padding:0;margin:0}
+ul.res li{padding:12px 0;border-bottom:1px solid var(--rule)}
+ul.res li:last-child{border-bottom:0}
+sup a{text-decoration:none;font-size:13px;padding:0 1px}
+ol.fu{padding-left:24px;margin:0}
+ol.fu li{margin:10px 0;padding-left:4px}
+ol.fu li::marker{color:var(--acc);font-weight:600}
+ol.refs{padding-left:24px;font-size:15px;color:var(--mut)}
+ol.refs li{margin:6px 0}
+.rel{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.rel a{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule);border-radius:99px;padding:6px 12px;font-size:15px;color:var(--ink);text-decoration:none;min-height:40px}
+.rel a:hover{border-color:var(--acc)}
+.pn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:48px 0 0;padding-top:16px;border-top:1px solid var(--rule);font-size:15px}
+.pn a{text-decoration:none}.pn span{display:block;color:var(--mut);font-size:13px}.pn .n{text-align:right}
+footer{color:var(--mut);font-size:14px;padding-top:28px;padding-bottom:40px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{text-align:left;padding:9px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mut)}
+.scroll{overflow-x:auto}
+.katex{font-size:1.05em}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Breadcrumb"><a href="../../">Quantum foundations map</a><span>›</span><a href="../">All nodes</a><span>›</span><span>Composition &amp; correlation</span></nav>
+<main>
+<h1>Tensor product from axioms</h1>
+<p class="pill"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.3"/><path d="M0,-4.6A4.6,4.6 0 0 1 0,4.6Z" fill="var(--ink)"/></svg> Partial · Settled in some cases, or only under extra assumptions.</p>
+<p class="lede" style="margin-top:14px">In operational reconstructions, the tensor-product rule follows from local tomography and related axioms.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></p>
+<div class="caveat"><b>What it does not say</b>Drop local tomography and other composition rules become possible.</div>
+<p style="font-size:15px;color:var(--mut);margin-top:14px">From questions.md §7: Composite systems and the tensor product · <a href="../../#tensor-derived">Show on the map</a></p>
+
+<h2>Problem statement</h2>
+<p>Quantum theory postulates that two systems with Hilbert spaces $\mathcal H_A$ and $\mathcal H_B$ combine into $\mathcal H_A \otimes \mathcal H_B$. In the generalized probabilistic theory (GPT) framework one asks whether this rule can instead be derived from operational requirements on how states and effects of the parts determine those of the whole, such as local tomography (joint states are fixed by statistics of local measurements), no-signalling, and associativity of composition.</p>
+
+<h2>Known results</h2>
+<ul class="res"><li>In Hardy&#x27;s reconstruction the number of parameters $K$ needed to specify a state satisfies $K_{AB}=K_AK_B$ and the number of distinguishable states satisfies $N_{AB}=N_AN_B$; these composition axioms, together with the others, single out complex quantum theory with its tensor-product rule.<sup><a href="#ref-1">[1]</a></sup></li><li>Masanes and Müller derive finite-dimensional quantum theory, including the tensor-product composite, from requirements that include local tomography, continuous reversibility and the existence of a finite information unit.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-3">[3]</a></sup></li><li>Local tomography fails in real-amplitude quantum theory: composite real systems have more parameters than the product of the local ones, so the counting $K_{AB}=K_AK_B$ is precisely what separates complex from real quantum theory.<sup><a href="#ref-4">[4]</a></sup><sup><a href="#ref-5">[5]</a></sup></li><li>In general GPTs the composite state space is not fixed by the local ones: with local tomography it must lie between the minimal tensor product (separable states only) and the maximal tensor product (all no-signalling states, as in boxworld), and further axioms are needed to land on the quantum composite.<sup><a href="#ref-6">[6]</a></sup></li><li>Categorical approaches recover the category of Hilbert spaces, with its monoidal product, from axioms on a dagger monoidal category rather than from probabilistic assumptions.<sup><a href="#ref-7">[7]</a></sup><sup><a href="#ref-8">[8]</a></sup></li></ul>
+
+<h2>Follow-up questions</h2>
+<ol class="fu"><li>Is local tomography an empirical fact, or a convention about what counts as one system and what counts as a joint measurement?</li><li>Which reconstructions use local tomography only to fix the composite, and which use it implicitly elsewhere, for example to fix the field of scalars?</li><li>If the true theory were only bilocally tomographic, which experiment would first reveal the extra holistic parameters?</li><li>Does the derivation survive in infinite dimensions, where the tensor product itself must be chosen among inequivalent completions?</li></ol>
+
+<h2>Related nodes</h2><ul class="rel"><li><a href="../mip-re/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><rect x="-4.14" y="-4.14" width="8.28" height="8.28" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.6"/></svg>MIP* = RE</a></li><li><a href="../tsirelson-finite/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Equivalence in finite dimensions</a></li><li><a href="../virtual-subsystems/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Subsystems are chosen</a></li><li><a href="../mereology/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.8"/></svg>Preferred factorization?</a></li><li><a href="../identical-particles/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-5.75L5.75,0L0,5.75L-5.75,0Z" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.6"/></svg>Entanglement of identical particles</a></li><li><a href="../exponential/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-5.75L5.75,0L0,5.75L-5.75,0Z" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.6"/></svg>Is the exponential space real?</a></li></ul>
+
+<h2>Sources</h2><ol class="refs"><li id=ref-1>Hardy (2001). <i>Quantum theory from five reasonable axioms</i>. arXiv:quant-ph/0101012.</li><li id=ref-2>Masanes &amp; Müller (2011). <i>A derivation of quantum theory from physical requirements</i>. New J. Phys. 13, 063001 (2011).</li><li id=ref-3>Chiribella, D&#x27;Ariano &amp; Perinotti (2011). <i>Informational derivation of quantum theory</i>. Phys. Rev. A 84, 012311 (2011).</li><li id=ref-4>Hardy &amp; Wootters (2012). <i>Limited holism and real-vector-space quantum theory</i>. Found. Phys. 42, 454 (2012).</li><li id=ref-5>Stueckelberg (1960). <i>Quantum theory in real Hilbert space</i>. Helv. Phys. Acta 33, 727 (1960).</li><li id=ref-6>Barrett (2007). <i>Information processing in generalized probabilistic theories</i>. Phys. Rev. A 75, 032304 (2007).</li><li id=ref-7>Abramsky &amp; Coecke (2004). <i>A categorical semantics of quantum protocols</i>. Proc. LICS 2004, 415.</li><li id=ref-8>Heunen &amp; Kornell (2022). <i>Axioms for the category of Hilbert spaces</i>. Proc. Natl. Acad. Sci. 119, e2117024119 (2022).</li></ol>
+
+<nav class="pn" aria-label="Neighbouring nodes in this branch">
+<div></div>
+<div class="n"><a href="../mip-re/"><span>Next</span>MIP* = RE</a></div>
+</nav>
+</main>
+<footer><p>Part of the <a href="../../">quantum foundations map</a>. Built from data/map.json and data/content by build_problems.py; statuses summarise the cited literature, not a verdict on interpretation.</p></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>{try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}}</script>
+</body>
+</html>

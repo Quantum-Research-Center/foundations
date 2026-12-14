@@ -1,0 +1,433 @@
+[
+ {
+  "id": "parallelogram",
+  "problem": "Given a real or complex vector space with a norm, when is there an inner product whose induced norm is exactly that norm? The question matters because the Hilbert-space formalism presupposes an inner product, whereas a norm or a metric is the weaker structure one might hope to justify operationally.",
+  "results": [
+   {
+    "text": "A norm is induced by an inner product if and only if it satisfies the parallelogram law $\\|x+y\\|^2+\\|x-y\\|^2=2\\|x\\|^2+2\\|y\\|^2$ for all vectors; the inner product is then recovered uniquely by the polarization identity (real or complex form).",
+    "sources": [
+     "jvn35"
+    ]
+   },
+   {
+    "text": "The condition is two-dimensional: a norm comes from an inner product as soon as its restriction to every two-dimensional subspace does.",
+    "sources": [
+     "jvn35"
+    ]
+   },
+   {
+    "text": "Among the $\\ell^p$ norms on spaces of dimension at least 2, only $p=2$ satisfies the parallelogram law.",
+    "sources": []
+   },
+   {
+    "text": "In finite dimensions, a norm whose isometry group acts transitively on the unit sphere is induced by an inner product, since a compact isometry group preserves an averaged inner product whose sphere must then coincide with the norm sphere. For separable infinite-dimensional Banach spaces the analogous statement is Mazur's rotation problem, which is still open.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Is there an operational reading of the parallelogram law, for example as a statement about how distinguishability of $x+y$ and $x-y$ trades off against that of $x$ and $y$?",
+   "Since only rays and squared moduli are observed, should the parallelogram law be imposed on vectors at all, or is there an analogous characterization stated purely on projective space or on density matrices?",
+   "Does the transitivity argument (enough reversible symmetries forces an inner product) give a cleaner physical route to the inner product than the parallelogram law, and what does it need in infinite dimensions where Mazur's problem is open?",
+   "Which reconstruction axioms in generalized probabilistic theories play the role of the parallelogram law, i.e. at what point does a self-dual Euclidean structure enter?"
+  ]
+ },
+ {
+  "id": "lp-isometries",
+  "problem": "Suppose states are vectors in $\\mathbb{R}^n$ or $\\mathbb{C}^n$ whose physical normalization is an $\\ell^p$ norm, and reversible dynamics are linear maps preserving that norm. For which $p$ does the group of such maps contain more than finitely many elements up to phases, so that continuous reversible evolution is possible?",
+  "results": [
+   {
+    "text": "For $p\\neq 2$ every linear isometry of finite-dimensional $\\ell^p$ is a generalized permutation matrix (a permutation composed with unimodular, or for real scalars sign, multipliers); for $p=2$ the isometries form the full orthogonal or unitary group.",
+    "sources": [
+     "aar04"
+    ]
+   },
+   {
+    "text": "This includes $p=1$ on the whole vector space; the extra freedom of classical probability appears only when one restricts to nonnegative vectors, where the maps preserving the 1-norm of probability vectors are the stochastic matrices, which are not reversible in general.",
+    "sources": [
+     "aar04"
+    ]
+   },
+   {
+    "text": "In infinite dimensions, the surjective isometries of $L^p$ spaces with $p\\neq 2$ are weighted composition operators (Banach, Lamperti), so the rigidity persists beyond finite dimension.",
+    "sources": []
+   },
+   {
+    "text": "The argument is used as a heuristic for why quantum theory sits at $p=2$: it is the only $\\ell^p$ choice with a continuous group of norm-preserving linear maps on all vectors.",
+    "sources": [
+     "aar04"
+    ]
+   }
+  ],
+  "followups": [
+   "Why should the conserved quantity under reversible dynamics be a norm of the state vector at all, rather than, say, the set of outcome probabilities computed some other way?",
+   "If probabilities are given by $|x_i|^p$, what goes wrong beyond the isometry group, for instance with composite systems or measurement updates, and do these obstacles independently single out $p=2$?",
+   "Does the rigidity survive if one allows nonlinear but continuous norm-preserving dynamics, and would such dynamics necessarily allow signalling?",
+   "Is there a family of non-$\\ell^p$ norms (for example norms with large but finite symmetry groups) that supports a nontrivial reversible theory, and what would its state space look like?"
+  ]
+ },
+ {
+  "id": "wigner-thm",
+  "problem": "Let $\\mathcal{H}$ be a complex Hilbert space and $P(\\mathcal{H})$ its space of rays. Which maps $T:P(\\mathcal{H})\\to P(\\mathcal{H})$ preserve the transition probability $|\\langle\\phi|\\psi\\rangle|^2$, and how are they represented on $\\mathcal{H}$ itself? This is the basis for representing symmetries by operators.",
+  "results": [
+   {
+    "text": "Every bijection of rays preserving transition probabilities is induced by an operator on $\\mathcal{H}$ that is either unitary or antiunitary, and this operator is unique up to a global phase.",
+    "sources": [
+     "wig31",
+     "barg64"
+    ]
+   },
+   {
+    "text": "Bargmann gave a rigorous proof and pointed out that Wigner's original argument left gaps, notably the consistent choice of phases.",
+    "sources": [
+     "barg64"
+    ]
+   },
+   {
+    "text": "Surjectivity can be weakened: a map of rays preserving transition probabilities, not assumed onto, is still induced by a linear or antilinear isometry.",
+    "sources": []
+   },
+   {
+    "text": "In dimension at least 3, preserving only orthogonality (in both directions, for a bijection) already forces a unitary or antiunitary implementation (Uhlhorn's theorem); in dimension 2 this fails.",
+    "sources": []
+   },
+   {
+    "text": "The mixed-state version (Kadison): affine bijections of the density matrices onto themselves are conjugations by unitary or antiunitary operators.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Since symmetries only need to preserve $|\\langle\\phi|\\psi\\rangle|^2$, which further physical requirement (continuity, connection to the identity) is what rules out antiunitary symmetries for continuous time evolution?",
+   "Uhlhorn's theorem uses only orthogonality: is orthogonality, an operationally simple notion of perfect distinguishability, the more fundamental primitive than the transition probability?",
+   "Why does Uhlhorn's theorem fail for qubits, and does that failure point to anything physically special about dimension 2?",
+   "What is the analogue of Wigner's theorem in real or quaternionic Hilbert spaces, or in a general probabilistic theory, and does the answer distinguish the complex case?"
+  ]
+ },
+ {
+  "id": "inner-physical",
+  "problem": "Quantum predictions depend on states only through rays, so the inner product $\\langle\\phi|\\psi\\rangle$ is defined only up to phases of the representing vectors. Which functions of the inner product are invariant under these rephasings, are those invariants experimentally accessible, and does that make the complex inner product physical or a derived bookkeeping device?",
+  "results": [
+   {
+    "text": "Transition probabilities $|\\langle\\phi|\\psi\\rangle|^2$ determine the symmetry structure only up to unitary versus antiunitary implementation, so they cannot by themselves detect complex conjugation.",
+    "sources": [
+     "wig31",
+     "barg64"
+    ]
+   },
+   {
+    "text": "Products around closed cycles, the Bargmann invariants $\\langle\\psi_1|\\psi_2\\rangle\\langle\\psi_2|\\psi_3\\rangle\\cdots\\langle\\psi_n|\\psi_1\\rangle$, are invariant under rephasing; their phases are flipped by antiunitary maps, so they carry information beyond transition probabilities.",
+    "sources": [
+     "barg64"
+    ]
+   },
+   {
+    "text": "The phase of the three-vertex Bargmann invariant is the Pancharatnam geometric phase, equal (up to sign convention) to the symplectic area of the geodesic triangle on projective space, a quantity expressible in the Kähler geometry of the state space.",
+    "sources": [
+     "kibble79",
+     "as99"
+    ]
+   },
+   {
+    "text": "Bargmann invariants of mixed states, $\\operatorname{tr}(\\rho_1\\rho_2\\cdots\\rho_n)$, are measurable by interferometry or by a cyclic-shift generalization of the swap test, and geometric phases have been observed in many systems.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "If the full collection of Bargmann invariants determines a configuration of states up to unitary equivalence, should one take these cyclic quantities, rather than the inner product, as the primitive data of the theory?",
+   "Is a geometric-phase measurement a measurement of an inner product, or of a property of an interferometric process that also involves the reference beam and the apparatus?",
+   "In real-amplitude quantum theory all Bargmann invariants are real; which of the experiments that distinguish complex from real quantum theory can be rephrased as measuring a non-real Bargmann invariant?",
+   "Does starting from the symplectic and metric structure of projective space, rather than from the Hilbert-space inner product, change any physical prediction or only the presentation?"
+  ]
+ },
+ {
+  "id": "helstrom",
+  "problem": "Given one copy of a system prepared in $\\rho$ with prior $p$ or $\\sigma$ with prior $1-p$, what is the maximal probability of guessing correctly with any quantum measurement, and which measurement achieves it? With $T(\\rho,\\sigma)=\\tfrac12\\|\\rho-\\sigma\\|_1$ the trace distance, the answer identifies $T$ as an operational quantity.",
+  "results": [
+   {
+    "text": "The optimal success probability is $\\tfrac12(1+\\|p\\rho-(1-p)\\sigma\\|_1)$, which for equal priors is $\\tfrac12(1+T(\\rho,\\sigma))$; it is attained by the projective measurement onto the positive and nonpositive parts of $p\\rho-(1-p)\\sigma$.",
+    "sources": [
+     "hel69"
+    ]
+   },
+   {
+    "text": "Equivalently, $T(\\rho,\\sigma)$ is the maximum over all measurements of the total variation distance between the resulting outcome distributions, which makes it contractive under every positive trace-preserving map.",
+    "sources": [
+     "fvdg99"
+    ]
+   },
+   {
+    "text": "For pure states the trace distance is $\\sqrt{1-|\\langle\\phi|\\psi\\rangle|^2}$, so single-shot discrimination of pure states depends only on the transition probability.",
+    "sources": [
+     "fvdg99"
+    ]
+   },
+   {
+    "text": "For $n$ copies with equal priors the error decays as $e^{-n\\xi}$ where $\\xi$ is the quantum Chernoff exponent, $-\\log\\min_{0\\le s\\le1}\\operatorname{tr}(\\rho^s\\sigma^{1-s})$, which is not a function of the single-copy trace distance.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Is minimum average error with fixed priors the right figure of merit, or do unambiguous discrimination, minimax, and Neyman–Pearson formulations each pick out different distances with equal claim?",
+   "Trace distance is contractive under positive maps, not just completely positive ones: what does this say about whether the distinguishability notion knows about the composite-system structure of quantum theory?",
+   "Among the Schatten $p$-norms, why is only $p=1$ contractive under all channels, and is that the cleanest characterization of why the trace norm and not the Hilbert–Schmidt norm is physical?",
+   "If the experimenter can hold quantum side information or an entangled reference, the relevant quantity becomes the diamond norm on channels: does that suggest distance should be defined for processes first and states second?"
+  ]
+ },
+ {
+  "id": "uhlmann",
+  "problem": "For mixed states, the transition probability $|\\langle\\phi|\\psi\\rangle|^2$ must be generalized. Define the fidelity $F(\\rho,\\sigma)=\\left(\\operatorname{tr}\\sqrt{\\sqrt\\rho\\,\\sigma\\sqrt\\rho}\\right)^2$ (some authors use the square root). What is its operational meaning, and which metrics on state space can be built from it?",
+  "results": [
+   {
+    "text": "Uhlmann's theorem: $F(\\rho,\\sigma)$ equals the maximum of $|\\langle\\psi_\\rho|\\psi_\\sigma\\rangle|^2$ over all purifications of $\\rho$ and $\\sigma$ in a common larger space, and the maximum can be taken with one purification fixed.",
+    "sources": [
+     "uhl76"
+    ]
+   },
+   {
+    "text": "Fidelity is symmetric, lies in $[0,1]$, equals 1 exactly when $\\rho=\\sigma$, does not decrease under channels, and equals the minimum over measurements of the squared Bhattacharyya overlap of outcome distributions; it is a similarity, not a distance, and $1-F$ violates the triangle inequality.",
+    "sources": [
+     "fvdg99"
+    ]
+   },
+   {
+    "text": "The Bures distance $\\sqrt{2(1-\\sqrt F)}$ and the Bures angle $\\arccos\\sqrt F$ are genuine metrics; on pure states the Bures angle is the Fubini–Study geodesic distance.",
+    "sources": [
+     "uhl76"
+    ]
+   },
+   {
+    "text": "Infinitesimally, the Bures metric is (up to a factor) the symmetric logarithmic derivative quantum Fisher metric, the smallest of the monotone Riemannian metrics, and it governs the quantum Cramér–Rao bound in parameter estimation.",
+    "sources": [
+     "petz96"
+    ]
+   }
+  ],
+  "followups": [
+   "Uhlmann's theorem makes fidelity depend on the existence of purifications: in a theory without purification, what would play the role of fidelity?",
+   "The maximizing purification is not unique: does the phase ambiguity in choosing it connect to the Uhlmann geometric phase for mixed states, and is that phase measurable?",
+   "Why should a distance be built from $\\arccos\\sqrt F$ rather than some other monotone function of $F$, and which tasks single out the angle versus the chord $\\sqrt{2(1-\\sqrt F)}$?",
+   "Is the fact that Bures is the minimal monotone metric a reason to prefer it, or an accident of the ordering on operator monotone functions?"
+  ]
+ },
+ {
+  "id": "fvdg",
+  "problem": "Trace distance $T$ and fidelity $F$ are both monotone under channels and both reduce to functions of $|\\langle\\phi|\\psi\\rangle|^2$ on pure states. How tightly does each bound the other, and do they agree on which of two pairs of states is closer?",
+  "results": [
+   {
+    "text": "With $F$ the squared fidelity, $1-\\sqrt F\\le T(\\rho,\\sigma)\\le\\sqrt{1-F}$ for all density matrices.",
+    "sources": [
+     "fvdg99"
+    ]
+   },
+   {
+    "text": "The upper bound is an equality for pure states, and the lower bound is attained by commuting states that agree on part of their support and are orthogonal elsewhere, such as $(\\tfrac12,\\tfrac12,0)$ and $(\\tfrac12,0,\\tfrac12)$, so neither bound can be improved in general.",
+    "sources": [
+     "fvdg99"
+    ]
+   },
+   {
+    "text": "Consequently trace distance, Bures distance and Bures angle are uniformly equivalent and generate the same topology on finite-dimensional state space; convergence in one is convergence in all.",
+    "sources": [
+     "fvdg99",
+     "uhl76"
+    ]
+   },
+   {
+    "text": "They are not monotonically related: there exist pairs with $T(\\rho_1,\\sigma_1)<T(\\rho_2,\\sigma_2)$ but $F(\\rho_1,\\sigma_1)<F(\\rho_2,\\sigma_2)$, so the two measures can order pairs of states differently.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "When two measures order pairs of states differently, is there any task whose figure of merit is sensitive only to the ordering, and which measure does it follow?",
+   "The bounds are dimension independent; do they remain the right comparison in infinite dimensions, where trace-norm and weaker topologies on states differ?",
+   "Is there a single-parameter family of quantities interpolating between $T$ and $1-\\sqrt F$ (for instance via Rényi-type divergences), and does each member have an operational meaning?",
+   "Fuchs and van de Graaf were motivated by cryptography: which security definitions actually require trace distance, and which could equally be stated with fidelity at a quadratic loss?"
+  ]
+ },
+ {
+  "id": "petz",
+  "problem": "A Riemannian metric on the interior of the set of $n\\times n$ density matrices is monotone if the length of tangent vectors does not increase under any completely positive trace-preserving map. Classify all such metrics and ask what, if anything, distinguishes one of them.",
+  "results": [
+   {
+    "text": "Monotone Riemannian metrics are in one-to-one correspondence (up to normalization) with operator monotone functions $f:(0,\\infty)\\to(0,\\infty)$ satisfying $f(t)=tf(1/t)$ and $f(1)=1$; this classification, building on Morozova and Čencov, is Petz's theorem.",
+    "sources": [
+     "petz96"
+    ]
+   },
+   {
+    "text": "There is a smallest monotone metric, from $f(t)=(1+t)/2$, which is the Bures or symmetric logarithmic derivative metric, and a largest, from $f(t)=2t/(1+t)$, the right logarithmic derivative metric; others include the Bogoliubov–Kubo–Mori metric (the Hessian of Umegaki relative entropy) and the Wigner–Yanase metric.",
+    "sources": [
+     "petz96"
+    ]
+   },
+   {
+    "text": "Every monotone metric restricts on commuting (simultaneously diagonal) density matrices to a multiple of the classical Fisher information metric, so all of them extend the Čencov-unique classical metric.",
+    "sources": [
+     "petz96",
+     "chen82"
+    ]
+   },
+   {
+    "text": "The family is infinite, so monotonicity alone does not single out a quantum Fisher metric; the differences arise entirely from noncommutativity.",
+    "sources": [
+     "petz96"
+    ]
+   }
+  ],
+  "followups": [
+   "Each monotone metric has a known task (Bures for estimation, BKM for relative entropy, Wigner–Yanase for skew information): is there a task-free principle, such as a symmetry or a purification property, that selects one?",
+   "Monotonicity is imposed for completely positive maps; does weakening it to positive trace-preserving maps, or strengthening it to maps with side information, shrink the family?",
+   "The Bures metric is minimal and also arises from Uhlmann purification; is minimality equivalent to some property of purifications in general?",
+   "Is the lack of uniqueness a defect of quantum theory or a sign that the question (one metric for all purposes) is ill posed, as it would be for asymmetric classical tasks?"
+  ]
+ },
+ {
+  "id": "chentsov",
+  "problem": "On the open probability simplex in $\\mathbb{R}^n$, consider Riemannian metrics, one for each $n$, that are invariant under Markov embeddings (congruent embeddings by stochastic maps) and hence contract under stochastic maps. Which metrics have this property?",
+  "results": [
+   {
+    "text": "Čencov's theorem: up to an overall constant, the Fisher information metric $g(p)(u,v)=\\sum_i u_iv_i/p_i$ is the unique such family of metrics.",
+    "sources": [
+     "chen82"
+    ]
+   },
+   {
+    "text": "The Fisher metric is the Hessian of the Kullback–Leibler divergence at coinciding arguments, its geodesic distance is twice the arc-cosine of the Bhattacharyya coefficient (the Fisher–Rao distance, a spherical distance after the map $p\\mapsto\\sqrt p$), and it gives the Cramér–Rao bound on unbiased estimators.",
+    "sources": []
+   },
+   {
+    "text": "The quantum analogue fails: restricting the quantum question to commuting states recovers the Fisher metric, but on noncommuting states infinitely many monotone metrics exist.",
+    "sources": [
+     "petz96"
+    ]
+   },
+   {
+    "text": "Uniqueness has been extended beyond finite sample spaces by later work, but the infinite-dimensional statement requires additional care about which statistical models and maps are allowed.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Čencov needs invariance for all $n$ simultaneously; which quantum assumption plays the role of this tower of embeddings, and is it precisely the failure of that compatibility which allows many quantum metrics?",
+   "The map $p\\mapsto\\sqrt p$ sends the Fisher metric to the round sphere: is this the same mechanism that makes $\\ell^2$ amplitudes natural, and can that link be made into a derivation?",
+   "If one adds a quantum requirement such as monotonicity under all channels together with compatibility with purification, does a Čencov-type uniqueness theorem come back?",
+   "Is the Fisher metric privileged because of Markov invariance, or because of its role in asymptotic estimation, and do these two justifications part ways in the quantum case?"
+  ]
+ },
+ {
+  "id": "stein",
+  "problem": "Given $n$ copies of either $\\rho$ (null hypothesis) or $\\sigma$ (alternative), require the type I error to stay below $\\varepsilon\\in(0,1)$ and minimize the type II error $\\beta_n$. What is the optimal exponential rate $\\lim -\\tfrac1n\\log\\beta_n$, and which quantum relative entropy does it single out?",
+  "results": [
+   {
+    "text": "Quantum Stein's lemma: the optimal rate equals the Umegaki relative entropy $D(\\rho\\|\\sigma)=\\operatorname{tr}\\rho(\\log\\rho-\\log\\sigma)$, independent of $\\varepsilon$. Hiai and Petz proved achievability and a weak converse.",
+    "sources": [
+     "hp91"
+    ]
+   },
+   {
+    "text": "Ogawa and Nagaoka proved the strong converse: any test with type II rate exceeding $D(\\rho\\|\\sigma)$ has type I error tending to 1.",
+    "sources": [
+     "on00"
+    ]
+   },
+   {
+    "text": "Achievability requires collective measurements on the $n$ copies in general; measuring copies individually yields only the measured relative entropy, which is strictly smaller when $\\rho$ and $\\sigma$ do not commute.",
+    "sources": [
+     "hp91"
+    ]
+   },
+   {
+    "text": "Umegaki relative entropy satisfies data processing (monotonicity under channels), a consequence of strong subadditivity, but it is asymmetric, can be infinite, and violates the triangle inequality.",
+    "sources": [
+     "lr73"
+    ]
+   },
+   {
+    "text": "Other quantum versions of relative entropy (for example the Belavkin–Staszewski or maximal one) also reduce to Kullback–Leibler on commuting states but do not give the Stein exponent; symmetric testing instead yields the Chernoff exponent.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Stein's lemma fixes i.i.d. copies: for correlated or adversarially prepared sequences, which divergence governs the rate, and does Umegaki relative entropy survive?",
+   "The asymmetry of $D$ reflects asymmetric treatment of the hypotheses; is there any setting where a symmetric task forces relative entropy, or is its prominence entirely due to asymmetric tasks such as compression and testing?",
+   "Since collective measurements are needed, is $D(\\rho\\|\\sigma)$ a property of the pair of states or of the measurement resources assumed available?",
+   "Rényi divergences interpolate between Stein, Chernoff and strong converse exponents: is the right object a one-parameter family rather than a single distance?"
+  ]
+ },
+ {
+  "id": "right-distance",
+  "problem": "Several measures of difference between quantum states (trace distance, fidelity and Bures quantities, relative entropy, the various monotone Riemannian metrics) are all contractive under channels and each has an operational meaning. Is one of them fundamental, with the others derived, or is each correct only for its own task, and what principle would decide?",
+  "results": [
+   {
+    "text": "Trace distance is exactly the optimal single-shot distinguishing advantage with equal priors.",
+    "sources": [
+     "hel69"
+    ]
+   },
+   {
+    "text": "Fidelity is the maximal transition probability between purifications, and the Bures metric derived from it governs local parameter estimation through the quantum Cramér–Rao bound.",
+    "sources": [
+     "uhl76",
+     "petz96"
+    ]
+   },
+   {
+    "text": "Relative entropy is the optimal type II error exponent in asymmetric many-copy testing, while the Chernoff exponent governs symmetric many-copy testing.",
+    "sources": [
+     "hp91",
+     "on00"
+    ]
+   },
+   {
+    "text": "Contractivity does not select a unique answer: classically the Fisher metric is unique, but quantum monotone metrics form an infinite family, and among Schatten $p$-norm distances only $p=1$ is contractive under all channels.",
+    "sources": [
+     "chen82",
+     "petz96"
+    ]
+   },
+   {
+    "text": "The measures are topologically equivalent in finite dimensions but can order pairs of states differently.",
+    "sources": [
+     "fvdg99"
+    ]
+   }
+  ],
+  "followups": [
+   "Is there a set of axioms (contractivity, additivity on tensor products, a purification property, joint convexity) that singles out exactly one measure, or are these axioms provably satisfied by an incomparable family?",
+   "Classically, total variation, Hellinger and Kullback–Leibler also coexist, each tied to a task: is the quantum situation genuinely more ambiguous, or only the Riemannian part of it?",
+   "Should a fundamental distance be defined on states at all, or on channels and processes (diamond norm, channel fidelity), with state distances derived from them?",
+   "Does the choice of distance ever change a physical conclusion, such as whether a protocol is secure or whether a phase transition is detected, rather than just a constant factor?"
+  ]
+ },
+ {
+  "id": "resource-distance",
+  "problem": "Existing distances measure how well two states can be told apart. An alternative is to measure how costly it is to transform one state into another under a restricted class of operations (LOCC, thermal operations, Clifford circuits, gate sets). Can such conversion costs be organized into a distance, and what properties would it have?",
+  "results": [
+   {
+    "text": "For pure bipartite states under asymptotic LOCC, conversion rates are governed by the entropy of entanglement, so pure-state transformations are asymptotically reversible.",
+    "sources": [
+     "bbps96"
+    ]
+   },
+   {
+    "text": "For mixed states, distillable entanglement and entanglement cost differ, and bound entangled states require entanglement to create but yield none, so conversion costs are irreversible and directional.",
+    "sources": [
+     "hhh98",
+     "vc01"
+    ]
+   },
+   {
+    "text": "Resource theories naturally provide a preorder (which state can reach which) and monotones, not symmetric metrics; a conversion cost can at best give a quasi-metric, which satisfies a triangle inequality by composition but is asymmetric.",
+    "sources": []
+   },
+   {
+    "text": "In the unitary setting, Nielsen and coworkers defined a Riemannian geometry on the unitary group whose geodesic length bounds the quantum circuit complexity of a unitary, an existing example of a distance defined by conversion cost.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "If conversion cost is asymmetric, should one symmetrize it, or is asymmetry the physically correct feature, as with relative entropy?",
+   "Is there a resource theory in which the minimal conversion cost between states coincides with a known distinguishability measure, which would show the two notions agree there?",
+   "How should catalysts, ancillas and asymptotic copies be treated, given that allowing them can change which states are reachable and collapse costs to zero?",
+   "Does the circuit-complexity distance depend essentially on the chosen gate set and penalty factors, and if so, is any resource-based distance free of such conventions?"
+  ]
+ }
+]

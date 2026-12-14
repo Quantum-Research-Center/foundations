@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Non-Markovianity · Quantum foundations</title>
+<meta name="description" content="Several inequivalent measures of non-Markovianity exist, based on distinguishability or divisibility.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111315);--ink:light-dark(#15171a,#e9eaec);--mut:light-dark(#5b5f66,#a2a7ae);--rule:light-dark(#e1e3e6,#2c2f34);--soft:light-dark(#f4f5f6,#1a1d21);--acc:light-dark(#0d7680,#5cc0c8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main,nav.top,footer{max-width:780px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+nav.top{display:flex;flex-wrap:wrap;gap:4px 10px;padding-top:24px;font-size:14px;color:var(--mut)}
+a{color:var(--acc);text-underline-offset:2px}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08}
+h1{font-size:clamp(32px,5vw,46px);margin:14px 0 12px}
+h2{font-size:24px;margin:40px 0 10px;padding-top:14px;border-top:1px solid var(--rule)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--mut)}
+.lede{font-size:19px;margin:0}
+.caveat{background:var(--soft);border-radius:8px;padding:14px 16px;margin-top:18px;font-size:16px}
+.caveat b{display:block;font-size:14px;color:var(--mut);font-weight:600;margin-bottom:2px}
+ul.res{list-style:none;padding:0;margin:0}
+ul.res li{padding:12px 0;border-bottom:1px solid var(--rule)}
+ul.res li:last-child{border-bottom:0}
+sup a{text-decoration:none;font-size:13px;padding:0 1px}
+ol.fu{padding-left:24px;margin:0}
+ol.fu li{margin:10px 0;padding-left:4px}
+ol.fu li::marker{color:var(--acc);font-weight:600}
+ol.refs{padding-left:24px;font-size:15px;color:var(--mut)}
+ol.refs li{margin:6px 0}
+.rel{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.rel a{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule);border-radius:99px;padding:6px 12px;font-size:15px;color:var(--ink);text-decoration:none;min-height:40px}
+.rel a:hover{border-color:var(--acc)}
+.pn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:48px 0 0;padding-top:16px;border-top:1px solid var(--rule);font-size:15px}
+.pn a{text-decoration:none}.pn span{display:block;color:var(--mut);font-size:13px}.pn .n{text-align:right}
+footer{color:var(--mut);font-size:14px;padding-top:28px;padding-bottom:40px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{text-align:left;padding:9px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mut)}
+.scroll{overflow-x:auto}
+.katex{font-size:1.05em}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Breadcrumb"><a href="../../">Quantum foundations map</a><span>›</span><a href="../">All nodes</a><span>›</span><span>Dynamics &amp; information</span></nav>
+<main>
+<h1>Non-Markovianity</h1>
+<p class="pill"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.3"/><path d="M0,-4.6A4.6,4.6 0 0 1 0,4.6Z" fill="var(--ink)"/></svg> Partial · Settled in some cases, or only under extra assumptions.</p>
+<p class="lede" style="margin-top:14px">Several inequivalent measures of non-Markovianity exist, based on distinguishability or divisibility.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></p>
+<div class="caveat"><b>What it does not say</b>No agreed single definition.</div>
+<p style="font-size:15px;color:var(--mut);margin-top:14px">From questions.md §9: Dynamics and channels · <a href="../../#non-markov">Show on the map</a></p>
+
+<h2>Problem statement</h2>
+<p>Classically, a process is Markovian if future statistics depend only on the present state. For quantum open systems with family of maps $\Lambda_t$, there is no unique analogue: one can ask for divisibility ($\Lambda_t=V_{t,s}\Lambda_s$ with $V_{t,s}$ completely positive), for monotone loss of distinguishability, or for conditions on multi-time statistics under interventions.</p>
+
+<h2>Known results</h2>
+<ul class="res"><li>Breuer, Laine and Piilo define non-Markovianity as any temporary increase in the trace distance between two evolving states, interpreted as information flowing back from the environment.<sup><a href="#ref-1">[1]</a></sup></li><li>Rivas, Huelga and Plenio define Markovianity as CP-divisibility and quantify its violation, for example via temporary increases of entanglement with an untouched ancilla.<sup><a href="#ref-2">[2]</a></sup></li><li>Because the trace distance is contractive under completely positive trace-preserving maps, CP-divisible dynamics never shows a trace-distance increase; the converse fails, so the two criteria are inequivalent.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-3">[3]</a></sup></li><li>Both criteria refer only to two-time data $\Lambda_t$, while the classical definition concerns joint multi-time statistics. Definitions based on multi-time processes with interventions have been proposed to close this gap, but there is no consensus single definition.</li></ul>
+
+<h2>Follow-up questions</h2>
+<ol class="fu"><li>Is there an operational task whose optimal performance is characterised exactly by CP-divisibility, as opposed to by distinguishability backflow?</li><li>Should the definition of quantum Markovianity reduce to the classical one for commuting dynamics, and do the existing measures pass that test?</li><li>If memory effects require interventions to detect, is non-Markovianity a property of the system-environment dynamics or of the experimenter&#x27;s choice of instruments?</li><li>Can non-Markovianity be a resource in a resource-theoretic sense, and what would be the free operations?</li></ol>
+
+<h2>Related nodes</h2><ul class="rel"><li><a href="../stone/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Stone&#x27;s theorem</a></li><li><a href="../unitarity/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.3"/><path d="M0,-4.6A4.6,4.6 0 0 1 0,4.6Z" fill="var(--ink)"/></svg>Why unitarity?</a></li><li><a href="../continuous-time/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.8"/></svg>Is continuous time assumed?</a></li><li><a href="../stinespring/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Stinespring dilation</a></li><li><a href="../choi/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Choi&#x27;s theorem</a></li><li><a href="../cp-correlations/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.3"/><path d="M0,-4.6A4.6,4.6 0 0 1 0,4.6Z" fill="var(--ink)"/></svg>CP needs uncorrelated ancilla</a></li><li><a href="../gksl/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Lindblad form</a></li><li><a href="../larger-hilbert/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-5.75L5.75,0L0,5.75L-5.75,0Z" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.6"/></svg>The larger Hilbert space</a></li><li><a href="../time-operator/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-4.6,-4.6L4.6,4.6M4.6,-4.6L-4.6,4.6" stroke="var(--ink)" stroke-width="1.8"/></svg>No time operator</a></li><li><a href="../causal-order/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.3"/><path d="M0,-4.6A4.6,4.6 0 0 1 0,4.6Z" fill="var(--ink)"/></svg>Indefinite causal order</a></li></ul>
+
+<h2>Sources</h2><ol class="refs"><li id=ref-1>Breuer, Laine &amp; Piilo (2009). <i>Measure for the degree of non-Markovian behavior of quantum processes in open systems</i>. Phys. Rev. Lett. 103, 210401 (2009).</li><li id=ref-2>Rivas, Huelga &amp; Plenio (2010). <i>Entanglement and non-Markovianity of quantum evolutions</i>. Phys. Rev. Lett. 105, 050403 (2010).</li><li id=ref-3>Fuchs &amp; van de Graaf (1999). <i>Cryptographic distinguishability measures for quantum-mechanical states</i>. IEEE Trans. Inf. Theory 45, 1216 (1999).</li></ol>
+
+<nav class="pn" aria-label="Neighbouring nodes in this branch">
+<div><a href="../gksl/"><span>Previous</span>Lindblad form</a></div>
+<div class="n"><a href="../larger-hilbert/"><span>Next</span>The larger Hilbert space</a></div>
+</nav>
+</main>
+<footer><p>Part of the <a href="../../">quantum foundations map</a>. Built from data/map.json and data/content by build_problems.py; statuses summarise the cited literature, not a verdict on interpretation.</p></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>{try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}}</script>
+</body>
+</html>

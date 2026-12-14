@@ -1,0 +1,478 @@
+[
+ {
+  "id": "pbr",
+  "problem": "In an ontological model each preparation of a pure state $|\\psi\\rangle$ induces a probability distribution $\\mu_\\psi$ over ontic states $\\lambda$, and measurement statistics depend only on $\\lambda$. The model is $\\psi$-epistemic if some pair of distinct pure states have distributions that overlap, so that a single $\\lambda$ is compatible with both. The question is whether quantum predictions, together with the assumption that independently prepared systems have independent ontic states (preparation independence), allow any $\\psi$-epistemic model.",
+  "results": [
+   {
+    "text": "Under preparation independence, any ontological model reproducing quantum statistics must assign non-overlapping distributions to every pair of distinct pure states, so the pure state is a function of the ontic state ($\\psi$-ontic). For $|0\\rangle$ and $|+\\rangle$ the proof uses two copies and an entangled four-outcome measurement; for states closer together more copies are needed.",
+    "sources": [
+     "pbr12"
+    ]
+   },
+   {
+    "text": "The argument is robust to small noise: approximate versions bound the overlap of the distributions in terms of the experimental error, which is what makes laboratory tests of the theorem meaningful.",
+    "sources": [
+     "pbr12"
+    ]
+   },
+   {
+    "text": "Dropping preparation independence reopens the door: $\\psi$-epistemic models reproducing all quantum statistics for pure states have been constructed in every finite dimension. What fails in dimension three or more is maximal $\\psi$-epistemicity, where the overlap would fully account for the quantum indistinguishability of states, ruled out by Kochen–Specker-type arguments.",
+    "sources": []
+   },
+   {
+    "text": "Related results reach $\\psi$-ontic conclusions from different premises, for example the claim that no extension of quantum theory improves its predictions given a free-choice assumption.",
+    "sources": [
+     "cr11"
+    ]
+   }
+  ],
+  "followups": [
+   "Preparation independence is a claim about ontic states of systems that never interacted; what physical principle, if any, justifies it beyond its role in classical statistics?",
+   "If the ontic state of a joint system need not factorise even for product preparations, does that move the PBR argument into the same territory as Bell's locality assumption?",
+   "How large an overlap between $\\mu_\\psi$ and $\\mu_\\phi$ do current experiments actually exclude, and does any realistic noise level leave a quantitatively meaningful $\\psi$-epistemic model alive?",
+   "Does the theorem tell a QBist or an operationalist anything, given that they reject the ontological-model framework it is stated in?",
+   "Is the dichotomy between $\\psi$-ontic and $\\psi$-epistemic itself well posed for mixed states, or for systems described only by an algebra of observables rather than a Hilbert space?"
+  ]
+ },
+ {
+  "id": "excess-baggage",
+  "problem": "An ontological model for a quantum system assigns to each preparation a distribution over a set $\\Lambda$ of ontic states and to each measurement a response function on $\\Lambda$. The question is how large $\\Lambda$ must be to reproduce quantum statistics, even for a single qubit, and therefore whether a hidden-variable account can be more economical than the continuum of quantum states it is meant to explain.",
+  "results": [
+   {
+    "text": "Hardy showed that any ontological model reproducing the quantum predictions for a system of finite Hilbert space dimension, including a qubit, requires infinitely many ontic states: the ontic state space carries more structure than the finite number of perfectly distinguishable states would suggest.",
+    "sources": [
+     "hardy04"
+    ]
+   },
+   {
+    "text": "The bound is attained in the sense that infinite models exist: Kochen and Specker gave an explicit noncontextual hidden-variable model for a qubit with ontic states on the sphere, which reproduces all projective-measurement statistics in dimension two.",
+    "sources": [
+     "ks67"
+    ]
+   },
+   {
+    "text": "Later work strengthened the conclusion for continuous models, showing that the ontic state space must have dimension growing with the Hilbert space dimension, so hidden variables cannot compress the description of quantum states in the way a classical model of finitely many bits would.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Hardy's argument uses idealised measurements with arbitrarily precise settings; does the conclusion survive if only finitely many, finite-precision measurements are physically available?",
+   "If the ontic space must be infinite even for a qubit, in what operational sense is a qubit a 'two-level system', and does that undercut the bit-counting intuitions of quantum information?",
+   "Is the requirement of infinitely many ontic states a cost for ontological models, or simply a mirror of the continuum of pure states that the quantum formalism already assumes?",
+   "Which additional assumption (Markovianity of dynamics, continuity of response functions, preparation noncontextuality) is needed to turn infinitude into an explicit lower bound on dimension?"
+  ]
+ },
+ {
+  "id": "what-state",
+  "problem": "The formalism assigns a density operator $\\rho$ to each preparation, but it does not say what $\\rho$ refers to. The options include a physical property of the system ($\\psi$-ontic realism), incomplete knowledge of an underlying ontic state ($\\psi$-epistemic models), an agent's personal degrees of belief about future experiences (QBism), or an equivalence class of preparation procedures (operationalism). The problem is to determine which of these positions are consistent with quantum predictions and under which explicit assumptions.",
+  "results": [
+   {
+    "text": "Within ontological models with preparation independence, the PBR theorem forces the pure state to be ontic, so $\\psi$-epistemic readings must give up either preparation independence or the ontological-model framework itself.",
+    "sources": [
+     "pbr12"
+    ]
+   },
+   {
+    "text": "Any ontological model, even of a qubit, needs infinitely many ontic states, so a $\\psi$-epistemic model cannot be a finite classical model with ignorance.",
+    "sources": [
+     "hardy04"
+    ]
+   },
+   {
+    "text": "In the Bayesian view of Caves, Fuchs and Schack, quantum probabilities, including probability-one assignments for pure states, are personal degrees of belief; the state is then a compact encoding of an agent's betting commitments rather than a property of the system, and the theorems above do not apply because no ontic state is posited.",
+    "sources": [
+     "cfs02"
+    ]
+   },
+   {
+    "text": "Extended Wigner's-friend arguments show that treating states as absolute descriptions shared by all observers clashes with universal unitary quantum theory plus a small set of further assumptions, giving a constraint that cuts across the ontic/epistemic divide.",
+    "sources": [
+     "fr18",
+     "bong20"
+    ]
+   }
+  ],
+  "followups": [
+   "If the state is an agent's belief, what fixes the Hilbert space dimension and the algebra of observables that the belief is about, and are those also personal?",
+   "Is there an experiment whose outcome would distinguish a $\\psi$-ontic from a preparation-dependent $\\psi$-epistemic model, or is the debate empirically closed once quantum predictions are fixed?",
+   "Does the operationalist reading, state as an equivalence class of preparations, already presuppose the convex-linear structure it is supposed to explain?",
+   "Are pure states fundamental with mixtures as ignorance, or is the mixed state basic and purity a special limit; does the answer change between finite and infinite dimensions?",
+   "Which assumptions of the ontological-model framework (single ontic state per run, response functions independent of preparation, classical probability over $\\Lambda$) are doing real work in the no-go theorems?"
+  ]
+ },
+ {
+  "id": "hjw",
+  "problem": "A density operator $\\rho$ of rank $r>1$ can be written as $\\sum_i p_i |\\psi_i\\rangle\\langle\\psi_i|$ in infinitely many ways. The problem is to classify all pure-state ensembles $\\{p_i,|\\psi_i\\rangle\\}$ with a given $\\rho$, and to understand whether the choice among them has any physical content once only $\\rho$ determines measurement statistics.",
+  "results": [
+   {
+    "text": "Two ensembles give the same $\\rho$ if and only if their unnormalised vectors are related by an isometry: $\\sqrt{p_i}|\\psi_i\\rangle = \\sum_j u_{ij}\\sqrt{q_j}|\\phi_j\\rangle$ for some matrix $u$ with orthonormal columns (padding the shorter ensemble with zero vectors makes $u$ unitary). The minimal number of pure states in an ensemble is the rank of $\\rho$, attained by the spectral decomposition.",
+    "sources": [
+     "hjw93"
+    ]
+   },
+   {
+    "text": "Given any purification $|\\Psi\\rangle_{AB}$ of $\\rho_A$, every ensemble for $\\rho_A$ can be realised by a suitable measurement on $B$ alone, with outcome $i$ occurring with probability $p_i$ and leaving $A$ in $|\\psi_i\\rangle$. This is the steering phenomenon first noted by Schrödinger.",
+    "sources": [
+     "hjw93"
+    ]
+   },
+   {
+    "text": "Because the reduced state of $A$ is the same whichever measurement is made on $B$, the choice of ensemble cannot be detected locally; this is exactly why steering does not allow signalling. Conversely, any nonlinear modification of quantum dynamics that distinguishes ensembles with the same $\\rho$ can be used to signal faster than light.",
+    "sources": [
+     "gisin90"
+    ]
+   }
+  ],
+  "followups": [
+   "If ensembles with the same $\\rho$ are operationally identical, is the ensemble concept itself an artefact that should be removed from the foundations rather than classified?",
+   "The ignorance reading of a proper mixture and the reduced state of an entangled system (improper mixture) are represented by the same $\\rho$; is there any principled reason they must be, or is this an assumption of linearity?",
+   "Does the HJW freedom generalise to infinite dimensions and to states on von Neumann algebras without a type I factor structure, where purifications may not exist in the usual sense?",
+   "Gisin's argument ties linearity to no-signalling; how much of the convex structure of state space can be derived from no-signalling alone, without assuming the Born rule?"
+  ]
+ },
+ {
+  "id": "purification",
+  "problem": "Given a density operator $\\rho_A$ on a finite-dimensional space $\\mathcal H_A$, a purification is a unit vector $|\\Psi\\rangle \\in \\mathcal H_A\\otimes\\mathcal H_R$ with $\\operatorname{tr}_R |\\Psi\\rangle\\langle\\Psi| = \\rho_A$. The questions are when such a vector exists, how unique it is, and whether it suggests that mixed states are always the shadow of a pure state on a larger, possibly unobserved, system.",
+  "results": [
+   {
+    "text": "A purification exists whenever $\\dim\\mathcal H_R \\ge \\operatorname{rank}\\rho_A$, constructed from the spectral decomposition of $\\rho_A$ and the Schmidt decomposition.",
+    "sources": []
+   },
+   {
+    "text": "Any two purifications of $\\rho_A$ on the same reference space are related by a unitary acting on $R$ alone; for different reference spaces they are related by a partial isometry on $R$.",
+    "sources": []
+   },
+   {
+    "text": "Uhlmann's theorem expresses the fidelity of two states as the maximal overlap of their purifications, $F(\\rho,\\sigma)=\\max |\\langle\\Psi_\\rho|\\Psi_\\sigma\\rangle|$, linking distinguishability of mixed states to pure-state geometry.",
+    "sources": [
+     "uhl76"
+    ]
+   },
+   {
+    "text": "The channel analogue is Stinespring dilation: every completely positive trace-preserving map is an isometry followed by a partial trace. In the informational reconstruction of Chiribella, D'Ariano and Perinotti, the existence and essential uniqueness of purifications is taken as the key axiom distinguishing quantum from classical theory.",
+    "sources": [
+     "stine55",
+     "cdp11"
+    ]
+   }
+  ],
+  "followups": [
+   "Is the purification postulate a physical claim that every mixed state is improper, or merely a mathematical convenience; what observation could distinguish the two?",
+   "Classical probability lacks purifications; does that mean purification rather than complex amplitudes or noncommutativity is the defining feature of quantum theory?",
+   "In algebraic quantum field theory local algebras are type III and have no pure normal states; what replaces purification there, and does the postulate survive?",
+   "If every mixed state can be purified, must the 'environment' or 'reference' system exist physically, or is the dimension counting enough to treat it as fictional?"
+  ]
+ },
+ {
+  "id": "wigner-negativity",
+  "problem": "Quasi-probability representations, such as the Wigner function on phase space for continuous variables or Gross's discrete Wigner function for qudits of odd dimension, assign real but possibly negative weights to phase-space points. The question is whether negativity of these representations is what separates efficiently simulable quantum computations from those that can outperform classical computers, and under what precise conditions.",
+  "results": [
+   {
+    "text": "Mari and Eisert showed that if the initial state, every operation and every measurement in a circuit have non-negative Wigner representations, the output distribution can be sampled efficiently by a classical algorithm. Negativity somewhere in the circuit is therefore necessary for a speed-up in this setting.",
+    "sources": [
+     "me12"
+    ]
+   },
+   {
+    "text": "For odd-dimensional qudits, the pure states with non-negative discrete Wigner functions are exactly the stabilizer states (a discrete Hudson theorem), and Clifford operations preserve non-negativity, which places the Gottesman–Knill theorem inside the negativity picture. In the continuous-variable case, Hudson's theorem says the pure states with non-negative Wigner function are exactly the Gaussian states.",
+    "sources": [
+     "gott98"
+    ]
+   },
+   {
+    "text": "For qudits of odd prime dimension, Wigner negativity of a magic state is equivalent to its contextuality with respect to stabilizer measurements, so the two candidate resources coincide in that setting.",
+    "sources": [
+     "howard14"
+    ]
+   },
+   {
+    "text": "Negativity is not sufficient for hardness: there are classically simulable circuits involving states with negative Wigner function, and for qubits there is no single Wigner function with all the properties of the odd-dimensional one, so the picture does not transfer directly.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Wigner functions are not unique; if a different quasi-probability representation removes the negativity, what is the representation-independent quantity that measures the resource?",
+   "Does the necessity of negativity bear on foundations at all, or only on the efficiency of one family of simulation algorithms?",
+   "Why does the qubit case break the odd-dimension picture, and does this point to dimension two being special in the foundations rather than merely technically awkward?",
+   "Can the amount of negativity (for example the sum of absolute values of the quasi-probabilities) be turned into a tight cost of classical simulation, and is that cost monotone under the free operations of a resource theory?"
+  ]
+ },
+ {
+  "id": "singular-states",
+  "problem": "For a separable infinite-dimensional Hilbert space $\\mathcal H$, a state on $B(\\mathcal H)$ is a positive linear functional $\\omega$ with $\\omega(I)=1$. Normal states are those of the form $\\omega(A)=\\operatorname{tr}(\\rho A)$ for a density operator $\\rho$; singular states are states with no normal part. The problem is whether singular states have any operational meaning, or whether restricting to normal states is a physically justified but unstated assumption.",
+  "results": [
+   {
+    "text": "Every state on $B(\\mathcal H)$ decomposes uniquely as a convex combination of a normal and a singular state, and a singular state vanishes on every compact operator, in particular on every finite-rank projection. So a singular state assigns probability zero to every finite-dimensional subspace while still giving total probability one.",
+    "sources": []
+   },
+   {
+    "text": "Normal states correspond to countably additive probability measures on the projection lattice; this is the infinite-dimensional content of Gleason's theorem (for $\\dim\\mathcal H\\ge 3$). Singular states correspond to finitely but not countably additive measures.",
+    "sources": [
+     "gleason57"
+    ]
+   },
+   {
+    "text": "Singular states exist by the Hahn–Banach theorem or nonprincipal ultrafilters and cannot be written down explicitly; their existence depends on choice-type principles beyond ZF set theory.",
+    "sources": []
+   },
+   {
+    "text": "Idealised objects such as exact position or momentum eigenstates have no normal realisation but can be represented as states on suitable algebras, which is one candidate physical role for non-normal states.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Is countable additivity of probability a physical postulate or a mathematical convenience, and could finitely additive (singular) states describe some idealised limit of real preparations?",
+   "If no experiment can distinguish a singular state from a sequence of normal states, should the state space be defined as the closure of normal states, and in which topology?",
+   "Should a foundational theory whose predictions depend on the axiom of choice be considered physically meaningful at those points?",
+   "Do singular states appear naturally in thermodynamic or field-theoretic limits, for instance as limits of Gibbs states, and if so are they then forced on us?"
+  ]
+ },
+ {
+  "id": "gns",
+  "problem": "In the algebraic approach, observables form a C*-algebra $\\mathfrak A$ and a state is a positive normalised linear functional $\\omega$ on it. The problem is how much of the Hilbert space formalism can be recovered from $(\\mathfrak A,\\omega)$ alone, and whether this makes the algebra, rather than the Hilbert space, the primary structure.",
+  "results": [
+   {
+    "text": "For every state $\\omega$ on a C*-algebra there is a Hilbert space $\\mathcal H_\\omega$, a representation $\\pi_\\omega$ and a cyclic vector $\\Omega_\\omega$ with $\\omega(a)=\\langle\\Omega_\\omega,\\pi_\\omega(a)\\Omega_\\omega\\rangle$; this triple is unique up to unitary equivalence. The representation is irreducible if and only if $\\omega$ is a pure state.",
+    "sources": [
+     "gns43"
+    ]
+   },
+   {
+    "text": "Gelfand and Naimark proved that every abstract C*-algebra is isometrically *-isomorphic to a norm-closed *-subalgebra of $B(\\mathcal H)$ for some Hilbert space, so nothing is lost by passing to algebras.",
+    "sources": [
+     "gns43"
+    ]
+   },
+   {
+    "text": "For finitely many canonical degrees of freedom, irreducible regular representations of the Weyl relations are all unitarily equivalent (Stone–von Neumann), so the choice of representation is immaterial. For infinitely many degrees of freedom, as in quantum field theory and the thermodynamic limit, there are many inequivalent representations and different states can live in different ones.",
+    "sources": [
+     "vn31"
+    ]
+   },
+   {
+    "text": "Stinespring's dilation theorem generalises the GNS construction from states to completely positive maps, so the same idea underlies the representation of quantum channels.",
+    "sources": [
+     "stine55"
+    ]
+   }
+  ],
+  "followups": [
+   "When inequivalent representations exist, is the physics in the abstract algebra or in the particular representation picked out by a physically preferred state such as the vacuum?",
+   "The GNS construction takes the C*-norm and positivity as given; what operational argument fixes those, rather than, say, a Jordan or merely ordered vector space structure?",
+   "Is the choice between C*-algebras and von Neumann algebras (norm versus weak closure) physical, given that it decides which states, normal or singular, are allowed?",
+   "If the algebra is primary, what plays the role of the tensor product for subsystems, and does commutation of local algebras suffice to define independence?"
+  ]
+ },
+ {
+  "id": "jordan",
+  "problem": "Observables are self-adjoint, but the product $AB$ of two self-adjoint operators is self-adjoint only if they commute; the symmetrised product $A\\circ B=\\tfrac12(AB+BA)$ always is. Jordan, von Neumann and Wigner asked which finite-dimensional algebras with a commutative, power-associative product satisfying the formally real condition ($\\sum_i a_i^2=0$ implies all $a_i=0$) can serve as algebras of observables.",
+  "results": [
+   {
+    "text": "Every finite-dimensional formally real Jordan algebra is a direct sum of simple ones, each of which is the Hermitian $n\\times n$ matrices over the reals, complex numbers or quaternions, a spin factor, or the exceptional algebra of $3\\times 3$ Hermitian octonionic matrices.",
+    "sources": [
+     "jnw34"
+    ]
+   },
+   {
+    "text": "The exceptional algebra cannot be embedded in any associative algebra, so it has no Hilbert space representation; the other cases can be realised by operators on real, complex or quaternionic Hilbert spaces.",
+    "sources": [
+     "jnw34"
+    ]
+   },
+   {
+    "text": "By the Koecher–Vinberg theorem, finite-dimensional formally real Jordan algebras correspond exactly to cones that are homogeneous and self-dual, which lets the classification be reached from convex state-space geometry in generalised probabilistic theories.",
+    "sources": []
+   },
+   {
+    "text": "Among the options, complex quantum theory is singled out by additional requirements on composite systems, such as local tomography; real-vector-space theory violates local tomography, and real quantum theory with the standard tensor-product composition has been tested and refuted experimentally.",
+    "sources": [
+     "hw12",
+     "renou21"
+    ]
+   }
+  ],
+  "followups": [
+   "Why should the observable algebra be formally real; is this a consequence of positivity of probabilities or a separate assumption?",
+   "The Jordan product encodes only the symmetric part of $AB$; where does the commutator, and with it the link to dynamics, come from in a purely Jordan-algebraic theory?",
+   "Spin factors describe 'qubits' with Bloch balls of any dimension; which physical principle rules out a Bloch ball of dimension other than three?",
+   "Is there any consistent way to compose the exceptional algebra with other systems, and if not, is that a principled reason to exclude it?"
+  ]
+ },
+ {
+  "id": "pt-symmetry",
+  "problem": "Standard quantum mechanics requires the Hamiltonian to be self-adjoint, which guarantees a real spectrum and unitary evolution. Bender and Boettcher observed that some non-Hermitian Hamiltonians invariant under combined parity and time reversal (PT) also have real spectra. The question is whether self-adjointness is necessary or merely sufficient, and whether such theories are genuinely new or equivalent to ordinary Hermitian quantum mechanics with a different inner product.",
+  "results": [
+   {
+    "text": "The family $H=p^2 + x^2(ix)^\\epsilon$ has an entirely real, positive, discrete spectrum for $\\epsilon\\ge 0$ (with suitable boundary conditions in the complex plane), while for $\\epsilon<0$ PT symmetry is spontaneously broken and complex-conjugate pairs of eigenvalues appear. Reality of the spectrum for $\\epsilon \\ge 0$ was conjectured numerically and later proved.",
+    "sources": [
+     "bb98"
+    ]
+   },
+   {
+    "text": "For diagonalisable Hamiltonians with discrete spectrum, Mostafazadeh showed that the spectrum is real or comes in complex-conjugate pairs if and only if $H$ is pseudo-Hermitian, $H^\\dagger=\\eta H\\eta^{-1}$, and that the spectrum is real exactly when $\\eta$ can be chosen positive.",
+    "sources": [
+     "most02"
+    ]
+   },
+   {
+    "text": "With a positive metric $\\eta$, $H$ is self-adjoint with respect to the inner product $\\langle\\phi,\\eta\\psi\\rangle$ and is similar to the Hermitian operator $\\sqrt\\eta H\\sqrt\\eta^{-1}$; in this case the theory is unitarily equivalent to standard quantum mechanics, though the equivalent Hermitian Hamiltonian may be non-local.",
+    "sources": [
+     "most02"
+    ]
+   },
+   {
+    "text": "Claims that PT-symmetric systems could beat standard bounds, such as faster state discrimination or evolution, have generally been traced to treating them as open subsystems of a larger Hermitian system, where postselection or a change of metric hides the extra resources.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "If a positive metric $\\eta$ always restores Hermiticity, is PT symmetry a new theory or a choice of coordinates, and what experiment could tell the difference?",
+   "How does one compose PT-symmetric systems: which metric does a tensor product carry, and does locality or no-signalling survive the choice?",
+   "In infinite dimensions the metric $\\eta$ may be unbounded or have an unbounded inverse; is the equivalence to Hermitian theory then still exact?",
+   "Is the real lesson that observables need not be self-adjoint, or that the inner product of Hilbert space is not given a priori but is fixed by the dynamics?"
+  ]
+ },
+ {
+  "id": "kochen-specker",
+  "problem": "A noncontextual value assignment gives each observable a definite value, with the value of an observable independent of which other compatible observables are measured with it, and respects functional relations among commuting observables. For projections this means assigning 0 or 1 to every projection so that exactly one projection in each orthonormal basis receives 1. The question is whether such an assignment exists for the projections of a Hilbert space of dimension $d$.",
+  "results": [
+   {
+    "text": "For $d\\ge 3$ no noncontextual value assignment exists; Kochen and Specker proved this with a finite set of 117 directions in $\\mathbb R^3$, which embeds in every higher dimension.",
+    "sources": [
+     "ks67"
+    ]
+   },
+   {
+    "text": "In $d=2$ noncontextual hidden-variable models do exist, since no two distinct bases share an element; Kochen and Specker gave one explicitly.",
+    "sources": [
+     "ks67"
+    ]
+   },
+   {
+    "text": "Gleason's theorem implies the result for $d\\ge3$ by a continuity argument, since the only measures on projections are of the form $\\operatorname{tr}(\\rho P)$, which never take only the values 0 and 1. Much smaller proofs are known, for example 18 vectors in $d=4$.",
+    "sources": [
+     "gleason57"
+    ]
+   },
+   {
+    "text": "Contextuality has been linked to computational advantage: for odd prime dimension it is necessary for universality in the magic-state injection model.",
+    "sources": [
+     "howard14"
+    ]
+   }
+  ],
+  "followups": [
+   "The theorem uses exact orthogonality; does it survive when measurements are only known to finite precision, and what does the debate over finite-precision models show about this?",
+   "Noncontextuality assumes that the same projection measured in different bases is the same observable; is that operationally justified, or does it already encode the Hilbert space structure being tested?",
+   "How does Kochen–Specker contextuality relate to Spekkens' generalised contextuality, which applies to preparations and to unsharp measurements; which notion should count as the resource?",
+   "Why is dimension two exempt, and should a qubit then be considered a classically explicable system?"
+  ]
+ },
+ {
+  "id": "bell",
+  "problem": "A local hidden-variable model for two separated parties assigns shared variables $\\lambda$ with distribution independent of the measurement settings, and outcome probabilities that factorise: $p(a,b|x,y)=\\int d\\lambda\\, p(\\lambda)\\,p(a|x,\\lambda)\\,p(b|y,\\lambda)$. The question is whether quantum correlations between entangled systems admit such a model.",
+  "results": [
+   {
+    "text": "Bell showed that local hidden-variable models obey inequalities that quantum mechanics violates; in the CHSH form the local bound is 2 while quantum theory reaches $2\\sqrt2$.",
+    "sources": [
+     "bell64"
+    ]
+   },
+   {
+    "text": "Tsirelson proved that $2\\sqrt2$ is the maximal quantum value of CHSH, while the no-signalling principle alone allows the value 4 attained by Popescu–Rohrlich boxes, so quantum theory sits strictly between local and no-signalling correlations.",
+    "sources": [
+     "tsir80",
+     "pr94"
+    ]
+   },
+   {
+    "text": "In 2015 experiments closed the detection and locality loopholes simultaneously; Hensen et al. used electron spins separated by 1.3 km.",
+    "sources": [
+     "hensen15"
+    ]
+   },
+   {
+    "text": "Entanglement is necessary but not sufficient for violation: Werner showed that some entangled mixed states admit local models for all projective measurements.",
+    "sources": [
+     "werner89"
+    ]
+   }
+  ],
+  "followups": [
+   "Measurement independence is assumed rather than tested; what would a superdeterministic model have to look like to reproduce loophole-free data without being conspiratorial?",
+   "The factorisation condition combines parameter independence and outcome independence; quantum theory violates only the latter, so which one is the physically meaningful notion of locality?",
+   "Do Bell violations bear on the reality of the quantum state, or only on hidden variables for outcomes?",
+   "If many-worlds denies single outcomes, is Bell's theorem silent about it, or does it constrain branch weights in some other way?"
+  ]
+ },
+ {
+  "id": "which-assumption",
+  "problem": "Bell, Kochen–Specker and later Wigner's-friend theorems each derive a contradiction between quantum predictions and a conjunction of assumptions: locality, measurement independence (free choice), single definite outcomes, noncontextuality, and realism in the sense of an ontological model. The problem is to state these assumptions precisely and to determine which combinations remain consistent with quantum theory and experiment.",
+  "results": [
+   {
+    "text": "Bell's theorem rules out models that are simultaneously local, measurement-independent and single-outcome; Bohmian mechanics keeps realism but gives up locality, Everettian quantum theory gives up single outcomes, and superdeterministic or retrocausal models give up measurement independence.",
+    "sources": [
+     "bell64"
+    ]
+   },
+   {
+    "text": "Kochen–Specker rules out noncontextual value assignments in dimension three or more, independently of locality, so any realist model must also be contextual.",
+    "sources": [
+     "ks67"
+    ]
+   },
+   {
+    "text": "Extended Wigner's-friend scenarios produce no-go results with weaker premises than Bell: the local friendliness theorem shows that absoluteness of observed events, local agency and no superdeterminism together imply inequalities that quantum theory violates, so even without hidden variables something must give.",
+    "sources": [
+     "fr18",
+     "bong20"
+    ]
+   },
+   {
+    "text": "Under a free-choice assumption, Colbeck and Renner showed that no extension of quantum theory can give better predictions, which narrows the room for hidden variables that are not already ruled out by Bell.",
+    "sources": [
+     "cr11"
+    ]
+   }
+  ],
+  "followups": [
+   "Are the listed assumptions logically independent, or does, for example, measurement independence already presuppose a notion of locality?",
+   "Is there any empirical route that could favour one escape route over another, or is the choice purely about theoretical virtues?",
+   "Does giving up single outcomes really avoid nonlocality, or does it relocate it into the definition of branch weights and probability?",
+   "Operational and QBist views deny that the theorems' realism assumption applies; is that a genuine escape or a change of subject?"
+  ]
+ },
+ {
+  "id": "contextuality-magic",
+  "problem": "In the magic-state injection model, stabilizer operations are free and efficiently simulable by the Gottesman–Knill theorem, and universality comes from consuming special non-stabilizer 'magic' states. The question is what property of those states makes them useful, and whether contextuality with respect to stabilizer measurements is that property.",
+  "results": [
+   {
+    "text": "Howard, Wallman, Veitch and Emerson showed that for qudits of odd prime dimension, a state exhibits contextuality with respect to stabilizer measurements if and only if its discrete Wigner function is negative. Since non-negative states with stabilizer operations can be efficiently simulated, contextuality is necessary for universal quantum computation in this model.",
+    "sources": [
+     "howard14",
+     "gott98"
+    ]
+   },
+   {
+    "text": "For qubits the picture differs: Pauli measurements already exhibit state-independent contextuality (for example the Mermin–Peres square), so contextuality is present even in efficiently simulable stabilizer circuits and cannot be the distinguishing resource without further restrictions.",
+    "sources": []
+   },
+   {
+    "text": "Partial extensions to qubits and rebits have been obtained by restricting the free operations, and in measurement-based quantum computation contextuality is necessary for computing nonlinear Boolean functions with high success probability.",
+    "sources": []
+   },
+   {
+    "text": "Negativity of quasi-probability representations is necessary for speed-up more generally, as shown by efficient simulation of circuits with non-negative Wigner representations.",
+    "sources": [
+     "me12"
+    ]
+   }
+  ],
+  "followups": [
+   "Necessity is established; is contextuality also sufficient for speed-up in any setting, or is there a contextual but efficiently simulable family of magic states?",
+   "Which measure of contextuality, if any, quantitatively tracks the cost of classical simulation or the number of magic states needed?",
+   "The result depends on choosing stabilizer operations as free; is there a choice-independent notion of the resource, or is quantum advantage always relative to a classical model one has decided to call free?",
+   "Does the failure for qubits indicate that contextuality is a coincidental proxy for Wigner negativity in odd dimension rather than a fundamental explanation?"
+  ]
+ }
+]

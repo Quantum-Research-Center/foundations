@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Born rule from decisions · Quantum foundations</title>
+<meta name="description" content="In many-worlds, rational agents should weight branches by squared amplitudes (Deutsch–Wallace).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111315);--ink:light-dark(#15171a,#e9eaec);--mut:light-dark(#5b5f66,#a2a7ae);--rule:light-dark(#e1e3e6,#2c2f34);--soft:light-dark(#f4f5f6,#1a1d21);--acc:light-dark(#0d7680,#5cc0c8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main,nav.top,footer{max-width:780px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+nav.top{display:flex;flex-wrap:wrap;gap:4px 10px;padding-top:24px;font-size:14px;color:var(--mut)}
+a{color:var(--acc);text-underline-offset:2px}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08}
+h1{font-size:clamp(32px,5vw,46px);margin:14px 0 12px}
+h2{font-size:24px;margin:40px 0 10px;padding-top:14px;border-top:1px solid var(--rule)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--mut)}
+.lede{font-size:19px;margin:0}
+.caveat{background:var(--soft);border-radius:8px;padding:14px 16px;margin-top:18px;font-size:16px}
+.caveat b{display:block;font-size:14px;color:var(--mut);font-weight:600;margin-bottom:2px}
+ul.res{list-style:none;padding:0;margin:0}
+ul.res li{padding:12px 0;border-bottom:1px solid var(--rule)}
+ul.res li:last-child{border-bottom:0}
+sup a{text-decoration:none;font-size:13px;padding:0 1px}
+ol.fu{padding-left:24px;margin:0}
+ol.fu li{margin:10px 0;padding-left:4px}
+ol.fu li::marker{color:var(--acc);font-weight:600}
+ol.refs{padding-left:24px;font-size:15px;color:var(--mut)}
+ol.refs li{margin:6px 0}
+.rel{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.rel a{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule);border-radius:99px;padding:6px 12px;font-size:15px;color:var(--ink);text-decoration:none;min-height:40px}
+.rel a:hover{border-color:var(--acc)}
+.pn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:48px 0 0;padding-top:16px;border-top:1px solid var(--rule);font-size:15px}
+.pn a{text-decoration:none}.pn span{display:block;color:var(--mut);font-size:13px}.pn .n{text-align:right}
+footer{color:var(--mut);font-size:14px;padding-top:28px;padding-bottom:40px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{text-align:left;padding:9px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mut)}
+.scroll{overflow-x:auto}
+.katex{font-size:1.05em}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Breadcrumb"><a href="../../">Quantum foundations map</a><span>›</span><a href="../">All nodes</a><span>›</span><span>Measurement &amp; probability</span></nav>
+<main>
+<h1>Born rule from decisions</h1>
+<p class="pill"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-5.75L5.75,0L0,5.75L-5.75,0Z" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.6"/></svg> Contested · Answers exist but rest on interpretation; no consensus.</p>
+<p class="lede" style="margin-top:14px">In many-worlds, rational agents should weight branches by squared amplitudes (Deutsch–Wallace).<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></p>
+<div class="caveat"><b>What it does not say</b>Critics argue the derivation presupposes what it sets out to prove.</div>
+<p style="font-size:15px;color:var(--mut);margin-top:14px">From questions.md §6: Measurement and the Born rule · <a href="../../#decision-born">Show on the map</a></p>
+
+<h2>Problem statement</h2>
+<p>In Everettian quantum mechanics every outcome of a measurement occurs on some decohered branch, so &#x27;the probability of an outcome&#x27; needs a new meaning. Deutsch and Wallace ask how a rational agent who knows the branching structure should weigh outcomes when choosing between quantum bets, and argue that axioms of rationality force weights equal to $|\langle i|\psi\rangle|^2$. The question is whether those axioms are independently motivated or smuggle in the Born rule.</p>
+
+<h2>Known results</h2>
+<ul class="res"><li>Deutsch showed that, under decision-theoretic axioms and the assumption that physically equivalent games have equal value, a rational agent values a quantum game as the Born-weighted average of its payoffs; the key step is symmetry for equal-amplitude superpositions, extended to unequal amplitudes by fine-graining.<sup><a href="#ref-1">[1]</a></sup></li><li>Wallace recast the argument as a representation theorem: given axioms including diachronic consistency, state supervenience and branching indifference, an agent&#x27;s preferences over quantum acts are represented by Born-rule expectations and by nothing else.<sup><a href="#ref-2">[2]</a></sup></li><li>Main criticisms: branching indifference and the claim that only the quantum state matters exclude rules such as branch counting by fiat; the argument presupposes a decoherence-defined branch structure; and a decision-theoretic weight may not explain why observed relative frequencies match it. Defenders reply that branch number is not well defined, so branch counting is not a coherent rival.<sup><a href="#ref-2">[2]</a></sup></li><li>Whatever its status, the derivation applies only within a many-worlds reading; it is not available to single-outcome interpretations, where probabilities must be explained differently.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></li></ul>
+
+<h2>Follow-up questions</h2>
+<ol class="fu"><li>Branching indifference says an agent should not care about splitting that has no payoff consequences; is there an argument for it that does not already treat amplitude-squared as the measure of what matters?</li><li>If the number of branches is not well defined, what fixes the branch structure that the rational agent reasons about, and how coarse can decoherence be before the derivation fails?</li><li>Does a decision-theoretic weight explain the statistics we see in the lab, or does it only tell us how to bet on them?</li><li>Could a rational agent consistently adopt a non-Born rule that violates one of Wallace&#x27;s axioms while still being empirically unrefuted on its own branch?</li></ol>
+
+<h2>Related nodes</h2><ul class="rel"><li><a href="../gleason/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Gleason&#x27;s theorem</a></li><li><a href="../busch/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Gleason for POVMs</a></li><li><a href="../envariance/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-5.75L5.75,0L0,5.75L-5.75,0Z" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.6"/></svg>Born rule from envariance</a></li><li><a href="../third-order/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>No third-order interference</a></li><li><a href="../born-exact/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.8"/></svg>Is the Born rule exact?</a></li><li><a href="../naimark/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Naimark dilation</a></li><li><a href="../povm-realizable/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.8"/></svg>Is every POVM realizable?</a></li><li><a href="../luders/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.3"/><path d="M0,-4.6A4.6,4.6 0 0 1 0,4.6Z" fill="var(--ink)"/></svg>Lüders rule</a></li><li><a href="../instruments/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>CP instruments = models</a></li><li><a href="../collapse/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-5.75L5.75,0L0,5.75L-5.75,0Z" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.6"/></svg>Is collapse physical?</a></li><li><a href="../diosi-penrose/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-4.6,-4.6L4.6,4.6M4.6,-4.6L-4.6,4.6" stroke="var(--ink)" stroke-width="1.8"/></svg>Parameter-free DP collapse</a></li><li><a href="../frauchiger-renner/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-4.6,-4.6L4.6,4.6M4.6,-4.6L-4.6,4.6" stroke="var(--ink)" stroke-width="1.8"/></svg>Frauchiger–Renner</a></li><li><a href="../local-friendliness/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-4.6,-4.6L4.6,4.6M4.6,-4.6L-4.6,4.6" stroke="var(--ink)" stroke-width="1.8"/></svg>Local friendliness</a></li></ul>
+
+<h2>Sources</h2><ol class="refs"><li id=ref-1>Deutsch (1999). <i>Quantum theory of probability and decisions</i>. Proc. R. Soc. A 455, 3129 (1999).</li><li id=ref-2>Wallace (2012). <i>The Emergent Multiverse</i>. Oxford University Press (2012).</li></ol>
+
+<nav class="pn" aria-label="Neighbouring nodes in this branch">
+<div><a href="../busch/"><span>Previous</span>Gleason for POVMs</a></div>
+<div class="n"><a href="../envariance/"><span>Next</span>Born rule from envariance</a></div>
+</nav>
+</main>
+<footer><p>Part of the <a href="../../">quantum foundations map</a>. Built from data/map.json and data/content by build_problems.py; statuses summarise the cited literature, not a verdict on interpretation.</p></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>{try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}}</script>
+</body>
+</html>

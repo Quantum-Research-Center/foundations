@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which assumption to drop? · Quantum foundations</title>
+<meta name="description" content="Locality, free choice, single outcomes or realism: which one quantum theory forces us to give up depends on interpretation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111315);--ink:light-dark(#15171a,#e9eaec);--mut:light-dark(#5b5f66,#a2a7ae);--rule:light-dark(#e1e3e6,#2c2f34);--soft:light-dark(#f4f5f6,#1a1d21);--acc:light-dark(#0d7680,#5cc0c8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main,nav.top,footer{max-width:780px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+nav.top{display:flex;flex-wrap:wrap;gap:4px 10px;padding-top:24px;font-size:14px;color:var(--mut)}
+a{color:var(--acc);text-underline-offset:2px}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08}
+h1{font-size:clamp(32px,5vw,46px);margin:14px 0 12px}
+h2{font-size:24px;margin:40px 0 10px;padding-top:14px;border-top:1px solid var(--rule)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--mut)}
+.lede{font-size:19px;margin:0}
+.caveat{background:var(--soft);border-radius:8px;padding:14px 16px;margin-top:18px;font-size:16px}
+.caveat b{display:block;font-size:14px;color:var(--mut);font-weight:600;margin-bottom:2px}
+ul.res{list-style:none;padding:0;margin:0}
+ul.res li{padding:12px 0;border-bottom:1px solid var(--rule)}
+ul.res li:last-child{border-bottom:0}
+sup a{text-decoration:none;font-size:13px;padding:0 1px}
+ol.fu{padding-left:24px;margin:0}
+ol.fu li{margin:10px 0;padding-left:4px}
+ol.fu li::marker{color:var(--acc);font-weight:600}
+ol.refs{padding-left:24px;font-size:15px;color:var(--mut)}
+ol.refs li{margin:6px 0}
+.rel{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.rel a{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule);border-radius:99px;padding:6px 12px;font-size:15px;color:var(--ink);text-decoration:none;min-height:40px}
+.rel a:hover{border-color:var(--acc)}
+.pn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:48px 0 0;padding-top:16px;border-top:1px solid var(--rule);font-size:15px}
+.pn a{text-decoration:none}.pn span{display:block;color:var(--mut);font-size:13px}.pn .n{text-align:right}
+footer{color:var(--mut);font-size:14px;padding-top:28px;padding-bottom:40px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{text-align:left;padding:9px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mut)}
+.scroll{overflow-x:auto}
+.katex{font-size:1.05em}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Breadcrumb"><a href="../../">Quantum foundations map</a><span>›</span><a href="../">All nodes</a><span>›</span><span>States &amp; observables</span></nav>
+<main>
+<h1>Which assumption to drop?</h1>
+<p class="pill"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-5.75L5.75,0L0,5.75L-5.75,0Z" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.6"/></svg> Contested · Answers exist but rest on interpretation; no consensus.</p>
+<p class="lede" style="margin-top:14px">Locality, free choice, single outcomes or realism: which one quantum theory forces us to give up depends on interpretation.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></p>
+<div class="caveat"><b>What it does not say</b>The theorems fix the menu, not the choice.</div>
+<p style="font-size:15px;color:var(--mut);margin-top:14px">From questions.md §5: Observables · <a href="../../#which-assumption">Show on the map</a></p>
+
+<h2>Problem statement</h2>
+<p>Bell, Kochen–Specker and later Wigner&#x27;s-friend theorems each derive a contradiction between quantum predictions and a conjunction of assumptions: locality, measurement independence (free choice), single definite outcomes, noncontextuality, and realism in the sense of an ontological model. The problem is to state these assumptions precisely and to determine which combinations remain consistent with quantum theory and experiment.</p>
+
+<h2>Known results</h2>
+<ul class="res"><li>Bell&#x27;s theorem rules out models that are simultaneously local, measurement-independent and single-outcome; Bohmian mechanics keeps realism but gives up locality, Everettian quantum theory gives up single outcomes, and superdeterministic or retrocausal models give up measurement independence.<sup><a href="#ref-1">[1]</a></sup></li><li>Kochen–Specker rules out noncontextual value assignments in dimension three or more, independently of locality, so any realist model must also be contextual.<sup><a href="#ref-2">[2]</a></sup></li><li>Extended Wigner&#x27;s-friend scenarios produce no-go results with weaker premises than Bell: the local friendliness theorem shows that absoluteness of observed events, local agency and no superdeterminism together imply inequalities that quantum theory violates, so even without hidden variables something must give.<sup><a href="#ref-3">[3]</a></sup><sup><a href="#ref-4">[4]</a></sup></li><li>Under a free-choice assumption, Colbeck and Renner showed that no extension of quantum theory can give better predictions, which narrows the room for hidden variables that are not already ruled out by Bell.<sup><a href="#ref-5">[5]</a></sup></li></ul>
+
+<h2>Follow-up questions</h2>
+<ol class="fu"><li>Are the listed assumptions logically independent, or does, for example, measurement independence already presuppose a notion of locality?</li><li>Is there any empirical route that could favour one escape route over another, or is the choice purely about theoretical virtues?</li><li>Does giving up single outcomes really avoid nonlocality, or does it relocate it into the definition of branch weights and probability?</li><li>Operational and QBist views deny that the theorems&#x27; realism assumption applies; is that a genuine escape or a change of subject?</li></ol>
+
+<h2>Related nodes</h2><ul class="rel"><li><a href="../jordan/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Jordan algebra classification</a></li><li><a href="../pt-symmetry/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.3"/><path d="M0,-4.6A4.6,4.6 0 0 1 0,4.6Z" fill="var(--ink)"/></svg>Is self-adjointness needed?</a></li><li><a href="../kochen-specker/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-4.6,-4.6L4.6,4.6M4.6,-4.6L-4.6,4.6" stroke="var(--ink)" stroke-width="1.8"/></svg>Kochen–Specker</a></li><li><a href="../bell/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-4.6,-4.6L4.6,4.6M4.6,-4.6L-4.6,4.6" stroke="var(--ink)" stroke-width="1.8"/></svg>Bell nonlocality</a></li><li><a href="../contextuality-magic/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Contextuality supplies magic</a></li></ul>
+
+<h2>Sources</h2><ol class="refs"><li id=ref-1>Bell (1964). <i>On the Einstein Podolsky Rosen paradox</i>. Physics 1, 195 (1964).</li><li id=ref-2>Kochen &amp; Specker (1967). <i>The problem of hidden variables in quantum mechanics</i>. J. Math. Mech. 17, 59 (1967).</li><li id=ref-3>Frauchiger &amp; Renner (2018). <i>Quantum theory cannot consistently describe the use of itself</i>. Nat. Commun. 9, 3711 (2018).</li><li id=ref-4>Bong et al. (2020). <i>A strong no-go theorem on the Wigner&#x27;s friend paradox</i>. Nat. Phys. 16, 1199 (2020).</li><li id=ref-5>Colbeck &amp; Renner (2011). <i>No extension of quantum theory can have improved predictive power</i>. Nat. Commun. 2, 411 (2011).</li></ol>
+
+<nav class="pn" aria-label="Neighbouring nodes in this branch">
+<div><a href="../bell/"><span>Previous</span>Bell nonlocality</a></div>
+<div class="n"><a href="../contextuality-magic/"><span>Next</span>Contextuality supplies magic</a></div>
+</nav>
+</main>
+<footer><p>Part of the <a href="../../">quantum foundations map</a>. Built from data/map.json and data/content by build_problems.py; statuses summarise the cited literature, not a verdict on interpretation.</p></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>{try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}}</script>
+</body>
+</html>

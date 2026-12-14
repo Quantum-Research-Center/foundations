@@ -1,0 +1,2077 @@
+{
+ "branches": [
+  {
+   "id": "num",
+   "name": "Numbers & spaces"
+  },
+  {
+   "id": "geo",
+   "name": "Inner product & distance"
+  },
+  {
+   "id": "sta",
+   "name": "States & observables"
+  },
+  {
+   "id": "mea",
+   "name": "Measurement & probability"
+  },
+  {
+   "id": "com",
+   "name": "Composition & correlation"
+  },
+  {
+   "id": "dyn",
+   "name": "Dynamics & information"
+  },
+  {
+   "id": "rec",
+   "name": "Reconstructions & tests"
+  }
+ ],
+ "statuses": {
+  "est": {
+   "name": "Established",
+   "desc": "Proved, derived or demonstrated, with a source."
+  },
+  "par": {
+   "name": "Partial",
+   "desc": "Settled in some cases, or only under extra assumptions."
+  },
+  "con": {
+   "name": "Conjectured",
+   "desc": "Stated as a conjecture, not proved in general."
+  },
+  "open": {
+   "name": "Open",
+   "desc": "Posed as an unresolved question."
+  },
+  "cont": {
+   "name": "Contested",
+   "desc": "Answers exist but rest on interpretation; no consensus."
+  },
+  "clm": {
+   "name": "Claimed",
+   "desc": "A recent result not yet fully absorbed or checked."
+  },
+  "nogo": {
+   "name": "No-go",
+   "desc": "Shown impossible, or the naive statement is false."
+  }
+ },
+ "sections": [
+  "",
+  "Scalars: why the complex numbers?",
+  "Vector spaces and Hilbert spaces",
+  "Inner product, norm, and distance",
+  "States",
+  "Observables",
+  "Measurement and the Born rule",
+  "Composite systems and the tensor product",
+  "Entanglement and nonlocality",
+  "Dynamics and channels",
+  "Information and entropy",
+  "Probability and logic",
+  "Reconstructions and alternative frameworks",
+  "Infinite dimensions, continuity, and limits",
+  "Physics vs. mathematics",
+  "Computation and complexity"
+ ],
+ "sources": {
+  "hw12": {
+   "year": 2012,
+   "authors": "Hardy & Wootters",
+   "title": "Limited holism and real-vector-space quantum theory",
+   "venue": "Found. Phys. 42, 454 (2012)"
+  },
+  "renou21": {
+   "year": 2021,
+   "authors": "Renou et al.",
+   "title": "Quantum theory based on real numbers can be experimentally falsified",
+   "venue": "Nature 600, 625 (2021)"
+  },
+  "stu60": {
+   "year": 1960,
+   "authors": "Stueckelberg",
+   "title": "Quantum theory in real Hilbert space",
+   "venue": "Helv. Phys. Acta 33, 727 (1960)"
+  },
+  "adler95": {
+   "year": 1995,
+   "authors": "Adler",
+   "title": "Quaternionic Quantum Mechanics and Quantum Fields",
+   "venue": "Oxford University Press (1995)"
+  },
+  "sw12": {
+   "year": 2012,
+   "authors": "Schumacher & Westmoreland",
+   "title": "Modal quantum theory",
+   "venue": "Found. Phys. 42, 918 (2012)"
+  },
+  "wein89": {
+   "year": 1989,
+   "authors": "Weinberg",
+   "title": "Testing quantum mechanics",
+   "venue": "Ann. Phys. 194, 336 (1989)"
+  },
+  "gisin90": {
+   "year": 1990,
+   "authors": "Gisin",
+   "title": "Weinberg's non-linear quantum mechanics and supraluminal communications",
+   "venue": "Phys. Lett. A 143, 1 (1990)"
+  },
+  "kibble79": {
+   "year": 1979,
+   "authors": "Kibble",
+   "title": "Geometrization of quantum mechanics",
+   "venue": "Commun. Math. Phys. 65, 189 (1979)"
+  },
+  "as99": {
+   "year": 1999,
+   "authors": "Ashtekar & Schilling",
+   "title": "Geometrical formulation of quantum mechanics",
+   "venue": "On Einstein's Path, Springer (1999); arXiv:gr-qc/9706069"
+  },
+  "gallego10": {
+   "year": 2010,
+   "authors": "Gallego, Brunner, Hadley & Acín",
+   "title": "Device-independent tests of classical and quantum dimensions",
+   "venue": "Phys. Rev. Lett. 105, 230501 (2010)"
+  },
+  "wiel49": {
+   "year": 1949,
+   "authors": "Wielandt",
+   "title": "Über die Unbeschränktheit der Operatoren der Quantenmechanik",
+   "venue": "Math. Ann. 121, 21 (1949)"
+  },
+  "vn31": {
+   "year": 1931,
+   "authors": "von Neumann",
+   "title": "Die Eindeutigkeit der Schrödingerschen Operatoren",
+   "venue": "Math. Ann. 104, 570 (1931)"
+  },
+  "jvn35": {
+   "year": 1935,
+   "authors": "Jordan & von Neumann",
+   "title": "On inner products in linear, metric spaces",
+   "venue": "Ann. Math. 36, 719 (1935)"
+  },
+  "aar04": {
+   "year": 2004,
+   "authors": "Aaronson",
+   "title": "Is quantum mechanics an island in theoryspace?",
+   "venue": "arXiv:quant-ph/0401062"
+  },
+  "wig31": {
+   "year": 1931,
+   "authors": "Wigner",
+   "title": "Gruppentheorie und ihre Anwendung auf die Quantenmechanik der Atomspektren",
+   "venue": "Vieweg (1931)"
+  },
+  "barg64": {
+   "year": 1964,
+   "authors": "Bargmann",
+   "title": "Note on Wigner's theorem on symmetry operations",
+   "venue": "J. Math. Phys. 5, 862 (1964)"
+  },
+  "hel69": {
+   "year": 1969,
+   "authors": "Helstrom",
+   "title": "Quantum detection and estimation theory",
+   "venue": "J. Stat. Phys. 1, 231 (1969)"
+  },
+  "uhl76": {
+   "year": 1976,
+   "authors": "Uhlmann",
+   "title": "The transition probability in the state space of a *-algebra",
+   "venue": "Rep. Math. Phys. 9, 273 (1976)"
+  },
+  "fvdg99": {
+   "year": 1999,
+   "authors": "Fuchs & van de Graaf",
+   "title": "Cryptographic distinguishability measures for quantum-mechanical states",
+   "venue": "IEEE Trans. Inf. Theory 45, 1216 (1999)"
+  },
+  "petz96": {
+   "year": 1996,
+   "authors": "Petz",
+   "title": "Monotone metrics on matrix spaces",
+   "venue": "Linear Algebra Appl. 244, 81 (1996)"
+  },
+  "chen82": {
+   "year": 1982,
+   "authors": "Čencov",
+   "title": "Statistical Decision Rules and Optimal Inference",
+   "venue": "AMS Translations of Math. Monographs 53 (1982)"
+  },
+  "hp91": {
+   "year": 1991,
+   "authors": "Hiai & Petz",
+   "title": "The proper formula for relative entropy and its asymptotics in quantum probability",
+   "venue": "Commun. Math. Phys. 143, 99 (1991)"
+  },
+  "on00": {
+   "year": 2000,
+   "authors": "Ogawa & Nagaoka",
+   "title": "Strong converse and Stein's lemma in quantum hypothesis testing",
+   "venue": "IEEE Trans. Inf. Theory 46, 2428 (2000)"
+  },
+  "pbr12": {
+   "year": 2012,
+   "authors": "Pusey, Barrett & Rudolph",
+   "title": "On the reality of the quantum state",
+   "venue": "Nat. Phys. 8, 475 (2012)"
+  },
+  "hardy04": {
+   "year": 2004,
+   "authors": "Hardy",
+   "title": "Quantum ontological excess baggage",
+   "venue": "Stud. Hist. Phil. Mod. Phys. 35, 267 (2004)"
+  },
+  "cfs02": {
+   "year": 2002,
+   "authors": "Caves, Fuchs & Schack",
+   "title": "Quantum probabilities as Bayesian probabilities",
+   "venue": "Phys. Rev. A 65, 022305 (2002)"
+  },
+  "hjw93": {
+   "year": 1993,
+   "authors": "Hughston, Jozsa & Wootters",
+   "title": "A complete classification of quantum ensembles having a given density matrix",
+   "venue": "Phys. Lett. A 183, 14 (1993)"
+  },
+  "me12": {
+   "year": 2012,
+   "authors": "Mari & Eisert",
+   "title": "Positive Wigner functions render classical simulation of quantum computation efficient",
+   "venue": "Phys. Rev. Lett. 109, 230503 (2012)"
+  },
+  "gns43": {
+   "year": 1943,
+   "authors": "Gelfand & Naimark",
+   "title": "On the imbedding of normed rings into the ring of operators in Hilbert space",
+   "venue": "Mat. Sb. 12, 197 (1943)"
+  },
+  "jnw34": {
+   "year": 1934,
+   "authors": "Jordan, von Neumann & Wigner",
+   "title": "On an algebraic generalization of the quantum mechanical formalism",
+   "venue": "Ann. Math. 35, 29 (1934)"
+  },
+  "bb98": {
+   "year": 1998,
+   "authors": "Bender & Boettcher",
+   "title": "Real spectra in non-Hermitian Hamiltonians having PT symmetry",
+   "venue": "Phys. Rev. Lett. 80, 5243 (1998)"
+  },
+  "most02": {
+   "year": 2002,
+   "authors": "Mostafazadeh",
+   "title": "Pseudo-Hermiticity versus PT symmetry",
+   "venue": "J. Math. Phys. 43, 205 (2002)"
+  },
+  "ks67": {
+   "year": 1967,
+   "authors": "Kochen & Specker",
+   "title": "The problem of hidden variables in quantum mechanics",
+   "venue": "J. Math. Mech. 17, 59 (1967)"
+  },
+  "bell64": {
+   "year": 1964,
+   "authors": "Bell",
+   "title": "On the Einstein Podolsky Rosen paradox",
+   "venue": "Physics 1, 195 (1964)"
+  },
+  "hensen15": {
+   "year": 2015,
+   "authors": "Hensen et al.",
+   "title": "Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres",
+   "venue": "Nature 526, 682 (2015)"
+  },
+  "howard14": {
+   "year": 2014,
+   "authors": "Howard, Wallman, Veitch & Emerson",
+   "title": "Contextuality supplies the magic for quantum computation",
+   "venue": "Nature 510, 351 (2014)"
+  },
+  "gleason57": {
+   "year": 1957,
+   "authors": "Gleason",
+   "title": "Measures on the closed subspaces of a Hilbert space",
+   "venue": "J. Math. Mech. 6, 885 (1957)"
+  },
+  "busch03": {
+   "year": 2003,
+   "authors": "Busch",
+   "title": "Quantum states and generalized observables: a simple proof of Gleason's theorem",
+   "venue": "Phys. Rev. Lett. 91, 120403 (2003)"
+  },
+  "deut99": {
+   "year": 1999,
+   "authors": "Deutsch",
+   "title": "Quantum theory of probability and decisions",
+   "venue": "Proc. R. Soc. A 455, 3129 (1999)"
+  },
+  "wall12": {
+   "year": 2012,
+   "authors": "Wallace",
+   "title": "The Emergent Multiverse",
+   "venue": "Oxford University Press (2012)"
+  },
+  "zurek05": {
+   "year": 2005,
+   "authors": "Zurek",
+   "title": "Probabilities from entanglement, Born's rule from envariance",
+   "venue": "Phys. Rev. A 71, 052105 (2005)"
+  },
+  "sorkin94": {
+   "year": 1994,
+   "authors": "Sorkin",
+   "title": "Quantum mechanics as quantum measure theory",
+   "venue": "Mod. Phys. Lett. A 9, 3119 (1994)"
+  },
+  "sinha10": {
+   "year": 2010,
+   "authors": "Sinha et al.",
+   "title": "Ruling out multi-order interference in quantum mechanics",
+   "venue": "Science 329, 418 (2010)"
+  },
+  "naimark40": {
+   "year": 1940,
+   "authors": "Naimark",
+   "title": "Spectral functions of a symmetric operator",
+   "venue": "Izv. Akad. Nauk SSSR Ser. Mat. 4, 277 (1940)"
+  },
+  "luders51": {
+   "year": 1951,
+   "authors": "Lüders",
+   "title": "Über die Zustandsänderung durch den Meßprozeß",
+   "venue": "Ann. Phys. 8, 322 (1951)"
+  },
+  "ozawa84": {
+   "year": 1984,
+   "authors": "Ozawa",
+   "title": "Quantum measuring processes of continuous observables",
+   "venue": "J. Math. Phys. 25, 79 (1984)"
+  },
+  "grw86": {
+   "year": 1986,
+   "authors": "Ghirardi, Rimini & Weber",
+   "title": "Unified dynamics for microscopic and macroscopic systems",
+   "venue": "Phys. Rev. D 34, 470 (1986)"
+  },
+  "donadi21": {
+   "year": 2021,
+   "authors": "Donadi et al.",
+   "title": "Underground test of gravity-related wave function collapse",
+   "venue": "Nat. Phys. 17, 74 (2021)"
+  },
+  "fr18": {
+   "year": 2018,
+   "authors": "Frauchiger & Renner",
+   "title": "Quantum theory cannot consistently describe the use of itself",
+   "venue": "Nat. Commun. 9, 3711 (2018)"
+  },
+  "bong20": {
+   "year": 2020,
+   "authors": "Bong et al.",
+   "title": "A strong no-go theorem on the Wigner's friend paradox",
+   "venue": "Nat. Phys. 16, 1199 (2020)"
+  },
+  "bvn36": {
+   "year": 1936,
+   "authors": "Birkhoff & von Neumann",
+   "title": "The logic of quantum mechanics",
+   "venue": "Ann. Math. 37, 823 (1936)"
+  },
+  "zanardi01": {
+   "year": 2001,
+   "authors": "Zanardi",
+   "title": "Virtual quantum subsystems",
+   "venue": "Phys. Rev. Lett. 87, 077901 (2001)"
+  },
+  "cs21": {
+   "year": 2021,
+   "authors": "Carroll & Singh",
+   "title": "Quantum mereology: factorizing Hilbert space into subsystems with quasiclassical dynamics",
+   "venue": "Phys. Rev. A 103, 022213 (2021)"
+  },
+  "mipre": {
+   "year": 2020,
+   "authors": "Ji, Natarajan, Vidick, Wright & Yuen",
+   "title": "MIP* = RE",
+   "venue": "arXiv:2001.04383"
+  },
+  "werner89": {
+   "year": 1989,
+   "authors": "Werner",
+   "title": "Quantum states with Einstein-Podolsky-Rosen correlations admitting a hidden-variable model",
+   "venue": "Phys. Rev. A 40, 4277 (1989)"
+  },
+  "gurvits03": {
+   "year": 2003,
+   "authors": "Gurvits",
+   "title": "Classical deterministic complexity of Edmonds' problem and quantum entanglement",
+   "venue": "Proc. STOC 2003, 10"
+  },
+  "peres96": {
+   "year": 1996,
+   "authors": "Peres",
+   "title": "Separability criterion for density matrices",
+   "venue": "Phys. Rev. Lett. 77, 1413 (1996)"
+  },
+  "hhh96": {
+   "year": 1996,
+   "authors": "Horodecki, Horodecki & Horodecki",
+   "title": "Separability of mixed states: necessary and sufficient conditions",
+   "venue": "Phys. Lett. A 223, 1 (1996)"
+  },
+  "hhh98": {
+   "year": 1998,
+   "authors": "Horodecki, Horodecki & Horodecki",
+   "title": "Mixed-state entanglement and distillation: is there a bound entanglement in nature?",
+   "venue": "Phys. Rev. Lett. 80, 5239 (1998)"
+  },
+  "tsir80": {
+   "year": 1980,
+   "authors": "Cirel'son (Tsirelson)",
+   "title": "Quantum generalizations of Bell's inequality",
+   "venue": "Lett. Math. Phys. 4, 93 (1980)"
+  },
+  "pr94": {
+   "year": 1994,
+   "authors": "Popescu & Rohrlich",
+   "title": "Quantum nonlocality as an axiom",
+   "venue": "Found. Phys. 24, 379 (1994)"
+  },
+  "ic09": {
+   "year": 2009,
+   "authors": "Pawłowski et al.",
+   "title": "Information causality as a physical principle",
+   "venue": "Nature 461, 1101 (2009)"
+  },
+  "nw10": {
+   "year": 2010,
+   "authors": "Navascués & Wunderlich",
+   "title": "A glance beyond the quantum model",
+   "venue": "Proc. R. Soc. A 466, 881 (2010)"
+  },
+  "vd05": {
+   "year": 2005,
+   "authors": "van Dam",
+   "title": "Implausible consequences of superstrong nonlocality",
+   "venue": "arXiv:quant-ph/0501159"
+  },
+  "aq15": {
+   "year": 2015,
+   "authors": "Navascués, Guryanova, Hoban & Acín",
+   "title": "Almost quantum correlations",
+   "venue": "Nat. Commun. 6, 6288 (2015)"
+  },
+  "bbps96": {
+   "year": 1996,
+   "authors": "Bennett, Bernstein, Popescu & Schumacher",
+   "title": "Concentrating partial entanglement by local operations",
+   "venue": "Phys. Rev. A 53, 2046 (1996)"
+  },
+  "vc01": {
+   "year": 2001,
+   "authors": "Vidal & Cirac",
+   "title": "Irreversibility in asymptotic manipulations of entanglement",
+   "venue": "Phys. Rev. Lett. 86, 5803 (2001)"
+  },
+  "stone32": {
+   "year": 1932,
+   "authors": "Stone",
+   "title": "On one-parameter unitary groups in Hilbert space",
+   "venue": "Ann. Math. 33, 643 (1932)"
+  },
+  "stine55": {
+   "year": 1955,
+   "authors": "Stinespring",
+   "title": "Positive functions on C*-algebras",
+   "venue": "Proc. Amer. Math. Soc. 6, 211 (1955)"
+  },
+  "choi75": {
+   "year": 1975,
+   "authors": "Choi",
+   "title": "Completely positive linear maps on complex matrices",
+   "venue": "Linear Algebra Appl. 10, 285 (1975)"
+  },
+  "pech94": {
+   "year": 1994,
+   "authors": "Pechukas",
+   "title": "Reduced dynamics need not be completely positive",
+   "venue": "Phys. Rev. Lett. 73, 1060 (1994)"
+  },
+  "lind76": {
+   "year": 1976,
+   "authors": "Lindblad",
+   "title": "On the generators of quantum dynamical semigroups",
+   "venue": "Commun. Math. Phys. 48, 119 (1976)"
+  },
+  "blp09": {
+   "year": 2009,
+   "authors": "Breuer, Laine & Piilo",
+   "title": "Measure for the degree of non-Markovian behavior of quantum processes in open systems",
+   "venue": "Phys. Rev. Lett. 103, 210401 (2009)"
+  },
+  "rhp10": {
+   "year": 2010,
+   "authors": "Rivas, Huelga & Plenio",
+   "title": "Entanglement and non-Markovianity of quantum evolutions",
+   "venue": "Phys. Rev. Lett. 105, 050403 (2010)"
+  },
+  "pauli33": {
+   "year": 1933,
+   "authors": "Pauli",
+   "title": "Die allgemeinen Prinzipien der Wellenmechanik",
+   "venue": "Handbuch der Physik 24 (1933)"
+  },
+  "ocb12": {
+   "year": 2012,
+   "authors": "Oreshkov, Costa & Brukner",
+   "title": "Quantum correlations with no causal order",
+   "venue": "Nat. Commun. 3, 1092 (2012)"
+  },
+  "wz82": {
+   "year": 1982,
+   "authors": "Wootters & Zurek",
+   "title": "A single quantum cannot be cloned",
+   "venue": "Nature 299, 802 (1982)"
+  },
+  "bcfjs96": {
+   "year": 1996,
+   "authors": "Barnum, Caves, Fuchs, Jozsa & Schumacher",
+   "title": "Noncommuting mixed states cannot be broadcast",
+   "venue": "Phys. Rev. Lett. 76, 2818 (1996)"
+  },
+  "pb00": {
+   "year": 2000,
+   "authors": "Pati & Braunstein",
+   "title": "Impossibility of deleting an unknown quantum state",
+   "venue": "Nature 404, 164 (2000)"
+  },
+  "holevo73": {
+   "year": 1973,
+   "authors": "Holevo",
+   "title": "Bounds for the quantity of information transmitted by a quantum communication channel",
+   "venue": "Probl. Inf. Transm. 9, 177 (1973)"
+  },
+  "schu95": {
+   "year": 1995,
+   "authors": "Schumacher",
+   "title": "Quantum coding",
+   "venue": "Phys. Rev. A 51, 2738 (1995)"
+  },
+  "lr73": {
+   "year": 1973,
+   "authors": "Lieb & Ruskai",
+   "title": "Proof of the strong subadditivity of quantum-mechanical entropy",
+   "venue": "J. Math. Phys. 14, 1938 (1973)"
+  },
+  "how05": {
+   "year": 2005,
+   "authors": "Horodecki, Oppenheim & Winter",
+   "title": "Partial quantum information",
+   "venue": "Nature 436, 673 (2005)"
+  },
+  "renner05": {
+   "year": 2005,
+   "authors": "Renner",
+   "title": "Security of quantum key distribution (PhD thesis)",
+   "venue": "ETH Zurich; arXiv:quant-ph/0512258"
+  },
+  "land61": {
+   "year": 1961,
+   "authors": "Landauer",
+   "title": "Irreversibility and heat generation in the computing process",
+   "venue": "IBM J. Res. Dev. 5, 183 (1961)"
+  },
+  "berut12": {
+   "year": 2012,
+   "authors": "Bérut et al.",
+   "title": "Experimental verification of Landauer's principle linking information and thermodynamics",
+   "venue": "Nature 483, 187 (2012)"
+  },
+  "wheeler90": {
+   "year": 1990,
+   "authors": "Wheeler",
+   "title": "Information, physics, quantum: the search for links",
+   "venue": "Complexity, Entropy and the Physics of Information, Addison-Wesley (1990)"
+  },
+  "gott98": {
+   "year": 1998,
+   "authors": "Gottesman",
+   "title": "The Heisenberg representation of quantum computers",
+   "venue": "arXiv:quant-ph/9807006"
+  },
+  "bv97": {
+   "year": 1997,
+   "authors": "Bernstein & Vazirani",
+   "title": "Quantum complexity theory",
+   "venue": "SIAM J. Comput. 26, 1411 (1997)"
+  },
+  "bek81": {
+   "year": 1981,
+   "authors": "Bekenstein",
+   "title": "Universal upper bound on the entropy-to-energy ratio for bounded systems",
+   "venue": "Phys. Rev. D 23, 287 (1981)"
+  },
+  "hardy01": {
+   "year": 2001,
+   "authors": "Hardy",
+   "title": "Quantum theory from five reasonable axioms",
+   "venue": "arXiv:quant-ph/0101012"
+  },
+  "cdp11": {
+   "year": 2011,
+   "authors": "Chiribella, D'Ariano & Perinotti",
+   "title": "Informational derivation of quantum theory",
+   "venue": "Phys. Rev. A 84, 012311 (2011)"
+  },
+  "mm11": {
+   "year": 2011,
+   "authors": "Masanes & Müller",
+   "title": "A derivation of quantum theory from physical requirements",
+   "venue": "New J. Phys. 13, 063001 (2011)"
+  },
+  "db09": {
+   "year": 2009,
+   "authors": "Dakić & Brukner",
+   "title": "Quantum theory and beyond: is entanglement special?",
+   "venue": "arXiv:0911.0695"
+  },
+  "barrett07": {
+   "year": 2007,
+   "authors": "Barrett",
+   "title": "Information processing in generalized probabilistic theories",
+   "venue": "Phys. Rev. A 75, 032304 (2007)"
+  },
+  "ac04": {
+   "year": 2004,
+   "authors": "Abramsky & Coecke",
+   "title": "A categorical semantics of quantum protocols",
+   "venue": "Proc. LICS 2004, 415"
+  },
+  "hk22": {
+   "year": 2022,
+   "authors": "Heunen & Kornell",
+   "title": "Axioms for the category of Hilbert spaces",
+   "venue": "Proc. Natl. Acad. Sci. 119, e2117024119 (2022)"
+  },
+  "soler95": {
+   "year": 1995,
+   "authors": "Solèr",
+   "title": "Characterization of Hilbert spaces by orthomodular spaces",
+   "venue": "Commun. Algebra 23, 219 (1995)"
+  },
+  "mazurek21": {
+   "year": 2021,
+   "authors": "Mazurek, Pusey, Resch & Spekkens",
+   "title": "Experimentally bounding deviations from quantum theory in the landscape of generalized probabilistic theories",
+   "venue": "PRX Quantum 2, 020302 (2021)"
+  },
+  "cr11": {
+   "year": 2011,
+   "authors": "Colbeck & Renner",
+   "title": "No extension of quantum theory can have improved predictive power",
+   "venue": "Nat. Commun. 2, 411 (2011)"
+  }
+ },
+ "nodes": [
+  {
+   "id": "local-tomography",
+   "branch": "num",
+   "label": "Complex from local tomography",
+   "status": "est",
+   "section": 1,
+   "claim": "Among real, complex and quaternionic Hilbert-space theories, only the complex one has states of composite systems fixed by local measurements and their correlations.",
+   "caveat": "It assumes the Hilbert-space framework from the start; it does not explain why amplitudes form a field at all.",
+   "sources": [
+    "hw12"
+   ]
+  },
+  {
+   "id": "real-falsified",
+   "branch": "num",
+   "label": "Real QT falsified in networks",
+   "status": "est",
+   "section": 1,
+   "claim": "Real-amplitude quantum theory with tensor-product composition and independent sources predicts different correlations from complex QT in an entanglement-swapping network; experiments side with complex QT.",
+   "caveat": "It rules out only real theories that compose by the standard tensor product with independent sources. Real theories with other composition rules survive.",
+   "sources": [
+    "renou21"
+   ]
+  },
+  {
+   "id": "real-single",
+   "branch": "num",
+   "label": "Real QT mimics single systems",
+   "status": "est",
+   "section": 1,
+   "claim": "A complex Hilbert space of dimension d can be represented as a real one of dimension 2d with a fixed complex structure, reproducing every single-system prediction.",
+   "caveat": "The simulation fails to respect locality for composite systems; that is where real and complex theories split.",
+   "sources": [
+    "stu60",
+    "hw12"
+   ]
+  },
+  {
+   "id": "quaternions",
+   "branch": "num",
+   "label": "Quaternions vs tensor products",
+   "status": "par",
+   "section": 1,
+   "claim": "Quaternionic Hilbert spaces have no natural tensor product, so composite systems are hard to describe consistently.",
+   "caveat": "Not proved impossible: restricted constructions of quaternionic composites exist, at a cost.",
+   "sources": [
+    "adler95"
+   ]
+  },
+  {
+   "id": "finite-field",
+   "branch": "num",
+   "label": "Modal QT over finite fields",
+   "status": "par",
+   "section": 1,
+   "claim": "A toy quantum theory over finite fields keeps superposition, interference-like effects and no-cloning, but has no numerical probabilities.",
+   "caveat": "It shows which features need an ordered field and which do not; it is not a candidate theory of nature.",
+   "sources": [
+    "sw12"
+   ]
+  },
+  {
+   "id": "nonlinear-signal",
+   "branch": "num",
+   "label": "Nonlinear evolution signals",
+   "status": "nogo",
+   "section": 2,
+   "claim": "Deterministic nonlinear evolution of pure states, combined with standard measurement, allows superluminal signalling.",
+   "caveat": "Nonlinear stochastic modifications (collapse models) escape this argument.",
+   "sources": [
+    "wein89",
+    "gisin90"
+   ]
+  },
+  {
+   "id": "linearity-exact",
+   "branch": "num",
+   "label": "Is linearity exact?",
+   "status": "open",
+   "section": 2,
+   "claim": "Whether quantum dynamics is exactly linear, or linear only to the precision tested so far, is not settled.",
+   "caveat": "No accepted experimental deviation is known.",
+   "sources": [
+    "wein89"
+   ]
+  },
+  {
+   "id": "global-phase",
+   "branch": "num",
+   "label": "Global phase is invisible",
+   "status": "est",
+   "section": 2,
+   "claim": "Vectors differing by a global phase give identical probabilities, so physical pure states are rays in projective space.",
+   "caveat": "Relative phases between superposed components are observable, and phases become visible again when a system is part of a larger one.",
+   "sources": []
+  },
+  {
+   "id": "kahler",
+   "branch": "num",
+   "label": "Kähler geometry of states",
+   "status": "est",
+   "section": 2,
+   "claim": "Projective Hilbert space carries a Fubini–Study metric and a symplectic form, and Schrödinger evolution is a Hamiltonian flow on it.",
+   "caveat": "The geometry alone does not produce the measurement postulates; they are added on top.",
+   "sources": [
+    "kibble79",
+    "as99"
+   ]
+  },
+  {
+   "id": "dimension-witness",
+   "branch": "num",
+   "label": "Device-independent dimension",
+   "status": "est",
+   "section": 2,
+   "claim": "Lower bounds on the dimension of a system can be certified from measurement statistics alone, without trusting the devices.",
+   "caveat": "Only lower bounds; upper bounds need further assumptions.",
+   "sources": [
+    "gallego10"
+   ]
+  },
+  {
+   "id": "need-infinite",
+   "branch": "num",
+   "label": "Does QI need infinite dimensions?",
+   "status": "open",
+   "section": 13,
+   "claim": "Whether any core result of quantum information truly needs infinite-dimensional Hilbert spaces, rather than finite approximations, is unresolved.",
+   "caveat": "Continuous-variable systems are infinite-dimensional, but many results reduce to finite cut-offs.",
+   "sources": []
+  },
+  {
+   "id": "ccr-unbounded",
+   "branch": "num",
+   "label": "CCR need unbounded operators",
+   "status": "est",
+   "section": 13,
+   "claim": "The relation [x,p]=iħ cannot hold for bounded operators, so position and momentum must be unbounded.",
+   "caveat": "The Weyl (exponentiated) form uses only bounded unitaries and avoids domain problems.",
+   "sources": [
+    "wiel49"
+   ]
+  },
+  {
+   "id": "stone-vn",
+   "branch": "num",
+   "label": "Stone–von Neumann uniqueness",
+   "status": "est",
+   "section": 13,
+   "claim": "For finitely many degrees of freedom, all irreducible representations of the Weyl relations are unitarily equivalent.",
+   "caveat": "It fails for infinitely many degrees of freedom, as in field theory and the thermodynamic limit.",
+   "sources": [
+    "vn31"
+   ]
+  },
+  {
+   "id": "finitist",
+   "branch": "num",
+   "label": "A finitist quantum theory?",
+   "status": "open",
+   "section": 13,
+   "claim": "Whether a fully discrete, finitist quantum theory could reproduce every observation is open.",
+   "caveat": "Finite-dimensional quantum information already avoids most continuum issues; spacetime and continuous symmetries do not.",
+   "sources": []
+  },
+  {
+   "id": "parallelogram",
+   "branch": "geo",
+   "label": "Parallelogram law",
+   "status": "est",
+   "section": 3,
+   "claim": "A norm comes from an inner product exactly when it satisfies the parallelogram law.",
+   "caveat": "It says nothing about why physics should pick such a norm.",
+   "sources": [
+    "jvn35"
+   ]
+  },
+  {
+   "id": "lp-isometries",
+   "branch": "geo",
+   "label": "Only ℓ1 and ℓ2 survive",
+   "status": "est",
+   "section": 3,
+   "claim": "For p other than 1 and 2, the only linear maps preserving the ℓp norm are signed permutations, so no rich reversible dynamics exist.",
+   "caveat": "It assumes linear dynamics on finite-dimensional vectors; it does not exclude non-norm-based theories.",
+   "sources": [
+    "aar04"
+   ]
+  },
+  {
+   "id": "wigner-thm",
+   "branch": "geo",
+   "label": "Wigner's theorem",
+   "status": "est",
+   "section": 3,
+   "claim": "Bijections of rays that preserve transition probabilities come from unitary or antiunitary operators.",
+   "caveat": "It needs a bijection on all rays; it says that only the squared modulus of the inner product is needed, not why.",
+   "sources": [
+    "wig31",
+    "barg64"
+   ]
+  },
+  {
+   "id": "inner-physical",
+   "branch": "geo",
+   "label": "Is the inner product physical?",
+   "status": "par",
+   "section": 3,
+   "claim": "Only the squared modulus is directly observable, but phases of cyclic products of inner products (Bargmann invariants) are measurable as geometric phases.",
+   "caveat": "Whether the full complex inner product is physical or derived remains debated.",
+   "sources": [
+    "barg64"
+   ]
+  },
+  {
+   "id": "helstrom",
+   "branch": "geo",
+   "label": "Trace distance = discrimination",
+   "status": "est",
+   "section": 3,
+   "claim": "The optimal single-shot probability of telling two equally likely states apart is set by their trace distance.",
+   "caveat": "It concerns one copy; many-copy discrimination is governed by other quantities.",
+   "sources": [
+    "hel69"
+   ]
+  },
+  {
+   "id": "uhlmann",
+   "branch": "geo",
+   "label": "Fidelity and Bures metrics",
+   "status": "est",
+   "section": 3,
+   "claim": "Fidelity equals the maximal overlap of purifications; it is not a metric, but the Bures distance and Bures angle built from it are.",
+   "caveat": "It does not say which of these is the natural distance.",
+   "sources": [
+    "uhl76"
+   ]
+  },
+  {
+   "id": "fvdg",
+   "branch": "geo",
+   "label": "Trace distance ↔ fidelity",
+   "status": "est",
+   "section": 3,
+   "claim": "Trace distance and fidelity bound each other from above and below, so they define the same topology.",
+   "caveat": "The bounds are not tight in general; the two can rank pairs of states differently.",
+   "sources": [
+    "fvdg99"
+   ]
+  },
+  {
+   "id": "petz",
+   "branch": "geo",
+   "label": "Petz: many monotone metrics",
+   "status": "est",
+   "section": 3,
+   "claim": "Riemannian metrics on density matrices that contract under every channel are in one-to-one correspondence with operator monotone functions; there are infinitely many.",
+   "caveat": "Unlike the classical case, monotonicity does not single out one metric.",
+   "sources": [
+    "petz96"
+   ]
+  },
+  {
+   "id": "chentsov",
+   "branch": "geo",
+   "label": "Classical Fisher is unique",
+   "status": "est",
+   "section": 3,
+   "claim": "On classical probability distributions, the Fisher information metric is the unique metric contracting under all Markov maps (up to scale).",
+   "caveat": "The quantum analogue has no unique answer; that is the puzzle.",
+   "sources": [
+    "chen82"
+   ]
+  },
+  {
+   "id": "stein",
+   "branch": "geo",
+   "label": "Relative entropy from Stein",
+   "status": "est",
+   "section": 3,
+   "claim": "In asymmetric hypothesis testing with many copies, the optimal error exponent is the quantum relative entropy.",
+   "caveat": "Relative entropy is not symmetric and not a metric; its meaning is tied to this task.",
+   "sources": [
+    "hp91",
+    "on00"
+   ]
+  },
+  {
+   "id": "right-distance",
+   "branch": "geo",
+   "label": "Which distance is correct?",
+   "status": "open",
+   "section": 3,
+   "claim": "Whether one distance between quantum states is fundamental, or each is right only for its own task, is open.",
+   "caveat": "Each distance has a clear operational meaning in its own setting.",
+   "sources": []
+  },
+  {
+   "id": "resource-distance",
+   "branch": "geo",
+   "label": "Distances from conversion cost",
+   "status": "open",
+   "section": 3,
+   "claim": "Defining distance by the resources needed to convert one state into another, rather than by distinguishability, is largely unexplored.",
+   "caveat": "Resource theories define monotones, not metrics, in general.",
+   "sources": []
+  },
+  {
+   "id": "pbr",
+   "branch": "sta",
+   "label": "PBR theorem",
+   "status": "est",
+   "section": 4,
+   "claim": "If independently prepared systems have independent physical states, the quantum state cannot be merely knowledge about an underlying physical state.",
+   "caveat": "It drops if preparation independence is denied, and does not touch views that reject ontological models altogether.",
+   "sources": [
+    "pbr12"
+   ]
+  },
+  {
+   "id": "excess-baggage",
+   "branch": "sta",
+   "label": "Ontological excess baggage",
+   "status": "est",
+   "section": 4,
+   "claim": "Any ontological model of even a single qubit needs infinitely many physical states.",
+   "caveat": "It restricts hidden-variable models; it does not decide what the state is.",
+   "sources": [
+    "hardy04"
+   ]
+  },
+  {
+   "id": "what-state",
+   "branch": "sta",
+   "label": "What is a quantum state?",
+   "status": "cont",
+   "section": 4,
+   "claim": "Whether a state is physical, knowledge, a betting rule or a summary of preparations divides ψ-ontic, ψ-epistemic and QBist views.",
+   "caveat": "Theorems constrain the options under stated assumptions; none settles the question.",
+   "sources": [
+    "cfs02",
+    "pbr12"
+   ]
+  },
+  {
+   "id": "hjw",
+   "branch": "sta",
+   "label": "Ensembles of one density matrix",
+   "status": "est",
+   "section": 4,
+   "claim": "Every ensemble of pure states with a given density matrix can be produced by measuring a fixed purification of it.",
+   "caveat": "Whether ensemble differences are physical or only a choice of description is not decided by the theorem.",
+   "sources": [
+    "hjw93"
+   ]
+  },
+  {
+   "id": "purification",
+   "branch": "sta",
+   "label": "Purification",
+   "status": "est",
+   "section": 4,
+   "claim": "Every mixed state is the reduced state of a pure state on a larger system, unique up to an isometry on the extra system.",
+   "caveat": "Whether that larger system is physically there is a matter of interpretation.",
+   "sources": []
+  },
+  {
+   "id": "wigner-negativity",
+   "branch": "sta",
+   "label": "Negativity as a resource",
+   "status": "est",
+   "section": 4,
+   "claim": "Circuits whose states and operations have non-negative Wigner functions can be simulated efficiently on a classical computer.",
+   "caveat": "Shown for specific settings (odd dimensions, continuous variables); negativity is necessary there, not sufficient.",
+   "sources": [
+    "me12"
+   ]
+  },
+  {
+   "id": "singular-states",
+   "branch": "sta",
+   "label": "Singular states",
+   "status": "open",
+   "section": 4,
+   "claim": "In infinite dimensions there are positive normalised functionals that are not given by density operators; their physical meaning is unclear.",
+   "caveat": "Their existence needs non-constructive mathematics (Hahn–Banach).",
+   "sources": []
+  },
+  {
+   "id": "gns",
+   "branch": "sta",
+   "label": "States as functionals (GNS)",
+   "status": "est",
+   "section": 4,
+   "claim": "A state on a C*-algebra of observables determines a Hilbert space representation through the GNS construction.",
+   "caveat": "It shows Hilbert spaces can be derived from algebras; it does not show algebras are more fundamental.",
+   "sources": [
+    "gns43"
+   ]
+  },
+  {
+   "id": "jordan",
+   "branch": "sta",
+   "label": "Jordan algebra classification",
+   "status": "est",
+   "section": 5,
+   "claim": "Finite-dimensional formally real Jordan algebras are sums of self-adjoint matrices over R, C or H, spin factors, and one exceptional algebra.",
+   "caveat": "It narrows the options but does not single out the complex case.",
+   "sources": [
+    "jnw34"
+   ]
+  },
+  {
+   "id": "pt-symmetry",
+   "branch": "sta",
+   "label": "Is self-adjointness needed?",
+   "status": "par",
+   "section": 5,
+   "claim": "Some non-Hermitian PT-symmetric Hamiltonians have real spectra; with a modified inner product they are equivalent to Hermitian ones.",
+   "caveat": "Whether this is new physics or Hermitian QM in disguise is still argued.",
+   "sources": [
+    "bb98",
+    "most02"
+   ]
+  },
+  {
+   "id": "kochen-specker",
+   "branch": "sta",
+   "label": "Kochen–Specker",
+   "status": "nogo",
+   "section": 5,
+   "claim": "In dimension three or more, no assignment of definite values to all observables can be independent of which compatible observables are measured with them.",
+   "caveat": "It rules out non-contextual values, not hidden variables as such.",
+   "sources": [
+    "ks67"
+   ]
+  },
+  {
+   "id": "bell",
+   "branch": "sta",
+   "label": "Bell nonlocality",
+   "status": "nogo",
+   "section": 5,
+   "claim": "No local hidden-variable model reproduces quantum correlations; loophole-free experiments confirm the violation.",
+   "caveat": "It assumes measurement independence and single definite outcomes.",
+   "sources": [
+    "bell64",
+    "hensen15"
+   ]
+  },
+  {
+   "id": "which-assumption",
+   "branch": "sta",
+   "label": "Which assumption to drop?",
+   "status": "cont",
+   "section": 5,
+   "claim": "Locality, free choice, single outcomes or realism: which one quantum theory forces us to give up depends on interpretation.",
+   "caveat": "The theorems fix the menu, not the choice.",
+   "sources": [
+    "bell64",
+    "ks67"
+   ]
+  },
+  {
+   "id": "contextuality-magic",
+   "branch": "sta",
+   "label": "Contextuality supplies magic",
+   "status": "est",
+   "section": 5,
+   "claim": "For qudits of odd prime dimension, contextuality is necessary for universal quantum computation by magic-state injection.",
+   "caveat": "The qubit case behaves differently; it is not a general explanation of quantum advantage.",
+   "sources": [
+    "howard14"
+   ]
+  },
+  {
+   "id": "gleason",
+   "branch": "mea",
+   "label": "Gleason's theorem",
+   "status": "est",
+   "section": 6,
+   "claim": "In dimension three or more, every probability measure on projections has the form tr(ρP).",
+   "caveat": "It fails in dimension two and assumes probabilities are non-contextual.",
+   "sources": [
+    "gleason57"
+   ]
+  },
+  {
+   "id": "busch",
+   "branch": "mea",
+   "label": "Gleason for POVMs",
+   "status": "est",
+   "section": 6,
+   "claim": "Taking POVM effects as the events, the Born rule follows in every dimension, including two.",
+   "caveat": "Assuming POVMs and effect-only dependence already does much of the work.",
+   "sources": [
+    "busch03"
+   ]
+  },
+  {
+   "id": "decision-born",
+   "branch": "mea",
+   "label": "Born rule from decisions",
+   "status": "cont",
+   "section": 6,
+   "claim": "In many-worlds, rational agents should weight branches by squared amplitudes (Deutsch–Wallace).",
+   "caveat": "Critics argue the derivation presupposes what it sets out to prove.",
+   "sources": [
+    "deut99",
+    "wall12"
+   ]
+  },
+  {
+   "id": "envariance",
+   "branch": "mea",
+   "label": "Born rule from envariance",
+   "status": "cont",
+   "section": 6,
+   "claim": "Symmetries of entangled states under swaps on the environment are used to derive the Born rule.",
+   "caveat": "Whether the argument is free of circularity is disputed.",
+   "sources": [
+    "zurek05"
+   ]
+  },
+  {
+   "id": "third-order",
+   "branch": "mea",
+   "label": "No third-order interference",
+   "status": "est",
+   "section": 6,
+   "claim": "The Born rule implies no interference beyond pairs of paths; triple-slit experiments find none to within their precision.",
+   "caveat": "A tested bound, not a proof that the rule is exact.",
+   "sources": [
+    "sorkin94",
+    "sinha10"
+   ]
+  },
+  {
+   "id": "born-exact",
+   "branch": "mea",
+   "label": "Is the Born rule exact?",
+   "status": "open",
+   "section": 6,
+   "claim": "Whether small deviations from the Born rule exist is open.",
+   "caveat": "No deviation has been seen.",
+   "sources": [
+    "sorkin94"
+   ]
+  },
+  {
+   "id": "naimark",
+   "branch": "mea",
+   "label": "Naimark dilation",
+   "status": "est",
+   "section": 6,
+   "claim": "Every POVM is a projective measurement on a larger system.",
+   "caveat": "Whether POVMs or projective measurements are fundamental is a choice the theorem does not make.",
+   "sources": [
+    "naimark40"
+   ]
+  },
+  {
+   "id": "povm-realizable",
+   "branch": "mea",
+   "label": "Is every POVM realizable?",
+   "status": "open",
+   "section": 6,
+   "claim": "Whether every mathematically valid measurement, especially in infinite dimensions, can be implemented physically is unresolved.",
+   "caveat": "Finite-dimensional POVMs are implementable in principle.",
+   "sources": []
+  },
+  {
+   "id": "luders",
+   "branch": "mea",
+   "label": "Lüders rule",
+   "status": "par",
+   "section": 6,
+   "claim": "The projection postulate follows from assuming ideal, minimally disturbing measurements.",
+   "caveat": "For general measurements the update is not fixed by the observable alone.",
+   "sources": [
+    "luders51"
+   ]
+  },
+  {
+   "id": "instruments",
+   "branch": "mea",
+   "label": "CP instruments = models",
+   "status": "est",
+   "section": 6,
+   "claim": "Every completely positive instrument comes from a measurement model in which the system interacts with a probe that is then measured.",
+   "caveat": "It assumes complete positivity rather than deriving it.",
+   "sources": [
+    "ozawa84"
+   ]
+  },
+  {
+   "id": "collapse",
+   "branch": "mea",
+   "label": "Is collapse physical?",
+   "status": "cont",
+   "section": 6,
+   "claim": "Decoherence, many-worlds, QBism, relational QM and collapse models give different answers.",
+   "caveat": "Only collapse models predict new effects that experiments can test.",
+   "sources": [
+    "grw86"
+   ]
+  },
+  {
+   "id": "diosi-penrose",
+   "branch": "mea",
+   "label": "Parameter-free DP collapse",
+   "status": "nogo",
+   "section": 6,
+   "claim": "The parameter-free Diósi–Penrose gravity-collapse model is excluded by an underground search for its predicted radiation.",
+   "caveat": "Versions with extra parameters survive; GRW-type models are constrained, not excluded.",
+   "sources": [
+    "donadi21"
+   ]
+  },
+  {
+   "id": "frauchiger-renner",
+   "branch": "mea",
+   "label": "Frauchiger–Renner",
+   "status": "nogo",
+   "section": 6,
+   "claim": "No theory can be universally valid quantum theory, consistent between agents and single-outcome all at once.",
+   "caveat": "Which assumption fails is contested; the theorem fixes only the trilemma.",
+   "sources": [
+    "fr18"
+   ]
+  },
+  {
+   "id": "local-friendliness",
+   "branch": "mea",
+   "label": "Local friendliness",
+   "status": "nogo",
+   "section": 6,
+   "claim": "Extended Wigner's-friend inequalities are violated experimentally, ruling out absoluteness of observed events together with locality and free choice.",
+   "caveat": "In the experiment the friends are photons, so whether they count as observers is debated.",
+   "sources": [
+    "bong20"
+   ]
+  },
+  {
+   "id": "quantum-logic",
+   "branch": "mea",
+   "label": "Quantum logic",
+   "status": "est",
+   "section": 11,
+   "claim": "The lattice of closed subspaces is orthomodular but not distributive.",
+   "caveat": "Whether this is a fact about logic or about propositions is disputed.",
+   "sources": [
+    "bvn36"
+   ]
+  },
+  {
+   "id": "probability-interp",
+   "branch": "mea",
+   "label": "Which kind of probability?",
+   "status": "cont",
+   "section": 11,
+   "claim": "Quantum probabilities are read as frequencies, as Bayesian degrees of belief, or as propensities.",
+   "caveat": "Each reading has open problems with single-case probabilities.",
+   "sources": [
+    "cfs02"
+   ]
+  },
+  {
+   "id": "tensor-derived",
+   "branch": "com",
+   "label": "Tensor product from axioms",
+   "status": "par",
+   "section": 7,
+   "claim": "In operational reconstructions, the tensor-product rule follows from local tomography and related axioms.",
+   "caveat": "Drop local tomography and other composition rules become possible.",
+   "sources": [
+    "hardy01",
+    "mm11"
+   ]
+  },
+  {
+   "id": "mip-re",
+   "branch": "com",
+   "label": "MIP* = RE",
+   "status": "clm",
+   "section": 7,
+   "claim": "Commuting-operator and tensor-product models of correlations differ, refuting the Connes embedding conjecture and answering Tsirelson's problem in the negative.",
+   "caveat": "It is a very long proof; which subsystem model nature uses is not settled by it.",
+   "sources": [
+    "mipre"
+   ]
+  },
+  {
+   "id": "tsirelson-finite",
+   "branch": "com",
+   "label": "Equivalence in finite dimensions",
+   "status": "est",
+   "section": 7,
+   "claim": "In finite dimensions, commuting-operator and tensor-product descriptions of two parties give the same correlations.",
+   "caveat": "The equivalence breaks in infinite dimensions.",
+   "sources": []
+  },
+  {
+   "id": "virtual-subsystems",
+   "branch": "com",
+   "label": "Subsystems are chosen",
+   "status": "est",
+   "section": 7,
+   "claim": "A tensor-product structure is induced by a choice of commuting algebras of accessible observables; different choices give different subsystems.",
+   "caveat": "Physics may still prefer a factorization fixed by locality.",
+   "sources": [
+    "zanardi01"
+   ]
+  },
+  {
+   "id": "mereology",
+   "branch": "com",
+   "label": "Preferred factorization?",
+   "status": "open",
+   "section": 7,
+   "claim": "Whether nature selects a preferred split into subsystems, for example the one giving quasiclassical dynamics, is open.",
+   "caveat": "Proposals exist, none accepted.",
+   "sources": [
+    "cs21"
+   ]
+  },
+  {
+   "id": "identical-particles",
+   "branch": "com",
+   "label": "Entanglement of identical particles",
+   "status": "cont",
+   "section": 7,
+   "claim": "Several inequivalent definitions of entanglement exist for bosons and fermions.",
+   "caveat": "No consensus on which is physical.",
+   "sources": []
+  },
+  {
+   "id": "exponential",
+   "branch": "com",
+   "label": "Is the exponential space real?",
+   "status": "cont",
+   "section": 7,
+   "claim": "Whether the exponential size of composite state space is physically real or only representational is disputed.",
+   "caveat": "Computational advantage hints that it does work; the interpretation is not settled.",
+   "sources": []
+  },
+  {
+   "id": "werner",
+   "branch": "com",
+   "label": "Entangled yet local",
+   "status": "est",
+   "section": 8,
+   "claim": "Some entangled Werner states admit a local hidden-variable model for all projective measurements.",
+   "caveat": "Entanglement and Bell nonlocality are different resources.",
+   "sources": [
+    "werner89"
+   ]
+  },
+  {
+   "id": "separability-np",
+   "branch": "com",
+   "label": "Separability is NP-hard",
+   "status": "est",
+   "section": 8,
+   "claim": "Deciding whether a given mixed state is separable is NP-hard.",
+   "caveat": "Efficient tests exist for special cases.",
+   "sources": [
+    "gurvits03"
+   ]
+  },
+  {
+   "id": "ppt",
+   "branch": "com",
+   "label": "PPT criterion",
+   "status": "est",
+   "section": 8,
+   "claim": "A positive partial transpose is necessary for separability, and sufficient only in 2×2 and 2×3 dimensions.",
+   "caveat": "In higher dimensions PPT states can be entangled.",
+   "sources": [
+    "peres96",
+    "hhh96"
+   ]
+  },
+  {
+   "id": "bound-entanglement",
+   "branch": "com",
+   "label": "Bound entanglement",
+   "status": "est",
+   "section": 8,
+   "claim": "Some entangled states cannot be distilled into pure entanglement by local operations.",
+   "caveat": "Known examples have a positive partial transpose.",
+   "sources": [
+    "hhh98"
+   ]
+  },
+  {
+   "id": "npt-bound",
+   "branch": "com",
+   "label": "NPT bound entanglement",
+   "status": "con",
+   "section": 8,
+   "claim": "It is conjectured that some states with a negative partial transpose are still undistillable.",
+   "caveat": "Unproved after decades; candidate states exist.",
+   "sources": [
+    "hhh98"
+   ]
+  },
+  {
+   "id": "tsirelson-bound",
+   "branch": "com",
+   "label": "Tsirelson bound",
+   "status": "est",
+   "section": 8,
+   "claim": "Quantum CHSH correlations reach at most 2√2.",
+   "caveat": "It describes the bound but not why nature stops there.",
+   "sources": [
+    "tsir80"
+   ]
+  },
+  {
+   "id": "pr-box",
+   "branch": "com",
+   "label": "PR boxes",
+   "status": "est",
+   "section": 8,
+   "claim": "No-signalling alone allows CHSH value 4, beyond the quantum maximum.",
+   "caveat": "No-signalling is not the principle that selects quantum theory.",
+   "sources": [
+    "pr94"
+   ]
+  },
+  {
+   "id": "info-causality",
+   "branch": "com",
+   "label": "Information causality",
+   "status": "par",
+   "section": 8,
+   "claim": "Information causality excludes correlations beyond the Tsirelson bound in the CHSH setting.",
+   "caveat": "It is not known to recover the full quantum set.",
+   "sources": [
+    "ic09"
+   ]
+  },
+  {
+   "id": "macro-locality",
+   "branch": "com",
+   "label": "Macroscopic locality",
+   "status": "par",
+   "section": 8,
+   "claim": "Requiring a classical limit for coarse-grained correlations excludes many super-quantum boxes.",
+   "caveat": "The set it allows is larger than the quantum set.",
+   "sources": [
+    "nw10"
+   ]
+  },
+  {
+   "id": "comm-complexity",
+   "branch": "com",
+   "label": "Trivial communication complexity",
+   "status": "par",
+   "section": 8,
+   "claim": "PR boxes would make every distributed computation trivial in communication.",
+   "caveat": "It excludes PR boxes, not all super-quantum correlations.",
+   "sources": [
+    "vd05"
+   ]
+  },
+  {
+   "id": "almost-quantum",
+   "branch": "com",
+   "label": "Almost-quantum correlations",
+   "status": "nogo",
+   "section": 8,
+   "claim": "A set of correlations strictly larger than the quantum set satisfies all bipartite principles known in 2015.",
+   "caveat": "The principles studied then cannot single out quantum correlations.",
+   "sources": [
+    "aq15"
+   ]
+  },
+  {
+   "id": "why-tsirelson",
+   "branch": "com",
+   "label": "Why 2√2?",
+   "status": "open",
+   "section": 8,
+   "claim": "A physical principle that yields exactly the quantum set of correlations is not known.",
+   "caveat": "Several principles each explain part of it.",
+   "sources": [
+    "ic09",
+    "aq15"
+   ]
+  },
+  {
+   "id": "pure-entanglement",
+   "branch": "com",
+   "label": "Pure states: one number",
+   "status": "est",
+   "section": 8,
+   "claim": "Asymptotically, pure bipartite states convert reversibly at a rate set by their entanglement entropy.",
+   "caveat": "Single-copy conversions need majorization and are not reversible.",
+   "sources": [
+    "bbps96"
+   ]
+  },
+  {
+   "id": "irreversibility",
+   "branch": "com",
+   "label": "Mixed-state irreversibility",
+   "status": "est",
+   "section": 8,
+   "claim": "For some mixed states the entanglement needed to make them exceeds what can be distilled from them.",
+   "caveat": "There is no single entanglement measure for mixed states.",
+   "sources": [
+    "vc01"
+   ]
+  },
+  {
+   "id": "stone",
+   "branch": "dyn",
+   "label": "Stone's theorem",
+   "status": "est",
+   "section": 9,
+   "claim": "Continuous one-parameter unitary groups correspond exactly to self-adjoint generators.",
+   "caveat": "It assumes continuous time and strong continuity.",
+   "sources": [
+    "stone32"
+   ]
+  },
+  {
+   "id": "unitarity",
+   "branch": "dyn",
+   "label": "Why unitarity?",
+   "status": "par",
+   "section": 9,
+   "claim": "Wigner's theorem plus continuity in time gives unitary evolution for closed systems.",
+   "caveat": "Closed systems are an idealisation; whether evolution is exactly unitary (black holes) is debated.",
+   "sources": [
+    "wig31",
+    "barg64"
+   ]
+  },
+  {
+   "id": "continuous-time",
+   "branch": "dyn",
+   "label": "Is continuous time assumed?",
+   "status": "open",
+   "section": 9,
+   "claim": "Whether quantum theory needs a continuous time parameter is open.",
+   "caveat": "Discrete-time quantum walks and circuits work but presuppose an outside clock.",
+   "sources": []
+  },
+  {
+   "id": "stinespring",
+   "branch": "dyn",
+   "label": "Stinespring dilation",
+   "status": "est",
+   "section": 9,
+   "claim": "Every channel is a unitary on a larger system followed by discarding part of it.",
+   "caveat": "Whether the larger system is physical is a choice; the theorem only provides it.",
+   "sources": [
+    "stine55"
+   ]
+  },
+  {
+   "id": "choi",
+   "branch": "dyn",
+   "label": "Choi's theorem",
+   "status": "est",
+   "section": 9,
+   "claim": "A linear map is completely positive exactly when its Choi matrix is positive.",
+   "caveat": "It characterises CP maps; it does not say why physical maps must be CP.",
+   "sources": [
+    "choi75"
+   ]
+  },
+  {
+   "id": "cp-correlations",
+   "branch": "dyn",
+   "label": "CP needs uncorrelated ancilla",
+   "status": "par",
+   "section": 9,
+   "claim": "With initial system-environment correlations, the reduced dynamics need not be completely positive.",
+   "caveat": "How to describe such dynamics generally is still debated.",
+   "sources": [
+    "pech94"
+   ]
+  },
+  {
+   "id": "gksl",
+   "branch": "dyn",
+   "label": "Lindblad form",
+   "status": "est",
+   "section": 9,
+   "claim": "The generators of Markovian quantum dynamical semigroups have the Lindblad form.",
+   "caveat": "Markovianity is an approximation; many real systems violate it.",
+   "sources": [
+    "lind76"
+   ]
+  },
+  {
+   "id": "non-markov",
+   "branch": "dyn",
+   "label": "Non-Markovianity",
+   "status": "par",
+   "section": 9,
+   "claim": "Several inequivalent measures of non-Markovianity exist, based on distinguishability or divisibility.",
+   "caveat": "No agreed single definition.",
+   "sources": [
+    "blp09",
+    "rhp10"
+   ]
+  },
+  {
+   "id": "larger-hilbert",
+   "branch": "dyn",
+   "label": "The larger Hilbert space",
+   "status": "cont",
+   "section": 9,
+   "claim": "Whether treating every mixed state and channel as part of a larger pure unitary system is metaphysics or physics is disputed.",
+   "caveat": "Mathematically always possible.",
+   "sources": [
+    "stine55"
+   ]
+  },
+  {
+   "id": "time-operator",
+   "branch": "dyn",
+   "label": "No time operator",
+   "status": "nogo",
+   "section": 9,
+   "claim": "No self-adjoint time operator is conjugate to a Hamiltonian bounded below.",
+   "caveat": "Time observables as POVMs exist.",
+   "sources": [
+    "pauli33"
+   ]
+  },
+  {
+   "id": "causal-order",
+   "branch": "dyn",
+   "label": "Indefinite causal order",
+   "status": "par",
+   "section": 9,
+   "claim": "Process matrices allow correlations that are not compatible with any definite causal order of operations.",
+   "caveat": "Whether such processes are physically realisable in full is debated.",
+   "sources": [
+    "ocb12"
+   ]
+  },
+  {
+   "id": "no-cloning",
+   "branch": "dyn",
+   "label": "No-cloning",
+   "status": "est",
+   "section": 10,
+   "claim": "No physical process copies an unknown quantum state.",
+   "caveat": "It assumes linearity; approximate cloning is possible.",
+   "sources": [
+    "wz82"
+   ]
+  },
+  {
+   "id": "no-broadcasting",
+   "branch": "dyn",
+   "label": "No-broadcasting",
+   "status": "est",
+   "section": 10,
+   "claim": "Non-commuting mixed states cannot be broadcast.",
+   "caveat": "Commuting states can.",
+   "sources": [
+    "bcfjs96"
+   ]
+  },
+  {
+   "id": "no-deleting",
+   "branch": "dyn",
+   "label": "No-deleting",
+   "status": "est",
+   "section": 10,
+   "claim": "An unknown state cannot be deleted against a copy of itself by a unitary process.",
+   "caveat": "It is a consequence of linearity and unitarity.",
+   "sources": [
+    "pb00"
+   ]
+  },
+  {
+   "id": "holevo",
+   "branch": "dyn",
+   "label": "Holevo bound",
+   "status": "est",
+   "section": 10,
+   "claim": "n qubits carry at most n classical bits of accessible information.",
+   "caveat": "Entanglement-assisted protocols can double that rate.",
+   "sources": [
+    "holevo73"
+   ]
+  },
+  {
+   "id": "schumacher",
+   "branch": "dyn",
+   "label": "Schumacher compression",
+   "status": "est",
+   "section": 10,
+   "claim": "Quantum sources compress to their von Neumann entropy in qubits per symbol.",
+   "caveat": "Asymptotic; one-shot rates differ.",
+   "sources": [
+    "schu95"
+   ]
+  },
+  {
+   "id": "ssa",
+   "branch": "dyn",
+   "label": "Strong subadditivity",
+   "status": "est",
+   "section": 10,
+   "claim": "Von Neumann entropy satisfies strong subadditivity.",
+   "caveat": "The proof is notoriously hard; the structure it reflects is not fully understood.",
+   "sources": [
+    "lr73"
+   ]
+  },
+  {
+   "id": "negative-conditional",
+   "branch": "dyn",
+   "label": "Negative conditional entropy",
+   "status": "est",
+   "section": 10,
+   "claim": "Negative conditional entropy measures how much entanglement is gained in state merging.",
+   "caveat": "It gives the quantity an operational meaning but does not explain it fully.",
+   "sources": [
+    "how05"
+   ]
+  },
+  {
+   "id": "one-shot",
+   "branch": "dyn",
+   "label": "One-shot entropies",
+   "status": "par",
+   "section": 10,
+   "claim": "Smooth min- and max-entropies govern single-use tasks where von Neumann entropy fails.",
+   "caveat": "How the many entropies fit together is still being worked out.",
+   "sources": [
+    "renner05"
+   ]
+  },
+  {
+   "id": "landauer",
+   "branch": "dyn",
+   "label": "Landauer's principle",
+   "status": "est",
+   "section": 10,
+   "claim": "Erasing one bit costs at least kT ln 2 of heat; experiments confirm the bound.",
+   "caveat": "It does not by itself establish that information is physical in a deeper sense.",
+   "sources": [
+    "land61",
+    "berut12"
+   ]
+  },
+  {
+   "id": "it-from-bit",
+   "branch": "dyn",
+   "label": "It from bit?",
+   "status": "cont",
+   "section": 10,
+   "claim": "Whether physics is fundamentally informational is a programme, not a result.",
+   "caveat": "Not well defined enough to test.",
+   "sources": [
+    "wheeler90"
+   ]
+  },
+  {
+   "id": "gottesman-knill",
+   "branch": "dyn",
+   "label": "Gottesman–Knill",
+   "status": "est",
+   "section": 15,
+   "claim": "Stabilizer circuits can be simulated efficiently classically, though they create entanglement.",
+   "caveat": "Entanglement alone does not give a speedup.",
+   "sources": [
+    "gott98"
+   ]
+  },
+  {
+   "id": "speedup-source",
+   "branch": "dyn",
+   "label": "Source of quantum speedup",
+   "status": "open",
+   "section": 15,
+   "claim": "Which resource gives quantum computers their power remains open.",
+   "caveat": "Several resources are each necessary in some settings.",
+   "sources": [
+    "howard14",
+    "gott98"
+   ]
+  },
+  {
+   "id": "bqp-physical",
+   "branch": "dyn",
+   "label": "Is BQP physical?",
+   "status": "open",
+   "section": 15,
+   "claim": "Whether the quantum extended Church–Turing thesis holds is open.",
+   "caveat": "Built on the assumption that quantum theory holds at scale.",
+   "sources": [
+    "bv97"
+   ]
+  },
+  {
+   "id": "bekenstein",
+   "branch": "dyn",
+   "label": "Bekenstein bound",
+   "status": "cont",
+   "section": 15,
+   "claim": "Gravity is proposed to limit how much information a region can hold.",
+   "caveat": "Its status in quantum field theory and its link to the Holevo bound are debated.",
+   "sources": [
+    "bek81"
+   ]
+  },
+  {
+   "id": "hardy-axioms",
+   "branch": "rec",
+   "label": "Hardy's five axioms",
+   "status": "est",
+   "section": 12,
+   "claim": "Quantum theory follows from five operational axioms, with continuity separating it from classical theory.",
+   "caveat": "One axiom, simplicity, has been criticised as ad hoc.",
+   "sources": [
+    "hardy01"
+   ]
+  },
+  {
+   "id": "cdp",
+   "branch": "rec",
+   "label": "Informational derivation",
+   "status": "est",
+   "section": 12,
+   "claim": "Six informational principles, chief among them purification, single out finite-dimensional quantum theory.",
+   "caveat": "Purification is a strong postulate whose physical motivation is debated.",
+   "sources": [
+    "cdp11"
+   ]
+  },
+  {
+   "id": "masanes-muller",
+   "branch": "rec",
+   "label": "Masanes–Müller",
+   "status": "est",
+   "section": 12,
+   "claim": "Five physical requirements give finite-dimensional quantum theory.",
+   "caveat": "It assumes finite dimensions and local tomography.",
+   "sources": [
+    "mm11"
+   ]
+  },
+  {
+   "id": "dakic-brukner",
+   "branch": "rec",
+   "label": "Dakić–Brukner",
+   "status": "est",
+   "section": 12,
+   "claim": "Quantum theory follows from axioms about information capacity and local tomography.",
+   "caveat": "It also relies on continuity.",
+   "sources": [
+    "db09"
+   ]
+  },
+  {
+   "id": "which-axiom",
+   "branch": "rec",
+   "label": "Which axiom does the work?",
+   "status": "open",
+   "section": 12,
+   "claim": "Which single axiom carries the weight of singling out quantum theory differs between reconstructions.",
+   "caveat": "No consensus.",
+   "sources": []
+  },
+  {
+   "id": "reversibility",
+   "branch": "rec",
+   "label": "Is continuous reversibility needed?",
+   "status": "open",
+   "section": 12,
+   "claim": "Whether a consistent theory could have only discrete reversible dynamics is open.",
+   "caveat": "Classical theory is discrete; continuity is what most reconstructions use to tell them apart.",
+   "sources": [
+    "hardy01"
+   ]
+  },
+  {
+   "id": "gpt",
+   "branch": "rec",
+   "label": "Generalized probabilistic theories",
+   "status": "par",
+   "section": 12,
+   "claim": "GPTs contain classical, quantum and many other theories, such as boxworld.",
+   "caveat": "The landscape is only partly mapped.",
+   "sources": [
+    "barrett07"
+   ]
+  },
+  {
+   "id": "categorical",
+   "branch": "rec",
+   "label": "Categorical QM",
+   "status": "est",
+   "section": 12,
+   "claim": "Dagger compact categories capture teleportation and many protocols abstractly.",
+   "caveat": "The axioms also fit non-quantum models such as relations.",
+   "sources": [
+    "ac04"
+   ]
+  },
+  {
+   "id": "heunen-kornell",
+   "branch": "rec",
+   "label": "Hilbert spaces from categories",
+   "status": "est",
+   "section": 12,
+   "claim": "Simple categorical axioms characterise the category of real or complex Hilbert spaces.",
+   "caveat": "It rests on categorical choices, not physical ones.",
+   "sources": [
+    "hk22"
+   ]
+  },
+  {
+   "id": "soler",
+   "branch": "rec",
+   "label": "Solèr's theorem",
+   "status": "est",
+   "section": 12,
+   "claim": "An infinite-dimensional orthomodular space with an orthonormal sequence is a Hilbert space over R, C or H.",
+   "caveat": "It explains Hilbert spaces from lattice structure, not why that structure is physical.",
+   "sources": [
+    "soler95"
+   ]
+  },
+  {
+   "id": "test-framework",
+   "branch": "rec",
+   "label": "Testing the framework",
+   "status": "par",
+   "section": 14,
+   "claim": "Experiments can bound how far nature lies from quantum theory inside the GPT landscape.",
+   "caveat": "They test assumptions of the GPT framework, not of everything.",
+   "sources": [
+    "mazurek21",
+    "sinha10"
+   ]
+  },
+  {
+   "id": "complete",
+   "branch": "rec",
+   "label": "Is quantum theory complete?",
+   "status": "open",
+   "section": 14,
+   "claim": "Whether a deeper theory exists is open.",
+   "caveat": "No extension can predict better under free choice.",
+   "sources": [
+    "cr11"
+   ]
+  },
+  {
+   "id": "no-extension",
+   "branch": "rec",
+   "label": "No better extension",
+   "status": "nogo",
+   "section": 14,
+   "claim": "Under a free-choice assumption, no extension of quantum theory gives better predictions.",
+   "caveat": "It depends on that free-choice assumption.",
+   "sources": [
+    "cr11"
+   ]
+  },
+  {
+   "id": "operational-form",
+   "branch": "rec",
+   "label": "Minimal operational formulation",
+   "status": "open",
+   "section": 12,
+   "claim": "Whether there is an agreed minimal operational core of quantum theory, free of interpretation, is open.",
+   "caveat": "Several candidates exist.",
+   "sources": []
+  },
+  {
+   "id": "physics-vs-math",
+   "branch": "rec",
+   "label": "Physics or convention?",
+   "status": "cont",
+   "section": 14,
+   "claim": "For many axioms, it is disputed whether they come from experiment, from a principle, or from mathematical convenience.",
+   "caveat": "Clarifying this is the aim of this project.",
+   "sources": []
+  }
+ ]
+}

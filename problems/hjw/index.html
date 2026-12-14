@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ensembles of one density matrix · Quantum foundations</title>
+<meta name="description" content="Every ensemble of pure states with a given density matrix can be produced by measuring a fixed purification of it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111315);--ink:light-dark(#15171a,#e9eaec);--mut:light-dark(#5b5f66,#a2a7ae);--rule:light-dark(#e1e3e6,#2c2f34);--soft:light-dark(#f4f5f6,#1a1d21);--acc:light-dark(#0d7680,#5cc0c8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main,nav.top,footer{max-width:780px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+nav.top{display:flex;flex-wrap:wrap;gap:4px 10px;padding-top:24px;font-size:14px;color:var(--mut)}
+a{color:var(--acc);text-underline-offset:2px}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08}
+h1{font-size:clamp(32px,5vw,46px);margin:14px 0 12px}
+h2{font-size:24px;margin:40px 0 10px;padding-top:14px;border-top:1px solid var(--rule)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--mut)}
+.lede{font-size:19px;margin:0}
+.caveat{background:var(--soft);border-radius:8px;padding:14px 16px;margin-top:18px;font-size:16px}
+.caveat b{display:block;font-size:14px;color:var(--mut);font-weight:600;margin-bottom:2px}
+ul.res{list-style:none;padding:0;margin:0}
+ul.res li{padding:12px 0;border-bottom:1px solid var(--rule)}
+ul.res li:last-child{border-bottom:0}
+sup a{text-decoration:none;font-size:13px;padding:0 1px}
+ol.fu{padding-left:24px;margin:0}
+ol.fu li{margin:10px 0;padding-left:4px}
+ol.fu li::marker{color:var(--acc);font-weight:600}
+ol.refs{padding-left:24px;font-size:15px;color:var(--mut)}
+ol.refs li{margin:6px 0}
+.rel{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.rel a{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule);border-radius:99px;padding:6px 12px;font-size:15px;color:var(--ink);text-decoration:none;min-height:40px}
+.rel a:hover{border-color:var(--acc)}
+.pn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:48px 0 0;padding-top:16px;border-top:1px solid var(--rule);font-size:15px}
+.pn a{text-decoration:none}.pn span{display:block;color:var(--mut);font-size:13px}.pn .n{text-align:right}
+footer{color:var(--mut);font-size:14px;padding-top:28px;padding-bottom:40px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{text-align:left;padding:9px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mut)}
+.scroll{overflow-x:auto}
+.katex{font-size:1.05em}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Breadcrumb"><a href="../../">Quantum foundations map</a><span>›</span><a href="../">All nodes</a><span>›</span><span>States &amp; observables</span></nav>
+<main>
+<h1>Ensembles of one density matrix</h1>
+<p class="pill"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg> Established · Proved, derived or demonstrated, with a source.</p>
+<p class="lede" style="margin-top:14px">Every ensemble of pure states with a given density matrix can be produced by measuring a fixed purification of it.<sup><a href="#ref-1">[1]</a></sup></p>
+<div class="caveat"><b>What it does not say</b>Whether ensemble differences are physical or only a choice of description is not decided by the theorem.</div>
+<p style="font-size:15px;color:var(--mut);margin-top:14px">From questions.md §4: States · <a href="../../#hjw">Show on the map</a></p>
+
+<h2>Problem statement</h2>
+<p>A density operator $\rho$ of rank $r&gt;1$ can be written as $\sum_i p_i |\psi_i\rangle\langle\psi_i|$ in infinitely many ways. The problem is to classify all pure-state ensembles $\{p_i,|\psi_i\rangle\}$ with a given $\rho$, and to understand whether the choice among them has any physical content once only $\rho$ determines measurement statistics.</p>
+
+<h2>Known results</h2>
+<ul class="res"><li>Two ensembles give the same $\rho$ if and only if their unnormalised vectors are related by an isometry: $\sqrt{p_i}|\psi_i\rangle = \sum_j u_{ij}\sqrt{q_j}|\phi_j\rangle$ for some matrix $u$ with orthonormal columns (padding the shorter ensemble with zero vectors makes $u$ unitary). The minimal number of pure states in an ensemble is the rank of $\rho$, attained by the spectral decomposition.<sup><a href="#ref-1">[1]</a></sup></li><li>Given any purification $|\Psi\rangle_{AB}$ of $\rho_A$, every ensemble for $\rho_A$ can be realised by a suitable measurement on $B$ alone, with outcome $i$ occurring with probability $p_i$ and leaving $A$ in $|\psi_i\rangle$. This is the steering phenomenon first noted by Schrödinger.<sup><a href="#ref-1">[1]</a></sup></li><li>Because the reduced state of $A$ is the same whichever measurement is made on $B$, the choice of ensemble cannot be detected locally; this is exactly why steering does not allow signalling. Conversely, any nonlinear modification of quantum dynamics that distinguishes ensembles with the same $\rho$ can be used to signal faster than light.<sup><a href="#ref-2">[2]</a></sup></li></ul>
+
+<h2>Follow-up questions</h2>
+<ol class="fu"><li>If ensembles with the same $\rho$ are operationally identical, is the ensemble concept itself an artefact that should be removed from the foundations rather than classified?</li><li>The ignorance reading of a proper mixture and the reduced state of an entangled system (improper mixture) are represented by the same $\rho$; is there any principled reason they must be, or is this an assumption of linearity?</li><li>Does the HJW freedom generalise to infinite dimensions and to states on von Neumann algebras without a type I factor structure, where purifications may not exist in the usual sense?</li><li>Gisin&#x27;s argument ties linearity to no-signalling; how much of the convex structure of state space can be derived from no-signalling alone, without assuming the Born rule?</li></ol>
+
+<h2>Related nodes</h2><ul class="rel"><li><a href="../pbr/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>PBR theorem</a></li><li><a href="../excess-baggage/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Ontological excess baggage</a></li><li><a href="../what-state/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-5.75L5.75,0L0,5.75L-5.75,0Z" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.6"/></svg>What is a quantum state?</a></li><li><a href="../purification/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Purification</a></li><li><a href="../wigner-negativity/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Negativity as a resource</a></li><li><a href="../singular-states/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.8"/></svg>Singular states</a></li><li><a href="../gns/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>States as functionals (GNS)</a></li></ul>
+
+<h2>Sources</h2><ol class="refs"><li id=ref-1>Hughston, Jozsa &amp; Wootters (1993). <i>A complete classification of quantum ensembles having a given density matrix</i>. Phys. Lett. A 183, 14 (1993).</li><li id=ref-2>Gisin (1990). <i>Weinberg&#x27;s non-linear quantum mechanics and supraluminal communications</i>. Phys. Lett. A 143, 1 (1990).</li></ol>
+
+<nav class="pn" aria-label="Neighbouring nodes in this branch">
+<div><a href="../what-state/"><span>Previous</span>What is a quantum state?</a></div>
+<div class="n"><a href="../purification/"><span>Next</span>Purification</a></div>
+</nav>
+</main>
+<footer><p>Part of the <a href="../../">quantum foundations map</a>. Built from data/map.json and data/content by build_problems.py; statuses summarise the cited literature, not a verdict on interpretation.</p></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>{try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}}</script>
+</body>
+</html>

@@ -1,0 +1,864 @@
+[
+ {
+  "id": "stone",
+  "problem": "Given a family $U(t)$, $t\\in\\mathbb{R}$, of unitaries on a Hilbert space with $U(s+t)=U(s)U(t)$ and $U(0)=I$, when does it have a generator, and what kind of operator is it? Stone's theorem answers this under strong continuity, i.e. $t\\mapsto U(t)\\psi$ continuous for every vector $\\psi$, and identifies the generator as a possibly unbounded self-adjoint operator defined on a dense domain.",
+  "results": [
+   {
+    "text": "Every strongly continuous one-parameter unitary group has the form $U(t)=e^{-itH}$ for a unique self-adjoint $H$, and conversely every self-adjoint $H$ generates such a group via the spectral theorem. The domain of $H$ is exactly the set of vectors on which $U(t)\\psi$ is differentiable at $t=0$.",
+    "sources": [
+     "stone32"
+    ]
+   },
+   {
+    "text": "On a separable Hilbert space, weak measurability of $t\\mapsto U(t)$ already implies strong continuity (von Neumann), so the continuity assumption can be weakened to a measurability assumption but not dropped entirely.",
+    "sources": []
+   },
+   {
+    "text": "A merely symmetric (Hermitian but not self-adjoint) operator does not generate a unitary group. Its self-adjoint extensions, classified by von Neumann's deficiency indices, may be none, one, or many, and different extensions give physically different dynamics, for example different boundary conditions for a particle in a box.",
+    "sources": []
+   },
+   {
+    "text": "The theorem is the $\\mathbb{R}$ case of a general correspondence: strongly continuous unitary representations of a Lie group are determined by self-adjoint representatives of its Lie algebra on a common dense domain, which is why conserved quantities appear as self-adjoint generators of symmetries.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "If time evolution were only measurable or only defined for rational $t$, which physical predictions would change, if any?",
+   "When a Hamiltonian is given as a differential expression on smooth functions, what physical principle, rather than mathematical convenience, selects one self-adjoint extension over another?",
+   "Is the self-adjointness of the Hamiltonian an independent postulate, or is it fully explained by demanding a strongly continuous unitary group?",
+   "Does the group law $U(s+t)=U(s)U(t)$ itself encode a hidden assumption of time homogeneity, and what replaces Stone's theorem for time-dependent Hamiltonians with unbounded generators?"
+  ]
+ },
+ {
+  "id": "unitarity",
+  "problem": "Why should the evolution of a closed quantum system be unitary? The standard argument takes symmetries to be bijections of pure states (rays) that preserve transition probabilities $|\\langle\\phi|\\psi\\rangle|^2$, invokes Wigner's theorem to represent each by a unitary or antiunitary operator, and then uses continuity and the group structure of time translations to exclude the antiunitary case and fix phases.",
+  "results": [
+   {
+    "text": "Wigner's theorem: every bijection of the rays of a complex Hilbert space preserving transition probabilities is induced by an operator that is either unitary or antiunitary, unique up to a phase. Bargmann gave a rigorous proof and clarified the phase choices.",
+    "sources": [
+     "wig31",
+     "barg64"
+    ]
+   },
+   {
+    "text": "For a one-parameter group, $U(t)=U(t/2)^2$ and the square of an antiunitary operator is unitary, so every element is unitary. Continuous projective representations of $\\mathbb{R}$ lift to genuine unitary representations, so the phase ambiguity can be removed and Stone's theorem then supplies a self-adjoint Hamiltonian.",
+    "sources": [
+     "barg64",
+     "stone32"
+    ]
+   },
+   {
+    "text": "Weinberg's proposed nonlinear generalisation of quantum dynamics, when combined with entanglement and standard measurement, allows superluminal signalling, as shown by Gisin. This is often read as evidence that linearity, and hence unitarity of closed-system evolution, is tied to no-signalling.",
+    "sources": [
+     "wein89",
+     "gisin90"
+    ]
+   },
+   {
+    "text": "Objective-collapse models such as GRW modify the Schrödinger equation with stochastic nonlinear terms that break unitarity for macroscopic systems while preserving no-signalling at the level of the ensemble. Experiments, including underground tests, increasingly constrain their parameters.",
+    "sources": [
+     "grw86",
+     "donadi21"
+    ]
+   }
+  ],
+  "followups": [
+   "Wigner's theorem assumes the state space is the full set of rays; does unitarity still follow if only a subset of pure states is physically preparable?",
+   "Why should time translations form a group at all, rather than a semigroup, for a genuinely closed system?",
+   "If black hole evaporation were non-unitary, would that violate Wigner's theorem, or would it show that the evaporating system was never closed?",
+   "Is no-signalling a deeper reason for linearity than probability preservation, and can the argument be made without assuming the standard collapse rule?"
+  ]
+ },
+ {
+  "id": "continuous-time",
+  "problem": "Quantum dynamics is usually parametrised by a real time $t$, with continuity built into Stone's theorem. The question is whether this continuum is a physical feature, a convenient idealisation, or an external classical clock that quantum theory never actually describes, and what changes if time is discrete or itself quantum.",
+  "results": [
+   {
+    "text": "Any single unitary $U$ has a logarithm, so $U=e^{-iH}$ for some self-adjoint $H$; discrete-time unitary dynamics $U^n$ can always be embedded in some continuous one-parameter group, though the interpolating Hamiltonian need not be local or physically natural.",
+    "sources": []
+   },
+   {
+    "text": "For discrete time steps Wigner's argument no longer excludes antiunitary evolution, since an integer-indexed group can be generated by an antiunitary step; it is continuity, via $U(t)=U(t/2)^2$, that forces unitarity.",
+    "sources": [
+     "wig31",
+     "barg64"
+    ]
+   },
+   {
+    "text": "By contrast with unitaries, not every quantum channel lies on a continuous Markovian semigroup: there are channels that cannot be written as $e^{\\mathcal{L}}$ for any Lindblad generator $\\mathcal{L}$, so continuous-time Markovian dynamics is a genuine restriction on discrete-time open dynamics.",
+    "sources": [
+     "lind76"
+    ]
+   },
+   {
+    "text": "Pauli's argument shows that time cannot be a self-adjoint operator conjugate to a bounded-below Hamiltonian, so in standard quantum theory time enters as a classical parameter rather than an observable.",
+    "sources": [
+     "pauli33"
+    ]
+   },
+   {
+    "text": "The process-matrix framework drops the assumption of a global time ordering altogether and keeps only local quantum operations, showing that some of the structure usually supplied by a background time is optional at the level of the formalism.",
+    "sources": [
+     "ocb12"
+    ]
+   }
+  ],
+  "followups": [
+   "Can any experiment distinguish a fundamentally discrete time step from a continuous evolution with a large-bandwidth cutoff?",
+   "If the clock defining $t$ is itself a quantum system, does the reduced dynamics of the rest remain exactly unitary, and under what conditions?",
+   "Which theorems of quantum information, beyond Stone's theorem and Lindblad's theorem, silently use continuity in time?",
+   "Do quantum walks and quantum cellular automata recover standard continuous-time field theories in a limit, and what is lost in that limit?"
+  ]
+ },
+ {
+  "id": "stinespring",
+  "problem": "Given a completely positive map $\\Phi$ from a C*-algebra into the bounded operators on a Hilbert space, can it be written as a *-representation followed by compression by an operator? In quantum information this becomes: is every quantum channel a unitary interaction with an environment prepared in a fixed state, followed by discarding the environment?",
+  "results": [
+   {
+    "text": "Stinespring's theorem: a map $\\Phi:A\\to B(H)$ on a unital C*-algebra is completely positive if and only if $\\Phi(a)=V^*\\pi(a)V$ for some representation $\\pi$ of $A$ on a Hilbert space $K$ and bounded $V:H\\to K$. For unital $\\Phi$, $V$ is an isometry.",
+    "sources": [
+     "stine55"
+    ]
+   },
+   {
+    "text": "In finite dimensions, a channel from $d_A$- to $d_B$-dimensional systems has an isometric dilation $V:\\mathbb{C}^{d_A}\\to\\mathbb{C}^{d_B}\\otimes\\mathbb{C}^{r}$ with $\\rho\\mapsto\\operatorname{tr}_E(V\\rho V^*)$, where the minimal environment dimension $r$ equals the Kraus rank, which is at most $d_Ad_B$.",
+    "sources": [
+     "stine55",
+     "choi75"
+    ]
+   },
+   {
+    "text": "The minimal dilation is unique up to a unitary on the environment, and any two dilations are related by a partial isometry on the environment. This makes the complementary channel to the environment well defined up to such an isometry.",
+    "sources": [
+     "stine55"
+    ]
+   },
+   {
+    "text": "Every isometric dilation extends to a unitary on system plus environment with the environment initialised in a fixed pure state, which is the usual physical reading of the theorem.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "The dilation is unique only up to an environment isometry; which physical statements about the environment are therefore meaningful and which are artefacts of the representation?",
+   "Stinespring needs complete positivity as input; is there a dilation theorem with a physical reading for maps that are positive but not completely positive?",
+   "For infinite-dimensional or continuous-variable channels, does the environment provided by the theorem always correspond to a physically reasonable system with finite energy?",
+   "Does the existence of a dilation for every channel support the claim that all dynamics is fundamentally unitary, or only that unitary models are always available?"
+  ]
+ },
+ {
+  "id": "choi",
+  "problem": "How can one decide whether a linear map $\\Phi:M_n\\to M_m$ is completely positive, i.e. $\\mathrm{id}_k\\otimes\\Phi$ is positive for every $k$? Choi's theorem reduces this infinite family of conditions to the positivity of one matrix, $C_\\Phi=\\sum_{ij}E_{ij}\\otimes\\Phi(E_{ij})$, where $E_{ij}$ are the matrix units.",
+  "results": [
+   {
+    "text": "$\\Phi$ is completely positive if and only if $C_\\Phi\\ge0$, which is equivalent to $\\mathrm{id}_n\\otimes\\Phi$ being positive; checking ancilla dimension $k=n$ suffices. Diagonalising $C_\\Phi$ gives a Kraus decomposition $\\Phi(X)=\\sum_i K_iXK_i^*$ with at most $nm$ operators.",
+    "sources": [
+     "choi75"
+    ]
+   },
+   {
+    "text": "Positivity alone is strictly weaker: the transpose map is positive but not completely positive, and applying it to one half of an entangled state can produce a non-positive operator. This is the basis of the Peres–Horodecki separability criterion.",
+    "sources": [
+     "peres96",
+     "hhh96"
+    ]
+   },
+   {
+    "text": "A state on $\\mathbb{C}^n\\otimes\\mathbb{C}^m$ is separable if and only if it stays positive under $\\mathrm{id}\\otimes\\Phi$ for every positive map $\\Phi$, so the full structure of positive but not completely positive maps is equivalent to the separability problem, which is NP-hard in general.",
+    "sources": [
+     "hhh96",
+     "gurvits03"
+    ]
+   },
+   {
+    "text": "The correspondence $\\Phi\\mapsto C_\\Phi$ is a linear bijection between maps and bipartite operators; trace preservation corresponds to $\\operatorname{tr}_2C_\\Phi=I$, so channels correspond to positive operators with a fixed partial trace.",
+    "sources": [
+     "choi75"
+    ]
+   }
+  ],
+  "followups": [
+   "Complete positivity is justified by allowing an arbitrary uncorrelated ancilla; if no such ancilla exists in a given situation, what replaces it as the physical constraint?",
+   "Why should the matrix-unit basis play any role, and what is the basis-independent physical content of the Choi matrix?",
+   "Is there a physical, rather than mathematical, reason why the ancilla dimension needed to detect non-complete positivity equals the input dimension?",
+   "In infinite dimensions or for C*-algebras without a trace, what plays the role of the Choi matrix and what fails?"
+  ]
+ },
+ {
+  "id": "cp-correlations",
+  "problem": "The derivation of completely positive reduced dynamics assumes a product initial state $\\rho_S\\otimes\\omega_E$ with a fixed environment state. If system and environment are initially correlated, is the map $\\rho_S(0)\\mapsto\\rho_S(t)$ even well defined, linear and completely positive, and on what set of initial states?",
+  "results": [
+   {
+    "text": "Pechukas showed that if one demands a reduced dynamical map that is linear, defined on all system states, and consistent with a fixed assignment of joint initial states, then for a qubit complete positivity essentially forces product initial states; allowing correlations requires giving up either positivity on all states or the domain of definition.",
+    "sources": [
+     "pech94"
+    ]
+   },
+   {
+    "text": "With correlated initial states, the reduced evolution can be described by maps that are linear and Hermiticity-preserving but not positive on the full state space, while still acting correctly on the physically accessible subset of states.",
+    "sources": [
+     "pech94"
+    ]
+   },
+   {
+    "text": "Several frameworks have been proposed: restricting the domain to a compatible set of states, conditioning on preparation procedures, or treating the preparation itself as an operation in a multi-time process description. Which is the right general description remains debated.",
+    "sources": []
+   },
+   {
+    "text": "Conditions for complete positivity in terms of the absence of quantum correlations such as discord between system and environment have been proposed and then qualified, so no simple correlation criterion is universally accepted.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Is the failure of complete positivity a property of the dynamics, or of our insistence on assigning one map to every initial system state?",
+   "If initial correlations are unavoidable in practice, what operational meaning remains for statements like 'the channel is not completely positive'?",
+   "Can one characterise the largest set of initial joint states for which a given unitary yields a completely positive reduced map?",
+   "Does treating the preparation as an intervention in a multi-time process dissolve the problem, or simply relocate the assumption of an uncorrelated ancilla?"
+  ]
+ },
+ {
+  "id": "gksl",
+  "problem": "Which generators $\\mathcal{L}$ produce a quantum dynamical semigroup $e^{t\\mathcal{L}}$, $t\\ge0$, of completely positive trace-preserving maps? The answer gives the Markovian master equation, with Markovianity encoded in the semigroup property $\\Lambda_{t+s}=\\Lambda_t\\Lambda_s$.",
+  "results": [
+   {
+    "text": "Lindblad proved that a norm-continuous semigroup of completely positive maps on $B(H)$ has generator of the form $\\mathcal{L}(\\rho)=-i[H,\\rho]+\\sum_k\\big(L_k\\rho L_k^*-\\tfrac12\\{L_k^*L_k,\\rho\\}\\big)$ with bounded $H$ and $L_k$. Gorini, Kossakowski and Sudarshan obtained the same form independently for finite dimensions.",
+    "sources": [
+     "lind76"
+    ]
+   },
+   {
+    "text": "The decomposition into $H$ and $L_k$ is not unique: unitary mixing of the $L_k$ and shifting the $L_k$ by multiples of the identity with a compensating change in $H$ leave $\\mathcal{L}$ invariant.",
+    "sources": [
+     "lind76"
+    ]
+   },
+   {
+    "text": "For unbounded generators, as in most continuous-variable and field-theoretic models, Lindblad's theorem does not directly apply and no equally complete classification is available.",
+    "sources": []
+   },
+   {
+    "text": "Derivations from microscopic system-bath models require approximations such as weak coupling with a rescaled time (Davies' limit), Born–Markov, and secular or rotating-wave approximations. Outside these regimes the reduced dynamics is generally not a semigroup.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Is the Lindblad form a fundamental law for some systems, or always a coarse-grained approximation of a unitary system-bath evolution?",
+   "Does complete positivity of a semigroup survive when the secular approximation is dropped, and if not, what does that say about the approximation chain?",
+   "Which physical quantities, such as heat currents or entropy production, are sensitive to the non-uniqueness of the $(H,L_k)$ decomposition?",
+   "What replaces the Lindblad theorem for unbounded generators, and is there a physically motivated domain condition that restores a classification?"
+  ]
+ },
+ {
+  "id": "non-markov",
+  "problem": "Classically, a process is Markovian if future statistics depend only on the present state. For quantum open systems with family of maps $\\Lambda_t$, there is no unique analogue: one can ask for divisibility ($\\Lambda_t=V_{t,s}\\Lambda_s$ with $V_{t,s}$ completely positive), for monotone loss of distinguishability, or for conditions on multi-time statistics under interventions.",
+  "results": [
+   {
+    "text": "Breuer, Laine and Piilo define non-Markovianity as any temporary increase in the trace distance between two evolving states, interpreted as information flowing back from the environment.",
+    "sources": [
+     "blp09"
+    ]
+   },
+   {
+    "text": "Rivas, Huelga and Plenio define Markovianity as CP-divisibility and quantify its violation, for example via temporary increases of entanglement with an untouched ancilla.",
+    "sources": [
+     "rhp10"
+    ]
+   },
+   {
+    "text": "Because the trace distance is contractive under completely positive trace-preserving maps, CP-divisible dynamics never shows a trace-distance increase; the converse fails, so the two criteria are inequivalent.",
+    "sources": [
+     "blp09",
+     "rhp10",
+     "fvdg99"
+    ]
+   },
+   {
+    "text": "Both criteria refer only to two-time data $\\Lambda_t$, while the classical definition concerns joint multi-time statistics. Definitions based on multi-time processes with interventions have been proposed to close this gap, but there is no consensus single definition.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Is there an operational task whose optimal performance is characterised exactly by CP-divisibility, as opposed to by distinguishability backflow?",
+   "Should the definition of quantum Markovianity reduce to the classical one for commuting dynamics, and do the existing measures pass that test?",
+   "If memory effects require interventions to detect, is non-Markovianity a property of the system-environment dynamics or of the experimenter's choice of instruments?",
+   "Can non-Markovianity be a resource in a resource-theoretic sense, and what would be the free operations?"
+  ]
+ },
+ {
+  "id": "larger-hilbert",
+  "problem": "Every mixed state has a purification and every channel a Stinespring dilation, so any open-system description can be embedded in a pure state evolving unitarily on a larger space. The 'Church of the Larger Hilbert Space' asserts that this is how the world actually is; the question is whether that claim has physical content beyond the mathematical existence of the embedding.",
+  "results": [
+   {
+    "text": "Every density operator $\\rho$ on $H$ has a purification $|\\psi\\rangle\\in H\\otimes K$ with $\\dim K\\ge\\operatorname{rank}\\rho$, and purifications are unique up to an isometry on $K$. Different ensembles realising $\\rho$ correspond to different measurements on the purifying system.",
+    "sources": [
+     "hjw93"
+    ]
+   },
+   {
+    "text": "Every channel admits a unitary dilation with a pure environment state, unique up to an isometry on the environment, so the larger-system description is always available but not uniquely determined.",
+    "sources": [
+     "stine55"
+    ]
+   },
+   {
+    "text": "Objective-collapse theories deny that the universe evolves unitarily and are empirically testable, so the universality of unitary evolution is not purely a matter of interpretation.",
+    "sources": [
+     "grw86",
+     "donadi21"
+    ]
+   },
+   {
+    "text": "Wigner's-friend no-go results show that applying unitary quantum theory to observers, together with other assumptions such as locality and absoluteness of observed events, leads to contradictions, putting pressure on the universal larger-Hilbert-space picture.",
+    "sources": [
+     "fr18",
+     "bong20"
+    ]
+   }
+  ],
+  "followups": [
+   "If the purifying system is unique only up to isometry, which properties of 'the environment' can be physically real?",
+   "Is there any experiment whose outcome differs between 'this mixed state is a reduced pure state' and 'this mixed state is fundamentally mixed'?",
+   "Does the larger-space picture require a global tensor-product factorisation, and who supplies it?",
+   "For a cosmological system with no outside, what does it mean to purify, and is the purification still unique up to isometry?"
+  ]
+ },
+ {
+  "id": "time-operator",
+  "problem": "Position and momentum are conjugate self-adjoint operators; is there an analogous self-adjoint time operator $T$ with $[T,H]=i$, or at least $e^{-iHs}Te^{iHs}=T+s$, when the Hamiltonian $H$ is bounded below? Pauli's objection says no; the question is what precise statement is ruled out and what is left.",
+  "results": [
+   {
+    "text": "Pauli's argument: if $T$ were self-adjoint and conjugate to $H$, then $e^{i\\epsilon T}$ would shift the spectrum of $H$ by $\\epsilon$ for every real $\\epsilon$, so the spectrum would be all of $\\mathbb{R}$, contradicting a ground state. The original argument ignores domain issues.",
+    "sources": [
+     "pauli33"
+    ]
+   },
+   {
+    "text": "A rigorous version uses the Weyl form of the commutation relations: by the Stone–von Neumann uniqueness theorem, any pair satisfying them is unitarily equivalent to copies of the Schrödinger pair, in which both operators have spectrum $\\mathbb{R}$; so no semibounded $H$ admits a Weyl-conjugate self-adjoint $T$.",
+    "sources": [
+     "vn31",
+     "stone32"
+    ]
+   },
+   {
+    "text": "Time-covariant POVMs, such as time-of-arrival observables for a free particle, exist for suitable semibounded Hamiltonians. They are not projection-valued, but by Naimark's theorem they are the restriction of projective measurements on a larger space.",
+    "sources": [
+     "naimark40"
+    ]
+   },
+   {
+    "text": "Symmetric but not self-adjoint operators satisfying the canonical commutator on a dense domain can also exist; Pauli's argument excludes self-adjointness, not every operator with the right commutator.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "If time observables are POVMs, is the asymmetry between time and position a statement about physics or about our choice of projection-valued observables as primary?",
+   "Does a Naimark dilation of a time POVM require an auxiliary system with unbounded-below energy, and if so is the dilation physical?",
+   "In relational approaches where time is read off a quantum clock, which feature of the clock evades Pauli's argument?",
+   "Should energy-time uncertainty relations be derived from a time observable, from a characteristic timescale of evolution, or from something else, and do the different versions agree?"
+  ]
+ },
+ {
+  "id": "causal-order",
+  "problem": "Standard quantum information assumes operations occur in a definite temporal or causal order. Oreshkov, Costa and Brukner ask what correlations are possible if quantum theory holds locally in each party's laboratory but no global causal order is assumed, with the global structure encoded in a process matrix that yields valid probabilities for all local operations.",
+  "results": [
+   {
+    "text": "The process-matrix framework admits processes that violate a causal inequality, i.e. produce two-party correlations that no causally ordered process can produce, while remaining consistent with local quantum mechanics.",
+    "sources": [
+     "ocb12"
+    ]
+   },
+   {
+    "text": "In the bipartite case, classical (diagonal) process matrices are always causally separable, so causal inequality violation in two-party settings requires quantum features. With three or more parties, classical processes without definite causal order are known to exist.",
+    "sources": [
+     "ocb12"
+    ]
+   },
+   {
+    "text": "The quantum switch, in which the order of two operations is coherently controlled by a qubit, is causally non-separable but cannot violate causal inequalities. Implementations of it have been reported, though whether they realise genuinely indefinite order or a time-delocalised simulation of it is debated.",
+    "sources": []
+   },
+   {
+    "text": "No physical implementation of a process matrix that violates a causal inequality is known within standard quantum theory on a fixed spacetime, and whether such processes are physically realisable is open.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Which assumptions of the process-matrix framework, such as linearity in local operations or validity for all ancillas, play the role that complete positivity plays for channels?",
+   "Is causal inequality violation compatible with a background spacetime, or would it be evidence for quantum gravity?",
+   "If laboratory implementations of the quantum switch use a definite global time, in what sense is the causal order indefinite?",
+   "Can quantum information theory, including entropies and channel capacities, be reformulated without any background time, and which results survive?"
+  ]
+ },
+ {
+  "id": "no-cloning",
+  "problem": "Is there a physical process that takes an unknown pure state $|\\psi\\rangle$ and a blank state to $|\\psi\\rangle|\\psi\\rangle$ for all $|\\psi\\rangle$ in a set? The theorem says no for any set containing two distinct non-orthogonal states, under the assumption that the process is linear (or unitary on a larger space).",
+  "results": [
+   {
+    "text": "No linear map sends $|\\psi\\rangle|0\\rangle$ to $|\\psi\\rangle|\\psi\\rangle$ for all $|\\psi\\rangle$, because linearity applied to a superposition yields an entangled state rather than a product of copies.",
+    "sources": [
+     "wz82"
+    ]
+   },
+   {
+    "text": "Unitarity gives a sharper version: if $U|\\psi\\rangle|0\\rangle=|\\psi\\rangle|\\psi\\rangle$ and $U|\\phi\\rangle|0\\rangle=|\\phi\\rangle|\\phi\\rangle$, then $\\langle\\psi|\\phi\\rangle=\\langle\\psi|\\phi\\rangle^2$, so two states can be cloned together only if they are identical or orthogonal.",
+    "sources": []
+   },
+   {
+    "text": "Approximate cloning is possible: the optimal universal symmetric $1\\to2$ qubit cloner achieves single-copy fidelity $5/6$.",
+    "sources": []
+   },
+   {
+    "text": "Perfect cloning combined with entanglement would allow superluminal signalling, which links no-cloning to no-signalling; nonlinear modifications of quantum mechanics generally reopen this route.",
+    "sources": [
+     "gisin90",
+     "wein89"
+    ]
+   }
+  ],
+  "followups": [
+   "Is no-cloning a consequence of linearity, of unitarity, or of no-signalling, and which of these is the most fundamental premise?",
+   "In generalised probabilistic theories, which non-classical feature is exactly what forbids cloning?",
+   "If the state is known to lie in a finite set of non-orthogonal states, what is the optimal probabilistic cloning success rate, and what does that say about information versus identity?",
+   "Does no-cloning constrain the copying of quantum information in black hole evaporation, and what assumptions does that argument add?"
+  ]
+ },
+ {
+  "id": "no-broadcasting",
+  "problem": "Broadcasting generalises cloning to mixed states: a map $\\rho\\mapsto\\sigma_{AB}$ broadcasts $\\rho$ if both marginals of $\\sigma_{AB}$ equal $\\rho$, without requiring a product state. The question is which sets of mixed states admit a single channel that broadcasts each of them.",
+  "results": [
+   {
+    "text": "Two density operators $\\rho_0,\\rho_1$ can be broadcast by a single channel if and only if they commute.",
+    "sources": [
+     "bcfjs96"
+    ]
+   },
+   {
+    "text": "Commuting states can be broadcast by measuring in a common eigenbasis and preparing two copies of the outcome, which is essentially classical copying.",
+    "sources": [
+     "bcfjs96"
+    ]
+   },
+   {
+    "text": "For pure states broadcasting reduces to cloning, so the theorem contains no-cloning as a special case.",
+    "sources": [
+     "bcfjs96",
+     "wz82"
+    ]
+   },
+   {
+    "text": "Broadcasting restrictions have been extended beyond quantum theory: in generalised probabilistic theories, universal broadcasting is possible only when the theory is classical.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Is commutativity the right mathematical expression of 'classicality' for broadcasting, or are there weaker conditions for larger sets of states?",
+   "What is the optimal approximate broadcasting fidelity for non-commuting pairs, and how does it depend on their distance?",
+   "Does no-broadcasting have a thermodynamic or operational interpretation independent of the Hilbert-space formalism?",
+   "For correlated states, what are the limits on broadcasting correlations locally, and how do they relate to quantum discord?"
+  ]
+ },
+ {
+  "id": "no-deleting",
+  "problem": "Given two copies of an unknown state $|\\psi\\rangle|\\psi\\rangle$ and an ancilla $|A\\rangle$, is there a unitary that outputs $|\\psi\\rangle|0\\rangle|A_\\psi\\rangle$ for all $|\\psi\\rangle$, i.e. deletes one copy against the other? Pati and Braunstein show this is impossible in the sense that the information cannot be destroyed, only moved.",
+  "results": [
+   {
+    "text": "For any unitary that achieves $|\\psi\\rangle|\\psi\\rangle|A\\rangle\\mapsto|\\psi\\rangle|0\\rangle|A_\\psi\\rangle$ for all $|\\psi\\rangle$, the ancilla state $|A_\\psi\\rangle$ must contain $|\\psi\\rangle$ up to a fixed isometry, so the second copy is swapped into the ancilla rather than deleted.",
+    "sources": [
+     "pb00"
+    ]
+   },
+   {
+    "text": "The result is a consequence of linearity and unitarity, and can be viewed as a time-reversed dual of no-cloning.",
+    "sources": [
+     "pb00",
+     "wz82"
+    ]
+   },
+   {
+    "text": "No-deleting does not conflict with Landauer erasure: a single system can be reset to $|0\\rangle$ by an irreversible channel that dumps its state into an environment, at a thermodynamic cost.",
+    "sources": [
+     "land61"
+    ]
+   }
+  ],
+  "followups": [
+   "If deletion is always transfer, is quantum information conserved in a stronger sense than classical information, and in what precise formal sense?",
+   "Is there a probabilistic or approximate deleting process, and how does its optimal performance compare with approximate cloning?",
+   "Does no-deleting add any constraint beyond unitarity itself, or is it a restatement in operational language?",
+   "What does no-deleting imply for the claim that information is lost in black hole evaporation?"
+  ]
+ },
+ {
+  "id": "holevo",
+  "problem": "Alice encodes a classical message $x$ with probability $p_x$ into a quantum state $\\rho_x$; Bob performs any measurement. How much classical information, measured by mutual information $I(X:Y)$, can he extract? The Holevo bound limits this accessible information by $\\chi=S(\\sum_xp_x\\rho_x)-\\sum_xp_xS(\\rho_x)$.",
+  "results": [
+   {
+    "text": "For any ensemble and any measurement, $I(X:Y)\\le\\chi$. Since $\\chi\\le\\log_2 d$, $n$ qubits sent without prior entanglement carry at most $n$ bits of accessible information.",
+    "sources": [
+     "holevo73"
+    ]
+   },
+   {
+    "text": "The bound is generally not attained by any single-copy measurement for non-commuting $\\rho_x$, so accessible information can be strictly less than $\\chi$; but with block coding over many uses, $\\chi$ is achievable as a rate (Holevo, Schumacher and Westmoreland).",
+    "sources": [
+     "holevo73",
+     "schu95"
+    ]
+   },
+   {
+    "text": "With pre-shared entanglement, superdense coding transmits two classical bits per qubit sent, so the bound depends on the no-prior-entanglement assumption rather than on qubits alone.",
+    "sources": []
+   },
+   {
+    "text": "The Holevo quantity is the quantum mutual information between the classical register and the quantum system, and its proof can be derived from monotonicity of relative entropy, which is equivalent to strong subadditivity.",
+    "sources": [
+     "lr73"
+    ]
+   }
+  ],
+  "followups": [
+   "Why is $\\log d$, rather than the continuum of parameters needed to specify a state, the right measure of what a quantum system carries?",
+   "Does the Holevo bound carry over unchanged to generalised probabilistic theories, and what feature of quantum theory does it really express?",
+   "For channels where the Holevo quantity is not additive, what is the operational meaning of the single-letter $\\chi$?",
+   "How should one count the classical communication capacity of a qubit when entanglement is free but its distribution is not?"
+  ]
+ },
+ {
+  "id": "schumacher",
+  "problem": "A source emits states $\\rho_x$ with probability $p_x$ independently and identically. At what rate, in qubits per symbol, can sequences of $n$ outputs be encoded and decoded with average fidelity tending to one as $n\\to\\infty$? Schumacher's theorem identifies this optimal rate with the von Neumann entropy $S(\\rho)$ of the average state $\\rho=\\sum_xp_x\\rho_x$ for pure-state ensembles.",
+  "results": [
+   {
+    "text": "For an i.i.d. source of pure states with average state $\\rho$, compression at any rate $R>S(\\rho)$ is achievable via the typical subspace, and any rate $R<S(\\rho)$ leads to fidelity bounded away from one.",
+    "sources": [
+     "schu95"
+    ]
+   },
+   {
+    "text": "The result is asymptotic. For a single use, or finitely many, the optimal compression length is governed by smooth min- and max-entropies, which converge to $S(\\rho)$ per copy only in the i.i.d. limit.",
+    "sources": [
+     "renner05"
+    ]
+   },
+   {
+    "text": "For mixed-state ensembles the optimal rate can be strictly smaller than $S(\\rho)$ and depends on whether the encoder knows the classical label (visible coding) or only the state (blind coding).",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Fidelity is averaged over the ensemble; would a worst-case criterion change the optimal rate, and why is averaging justified?",
+   "What does the theorem assume about the source being i.i.d., and how does it change for sources with memory?",
+   "Is the von Neumann entropy privileged because of this theorem, or only within the asymptotic i.i.d. regime it describes?",
+   "Can Schumacher compression be stated without the tensor-product structure of independent uses, for example for indistinguishable particles?"
+  ]
+ },
+ {
+  "id": "ssa",
+  "problem": "For any tripartite state $\\rho_{ABC}$, is $S(ABC)+S(B)\\le S(AB)+S(BC)$, where $S$ is the von Neumann entropy? Classically this follows from non-negativity of conditional mutual information; quantumly conditional states do not exist in the same sense, and the proof needs operator convexity.",
+  "results": [
+   {
+    "text": "Lieb and Ruskai proved strong subadditivity in 1973, using Lieb's concavity theorem for the map $(A,B)\\mapsto\\operatorname{tr}(K^*A^tKB^{1-t})$.",
+    "sources": [
+     "lr73"
+    ]
+   },
+   {
+    "text": "Strong subadditivity is equivalent to monotonicity of quantum relative entropy under partial trace, and hence under all channels by Stinespring dilation; it underlies the data-processing inequality and many capacity converses.",
+    "sources": [
+     "lr73",
+     "stine55"
+    ]
+   },
+   {
+    "text": "Equality holds exactly for quantum Markov chains, states whose structure decomposes $B$ into a direct sum of tensor products correlated separately with $A$ and $C$, a characterisation due to Hayden, Jozsa, Petz and Winter.",
+    "sources": []
+   },
+   {
+    "text": "Whether there are further linear inequalities for the von Neumann entropy of four or more parties, beyond those implied by strong subadditivity and weak monotonicity, is open; constrained new inequalities are known.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Is there a proof of strong subadditivity that makes its physical meaning transparent, rather than relying on matrix analysis?",
+   "When conditional mutual information is small but nonzero, how close is the state to a quantum Markov chain, and in which distance?",
+   "Which other entropies, such as Rényi or Tsallis, satisfy strong subadditivity, and what does failure tell us about uniqueness of the von Neumann entropy?",
+   "Does strong subadditivity hold in algebraic quantum field theory for regions without a tensor-product factorisation, and in what form?"
+  ]
+ },
+ {
+  "id": "negative-conditional",
+  "problem": "Classically $H(A|B)\\ge0$. The quantum conditional entropy $S(A|B)=S(AB)-S(B)$ can be negative, down to $-\\log d_A$ for maximally entangled states. What does a negative value mean operationally?",
+  "results": [
+   {
+    "text": "In state merging, Alice and Bob share copies of $\\rho_{AB}$ purified by a referee; the optimal entanglement cost for Alice to transfer her part to Bob, using LOCC, is $S(A|B)$ ebits per copy. When $S(A|B)<0$ they end with $-S(A|B)$ ebits of extra entanglement.",
+    "sources": [
+     "how05"
+    ]
+   },
+   {
+    "text": "Negative conditional entropy implies entanglement: separable states satisfy $S(A|B)\\ge0$, although many entangled states also have $S(A|B)\\ge0$.",
+    "sources": [
+     "how05"
+    ]
+   },
+   {
+    "text": "The coherent information $-S(A|B)$ is an achievable rate for one-way entanglement distillation (the hashing bound).",
+    "sources": []
+   },
+   {
+    "text": "Thermodynamically, erasing a system in the presence of a quantum memory with which it is entangled can extract work when the conditional entropy is negative, extending Landauer's bound.",
+    "sources": [
+     "land61"
+    ]
+   }
+  ],
+  "followups": [
+   "Does state merging explain why conditional entropy can be negative, or merely give a task whose cost it equals?",
+   "Which feature of quantum theory, missing from classical probability, allows a joint system to be less uncertain than its part, and does it hold in generalised probabilistic theories?",
+   "Is there a one-shot version of the merging result with smooth entropies, and does negativity then have a clean meaning?",
+   "Why is conditional entropy, rather than an entanglement measure, the right quantity for merging, given that it can be positive for entangled states?"
+  ]
+ },
+ {
+  "id": "one-shot",
+  "problem": "Von Neumann entropy characterises tasks only in the asymptotic i.i.d. limit. For a single use of a resource, or a finite number with non-i.i.d. structure, what quantities give the optimal rates for compression, randomness extraction, hypothesis testing and channel coding?",
+  "results": [
+   {
+    "text": "Renner introduced smooth min- and max-entropies, which characterise one-shot tasks such as privacy amplification (extractable randomness given quantum side information) and compression, up to small error terms.",
+    "sources": [
+     "renner05"
+    ]
+   },
+   {
+    "text": "The quantum asymptotic equipartition property states that $\\frac1nH_{\\min}^\\varepsilon(A^n|B^n)$ and $\\frac1nH_{\\max}^\\varepsilon(A^n|B^n)$ converge to $S(A|B)$ for i.i.d. states, recovering von Neumann entropies as a limit.",
+    "sources": [
+     "renner05"
+    ]
+   },
+   {
+    "text": "In hypothesis testing, the optimal type-II error exponent for i.i.d. states is the relative entropy $D(\\rho\\|\\sigma)$ (quantum Stein's lemma), with a strong converse; one-shot versions use the hypothesis-testing relative entropy.",
+    "sources": [
+     "hp91",
+     "on00"
+    ]
+   },
+   {
+    "text": "Many families of quantum Rényi divergences have been introduced, and identifying which family is operationally relevant in which task is ongoing work.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Is there a single axiomatic principle that selects which entropies are operationally meaningful, or is the zoo irreducible?",
+   "Are smooth entropies fundamental and von Neumann entropy derived, or the reverse?",
+   "How does the choice of smoothing distance, such as purified distance versus trace distance, affect operational statements?",
+   "Which one-shot results depend on quantum side information in an essential way, and which carry over directly from classical results?"
+  ]
+ },
+ {
+  "id": "landauer",
+  "problem": "Landauer's principle states that logically irreversible operations, such as resetting a bit of unknown value to 0, require dissipating at least $kT\\ln2$ of heat into an environment at temperature $T$. The questions are what exactly is assumed, how it is proved, and what it shows about the physical nature of information.",
+  "results": [
+   {
+    "text": "Landauer argued that logically irreversible operations reduce the phase-space volume of the information-bearing degrees of freedom, which must be compensated by entropy increase in the environment, giving the $kT\\ln2$ bound per bit.",
+    "sources": [
+     "land61"
+    ]
+   },
+   {
+    "text": "Bérut and coauthors erased a bit stored in a colloidal particle in a double-well potential and observed the mean dissipated heat approach $kT\\ln2$ in the slow-erasure limit.",
+    "sources": [
+     "berut12"
+    ]
+   },
+   {
+    "text": "The principle underlies Bennett's resolution of Maxwell's demon, in which the demon's cost lies in resetting its memory rather than in measurement, and motivates reversible computation.",
+    "sources": [
+     "land61"
+    ]
+   },
+   {
+    "text": "Whether the principle is an independent law, a consequence of the second law, or circular has been debated; statistical-mechanical proofs typically assume a thermal environment and a specific model of the erasure.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Does Landauer's principle presuppose the second law, and if so can it be used to justify the second law in Maxwell's demon arguments without circularity?",
+   "What is the minimal cost of erasure when the memory is entangled with another system, and does the bound become negative?",
+   "Is the experimental confirmation a test of the principle or of the specific stochastic model of the colloidal system?",
+   "Does the principle say information is physical, or only that physical memories have thermodynamics?"
+  ]
+ },
+ {
+  "id": "it-from-bit",
+  "problem": "Wheeler's slogan 'it from bit' proposes that physical reality derives from answers to yes-no questions. The question is whether this can be made into a precise, testable claim, for example that quantum theory follows from informational principles, or whether it remains a research programme and interpretive stance.",
+  "results": [
+   {
+    "text": "Wheeler proposed that every physical quantity derives its meaning from binary choices registered in measurements, without giving a formal theory.",
+    "sources": [
+     "wheeler90"
+    ]
+   },
+   {
+    "text": "Reconstructions derive finite-dimensional quantum theory from operational and informational axioms such as local tomography, continuous reversibility and purification, giving the programme a precise partial realisation.",
+    "sources": [
+     "hardy01",
+     "cdp11",
+     "mm11"
+    ]
+   },
+   {
+    "text": "Quantum Bayesian approaches interpret quantum states as an agent's degrees of belief, a radical epistemic reading of the informational view.",
+    "sources": [
+     "cfs02"
+    ]
+   },
+   {
+    "text": "Results such as the PBR theorem constrain epistemic readings of the quantum state under preparation-independence assumptions, so 'states are information' is not free of empirical or formal consequences.",
+    "sources": [
+     "pbr12"
+    ]
+   }
+  ],
+  "followups": [
+   "Information about what, and held by whom: can 'it from bit' be stated without presupposing physical carriers and agents?",
+   "Do informational reconstructions explain quantum theory, or relabel its mathematical structure in operational language?",
+   "Is there any conceivable experiment whose outcome would refute the claim that physics is fundamentally informational?",
+   "Why bits, rather than qubits or continuous parameters, as the primitive?"
+  ]
+ },
+ {
+  "id": "gottesman-knill",
+  "problem": "Which quantum circuits can be simulated efficiently on a classical computer? The Gottesman–Knill theorem considers circuits built from stabilizer state preparation, Clifford gates (generated by Hadamard, phase and CNOT), Pauli measurements and classical control, and asks whether they offer any computational advantage despite producing highly entangled states.",
+  "results": [
+   {
+    "text": "Such circuits can be simulated in classical polynomial time by tracking the stabilizer group, i.e. the Heisenberg-picture evolution of the Pauli generators.",
+    "sources": [
+     "gott98"
+    ]
+   },
+   {
+    "text": "Stabilizer circuits create maximally entangled states, so entanglement alone is not sufficient for computational speedup.",
+    "sources": [
+     "gott98"
+    ]
+   },
+   {
+    "text": "Adding a supply of non-stabilizer 'magic' states makes stabilizer circuits universal, and for odd prime dimensions contextuality of those states is necessary for this universality.",
+    "sources": [
+     "howard14"
+    ]
+   },
+   {
+    "text": "For odd dimensions, circuits whose states and operations have non-negative Wigner functions are efficiently classically simulable, which extends the Gottesman–Knill picture.",
+    "sources": [
+     "me12"
+    ]
+   }
+  ],
+  "followups": [
+   "Is the efficient simulability of stabilizer circuits a feature of their algebraic structure or of a hidden local hidden-variable model, and are these the same thing?",
+   "What does the theorem imply for the claim that entanglement is 'the resource' of quantum computation?",
+   "How does simulation cost grow with the number of non-Clifford gates, and is there a natural measure of magic that captures it exactly?",
+   "Is the qubit case, where the Wigner-function story is more delicate, a genuine exception or an artefact of the chosen representation?"
+  ]
+ },
+ {
+  "id": "speedup-source",
+  "problem": "Quantum computers are believed to outperform classical ones on some problems. Which feature, such as entanglement, interference, contextuality, Wigner-function negativity, or the size of the state space, is necessary or sufficient for such speedups, and is there a single resource at all?",
+  "results": [
+   {
+    "text": "Entanglement is not sufficient: stabilizer circuits create highly entangled states yet are efficiently classically simulable.",
+    "sources": [
+     "gott98"
+    ]
+   },
+   {
+    "text": "For pure-state computations, multipartite entanglement that grows with the problem size is necessary for exponential speedup, since low-entanglement pure-state computations can be simulated efficiently.",
+    "sources": []
+   },
+   {
+    "text": "In the magic-state model with odd prime qudit dimension, contextuality is necessary for universal quantum computation, and non-negative Wigner functions permit efficient classical simulation.",
+    "sources": [
+     "howard14",
+     "me12"
+    ]
+   },
+   {
+    "text": "Speedups are known only relative to complexity assumptions or oracles, so 'source of speedup' claims are claims about necessary conditions for efficient classical simulation to fail, not proofs of quantum advantage.",
+    "sources": [
+     "bv97"
+    ]
+   }
+  ],
+  "followups": [
+   "Could the question be ill-posed, with different resources being necessary for different computational models, and what would a unified account look like?",
+   "Is contextuality necessary for qubit-based universal computation, and how should the stabilizer qubit exception be handled?",
+   "Can there be exponential speedups with vanishing entanglement for mixed-state computations, and what does that say about entanglement as a resource?",
+   "Is interference a distinct resource, or just another description of the same algebraic structure?"
+  ]
+ },
+ {
+  "id": "bqp-physical",
+  "problem": "The extended Church–Turing thesis says any physically realistic computer can be simulated efficiently by a probabilistic Turing machine. The quantum version replaces this with a quantum Turing machine or circuits, i.e. BQP. The open question is whether BQP is the right physical model of efficient computation: neither weaker (because large-scale quantum mechanics fails or noise wins) nor stronger (because physics allows more).",
+  "results": [
+   {
+    "text": "Bernstein and Vazirani defined quantum Turing machines and BQP, constructed an efficient universal quantum Turing machine, showed $\\mathrm{BQP}\\subseteq\\mathrm{P}^{\\#\\mathrm{P}}$, and gave an oracle problem separating quantum from classical probabilistic computation.",
+    "sources": [
+     "bv97"
+    ]
+   },
+   {
+    "text": "If factoring is not in BPP, Shor's polynomial-time quantum factoring algorithm implies the classical extended Church–Turing thesis fails for any physically realisable quantum computer.",
+    "sources": []
+   },
+   {
+    "text": "The fault-tolerance threshold theorem shows that BQP is achievable with noisy components if errors are below a threshold and sufficiently weakly correlated, so noise objections must target these assumptions.",
+    "sources": []
+   },
+   {
+    "text": "Hypothetical modifications of quantum theory, such as nonlinear dynamics, would generally make it computationally more powerful than BQP, which some take as evidence against such modifications.",
+    "sources": [
+     "aar04",
+     "wein89"
+    ]
+   }
+  ],
+  "followups": [
+   "Which physical assumptions, such as locality, bounded energy or a tensor-product structure, are built into the claim that BQP captures efficient physical computation?",
+   "If quantum mechanics holds but correlated noise grows with system size, is BQP physically realisable, and how would we tell experimentally?",
+   "Does quantum gravity or quantum field theory permit computations outside BQP, and what evidence would settle this?",
+   "Since BQP versus BPP separations are only relative to oracles or assumptions, how much weight should experimental quantum advantage claims carry?"
+  ]
+ },
+ {
+  "id": "bekenstein",
+  "problem": "Bekenstein proposed that a system of energy $E$ fitting in a sphere of radius $R$ has entropy at most $2\\pi kER/(\\hbar c)$, motivated by black hole thermodynamics. Does such a bound hold in quantum field theory, what exactly is the entropy and energy, and does it limit the information, in the Holevo sense, that a region can store?",
+  "results": [
+   {
+    "text": "Bekenstein derived the bound $S\\le2\\pi kER/(\\hbar c)$ from the generalised second law of black hole thermodynamics, applied to a system lowered into a black hole.",
+    "sources": [
+     "bek81"
+    ]
+   },
+   {
+    "text": "In quantum field theory, naive formulations face problems with the definitions of localised entropy and energy, and with the number of field species. A precise version has been formulated in terms of relative entropy and the modular Hamiltonian of a region, avoiding these issues.",
+    "sources": []
+   },
+   {
+    "text": "The holographic bound, entropy at most area over four in Planck units, is a different conjecture motivated by black hole entropy, and is not implied by the Bekenstein bound in general.",
+    "sources": []
+   },
+   {
+    "text": "Combining the Bekenstein bound with the Holevo bound would cap the classical information storable in a region, but this requires identifying the thermodynamic entropy with the logarithm of an effective Hilbert-space dimension, which is itself the contested step.",
+    "sources": [
+     "holevo73",
+     "bek81"
+    ]
+   }
+  ],
+  "followups": [
+   "Is the entropy in Bekenstein's bound thermodynamic entropy, entanglement entropy, or the logarithm of a Hilbert-space dimension, and does the answer change the bound's validity?",
+   "If local quantum field theory has infinite-dimensional local algebras, how can a finite information bound hold without a cutoff?",
+   "Does the bound constrain quantum information processing in practice, or only in regimes near black hole formation?",
+   "Can the bound be derived purely within quantum information theory, without gravity, and if not, what does gravity add?"
+  ]
+ }
+]

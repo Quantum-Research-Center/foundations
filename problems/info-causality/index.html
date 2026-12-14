@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Information causality · Quantum foundations</title>
+<meta name="description" content="Information causality excludes correlations beyond the Tsirelson bound in the CHSH setting.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111315);--ink:light-dark(#15171a,#e9eaec);--mut:light-dark(#5b5f66,#a2a7ae);--rule:light-dark(#e1e3e6,#2c2f34);--soft:light-dark(#f4f5f6,#1a1d21);--acc:light-dark(#0d7680,#5cc0c8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main,nav.top,footer{max-width:780px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+nav.top{display:flex;flex-wrap:wrap;gap:4px 10px;padding-top:24px;font-size:14px;color:var(--mut)}
+a{color:var(--acc);text-underline-offset:2px}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08}
+h1{font-size:clamp(32px,5vw,46px);margin:14px 0 12px}
+h2{font-size:24px;margin:40px 0 10px;padding-top:14px;border-top:1px solid var(--rule)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--mut)}
+.lede{font-size:19px;margin:0}
+.caveat{background:var(--soft);border-radius:8px;padding:14px 16px;margin-top:18px;font-size:16px}
+.caveat b{display:block;font-size:14px;color:var(--mut);font-weight:600;margin-bottom:2px}
+ul.res{list-style:none;padding:0;margin:0}
+ul.res li{padding:12px 0;border-bottom:1px solid var(--rule)}
+ul.res li:last-child{border-bottom:0}
+sup a{text-decoration:none;font-size:13px;padding:0 1px}
+ol.fu{padding-left:24px;margin:0}
+ol.fu li{margin:10px 0;padding-left:4px}
+ol.fu li::marker{color:var(--acc);font-weight:600}
+ol.refs{padding-left:24px;font-size:15px;color:var(--mut)}
+ol.refs li{margin:6px 0}
+.rel{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.rel a{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule);border-radius:99px;padding:6px 12px;font-size:15px;color:var(--ink);text-decoration:none;min-height:40px}
+.rel a:hover{border-color:var(--acc)}
+.pn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:48px 0 0;padding-top:16px;border-top:1px solid var(--rule);font-size:15px}
+.pn a{text-decoration:none}.pn span{display:block;color:var(--mut);font-size:13px}.pn .n{text-align:right}
+footer{color:var(--mut);font-size:14px;padding-top:28px;padding-bottom:40px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{text-align:left;padding:9px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mut)}
+.scroll{overflow-x:auto}
+.katex{font-size:1.05em}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Breadcrumb"><a href="../../">Quantum foundations map</a><span>›</span><a href="../">All nodes</a><span>›</span><span>Composition &amp; correlation</span></nav>
+<main>
+<h1>Information causality</h1>
+<p class="pill"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.3"/><path d="M0,-4.6A4.6,4.6 0 0 1 0,4.6Z" fill="var(--ink)"/></svg> Partial · Settled in some cases, or only under extra assumptions.</p>
+<p class="lede" style="margin-top:14px">Information causality excludes correlations beyond the Tsirelson bound in the CHSH setting.<sup><a href="#ref-1">[1]</a></sup></p>
+<div class="caveat"><b>What it does not say</b>It is not known to recover the full quantum set.</div>
+<p style="font-size:15px;color:var(--mut);margin-top:14px">From questions.md §8: Entanglement and nonlocality · <a href="../../#info-causality">Show on the map</a></p>
+
+<h2>Problem statement</h2>
+<p>Information causality states that if Alice sends Bob $m$ classical bits, then Bob&#x27;s total information about Alice&#x27;s $N$ independent bits cannot exceed $m$, whatever no-signalling resources they share. The question is whether this principle explains the quantum bound on correlations.</p>
+
+<h2>Known results</h2>
+<ul class="res"><li>Quantum and classical correlations satisfy information causality, while any no-signalling correlations exceeding the Tsirelson bound on the isotropic CHSH slice violate it; in particular PR boxes violate it maximally.<sup><a href="#ref-1">[1]</a></sup></li><li>Information causality recovers part of the boundary of the quantum set beyond the CHSH slice, but it is not known to reproduce the full quantum set even in the simplest scenario.<sup><a href="#ref-1">[1]</a></sup></li><li>Almost-quantum correlations are strictly larger than the quantum set; whether they satisfy information causality was not proved, though numerical evidence suggests they do.<sup><a href="#ref-2">[2]</a></sup></li><li>Any bipartite principle, information causality included, cannot alone single out quantum correlations in multipartite scenarios (Gallego and coauthors).</li></ul>
+
+<h2>Follow-up questions</h2>
+<ol class="fu"><li>Is information causality a principle about correlations, or about the communication channel, and does that matter for its physical justification?</li><li>Which entropy is the right one to state the principle in a generalized probabilistic theory, and does the choice change the excluded set?</li><li>Can information causality be strengthened to a multipartite or many-copy form that reproduces the quantum set exactly?</li></ol>
+
+<h2>Related nodes</h2><ul class="rel"><li><a href="../werner/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Entangled yet local</a></li><li><a href="../separability-np/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Separability is NP-hard</a></li><li><a href="../ppt/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>PPT criterion</a></li><li><a href="../bound-entanglement/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Bound entanglement</a></li><li><a href="../npt-bound/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.5" stroke-dasharray="2 1.7"/></svg>NPT bound entanglement</a></li><li><a href="../tsirelson-bound/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Tsirelson bound</a></li><li><a href="../pr-box/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>PR boxes</a></li><li><a href="../macro-locality/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.3"/><path d="M0,-4.6A4.6,4.6 0 0 1 0,4.6Z" fill="var(--ink)"/></svg>Macroscopic locality</a></li><li><a href="../comm-complexity/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.3"/><path d="M0,-4.6A4.6,4.6 0 0 1 0,4.6Z" fill="var(--ink)"/></svg>Trivial communication complexity</a></li><li><a href="../almost-quantum/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-4.6,-4.6L4.6,4.6M4.6,-4.6L-4.6,4.6" stroke="var(--ink)" stroke-width="1.8"/></svg>Almost-quantum correlations</a></li><li><a href="../why-tsirelson/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.8"/></svg>Why 2√2?</a></li><li><a href="../pure-entanglement/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Pure states: one number</a></li><li><a href="../irreversibility/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Mixed-state irreversibility</a></li></ul>
+
+<h2>Sources</h2><ol class="refs"><li id=ref-1>Pawłowski et al. (2009). <i>Information causality as a physical principle</i>. Nature 461, 1101 (2009).</li><li id=ref-2>Navascués, Guryanova, Hoban &amp; Acín (2015). <i>Almost quantum correlations</i>. Nat. Commun. 6, 6288 (2015).</li></ol>
+
+<nav class="pn" aria-label="Neighbouring nodes in this branch">
+<div><a href="../pr-box/"><span>Previous</span>PR boxes</a></div>
+<div class="n"><a href="../macro-locality/"><span>Next</span>Macroscopic locality</a></div>
+</nav>
+</main>
+<footer><p>Part of the <a href="../../">quantum foundations map</a>. Built from data/map.json and data/content by build_problems.py; statuses summarise the cited literature, not a verdict on interpretation.</p></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>{try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}}</script>
+</body>
+</html>

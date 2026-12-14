@@ -1,0 +1,598 @@
+[
+ {
+  "id": "gleason",
+  "problem": "Let $\\mathcal H$ be a separable real or complex Hilbert space and $\\mu$ a function from closed subspaces (equivalently orthogonal projections) to $[0,1]$ with $\\mu(I)=1$ and $\\mu(\\sum_i P_i)=\\sum_i \\mu(P_i)$ for every countable family of mutually orthogonal projections. Must $\\mu$ be of the form $\\mu(P)=\\operatorname{tr}(\\rho P)$ for a unique density operator $\\rho$? The hidden assumption is non-contextuality: the probability of $P$ does not depend on which orthogonal decomposition it is measured as part of.",
+  "results": [
+   {
+    "text": "For $\\dim\\mathcal H\\ge 3$ every such measure is $\\operatorname{tr}(\\rho P)$ for a unique positive trace-one operator $\\rho$, so the Born rule and the density-operator state space follow from additivity on orthogonal projections alone.",
+    "sources": [
+     "gleason57"
+    ]
+   },
+   {
+    "text": "In dimension two the theorem fails: any function $f$ on the Bloch sphere with $f(\\mathbf n)+f(-\\mathbf n)=1$ is a valid measure, and most such functions are not of trace form, because each projection belongs to only one orthogonal resolution of the identity and no constraints link different bases.",
+    "sources": []
+   },
+   {
+    "text": "Because Gleason measures are continuous, there is no measure taking only the values 0 and 1 when $\\dim\\mathcal H\\ge 3$; this yields the Kochen–Specker theorem as a corollary, which Kochen and Specker then proved with an explicit finite set of vectors.",
+    "sources": [
+     "gleason57",
+     "ks67"
+    ]
+   },
+   {
+    "text": "The theorem extends beyond type I factors: finitely additive probability measures on the projections of a von Neumann algebra with no type $I_2$ direct summand extend to states (Christensen, Yeadon), and in infinite dimensions countable additivity is what selects normal, density-operator states.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Is non-contextuality of $\\mu$ a physical assumption about measurement, or is it built in by declaring that a projection is the same event in every basis that contains it?",
+   "Gleason's proof needs the whole continuum of projections; what is the smallest set of projections, or the weakest additivity condition, that already forces trace form, and could finite experiments ever distinguish it from a non-Gleason measure?",
+   "The theorem gives the form of probabilities but not that they are probabilities of anything; what does it tell us about the frequencies actually observed in repeated runs?",
+   "Gleason holds over real and quaternionic Hilbert spaces too; does that mean the Born rule says nothing about why amplitudes are complex?",
+   "Why should the qubit, the system on which quantum information is built, be exactly the case Gleason cannot cover, and what extra structure (composition with other systems, POVMs) is needed to close the gap?"
+  ]
+ },
+ {
+  "id": "busch",
+  "problem": "Take as events the effects $E$ on $\\mathcal H$, operators with $0\\le E\\le I$, which are the elements of POVMs. Suppose $v$ assigns to each effect a number in $[0,1]$ with $v(I)=1$ and $v(\\sum_i E_i)=\\sum_i v(E_i)$ whenever $\\sum_i E_i\\le I$. Must $v(E)=\\operatorname{tr}(\\rho E)$, and does this hold in every dimension including two?",
+  "results": [
+   {
+    "text": "Every such generalized probability measure on the effects of a separable Hilbert space has the form $\\operatorname{tr}(\\rho E)$ for a unique density operator $\\rho$, in any dimension, including $\\dim\\mathcal H=2$.",
+    "sources": [
+     "busch03"
+    ]
+   },
+   {
+    "text": "The proof is short: additivity forces $v(qE)=q\\,v(E)$ for rational $q$, positivity gives monotonicity and hence real homogeneity, and $v$ extends to a positive linear functional on self-adjoint operators, which in finite dimensions is $\\operatorname{tr}(\\rho\\,\\cdot)$. The heavy geometric step of Gleason's proof is avoided.",
+    "sources": [
+     "busch03"
+    ]
+   },
+   {
+    "text": "The result assumes that all effects are physically available as outcomes and that $v(E)$ depends only on $E$ and not on the POVM containing it. Non-contextuality for effects is a stronger assumption than for projections, because an effect sits in far more measurement contexts, so linearity is in effect assumed rather than derived.",
+    "sources": [
+     "busch03",
+     "gleason57"
+    ]
+   },
+   {
+    "text": "In the language of generalized probabilistic theories, the result says states are exactly the normalized positive linear functionals on the effect space; the same argument works in any theory whose effects form a cone in a finite-dimensional ordered vector space.",
+    "sources": [
+     "barrett07"
+    ]
+   }
+  ],
+  "followups": [
+   "If additivity over all POVMs already implies linearity, is the Busch theorem a derivation of the Born rule or a restatement of the assumption that states are linear functionals on effects?",
+   "Can every effect in $\\dim 2$ actually be realized as an outcome by a physical procedure, and if only a subset of effects is realizable, which subsets still force trace form?",
+   "Does Naimark dilation turn the POVM version back into Gleason's projective version on a larger space, and if so why does dimension two cease to be a problem there?",
+   "What is the weakest form of additivity, for example only over POVMs with at most three outcomes, under which the conclusion still holds?"
+  ]
+ },
+ {
+  "id": "decision-born",
+  "problem": "In Everettian quantum mechanics every outcome of a measurement occurs on some decohered branch, so 'the probability of an outcome' needs a new meaning. Deutsch and Wallace ask how a rational agent who knows the branching structure should weigh outcomes when choosing between quantum bets, and argue that axioms of rationality force weights equal to $|\\langle i|\\psi\\rangle|^2$. The question is whether those axioms are independently motivated or smuggle in the Born rule.",
+  "results": [
+   {
+    "text": "Deutsch showed that, under decision-theoretic axioms and the assumption that physically equivalent games have equal value, a rational agent values a quantum game as the Born-weighted average of its payoffs; the key step is symmetry for equal-amplitude superpositions, extended to unequal amplitudes by fine-graining.",
+    "sources": [
+     "deut99"
+    ]
+   },
+   {
+    "text": "Wallace recast the argument as a representation theorem: given axioms including diachronic consistency, state supervenience and branching indifference, an agent's preferences over quantum acts are represented by Born-rule expectations and by nothing else.",
+    "sources": [
+     "wall12"
+    ]
+   },
+   {
+    "text": "Main criticisms: branching indifference and the claim that only the quantum state matters exclude rules such as branch counting by fiat; the argument presupposes a decoherence-defined branch structure; and a decision-theoretic weight may not explain why observed relative frequencies match it. Defenders reply that branch number is not well defined, so branch counting is not a coherent rival.",
+    "sources": [
+     "wall12"
+    ]
+   },
+   {
+    "text": "Whatever its status, the derivation applies only within a many-worlds reading; it is not available to single-outcome interpretations, where probabilities must be explained differently.",
+    "sources": [
+     "deut99",
+     "wall12"
+    ]
+   }
+  ],
+  "followups": [
+   "Branching indifference says an agent should not care about splitting that has no payoff consequences; is there an argument for it that does not already treat amplitude-squared as the measure of what matters?",
+   "If the number of branches is not well defined, what fixes the branch structure that the rational agent reasons about, and how coarse can decoherence be before the derivation fails?",
+   "Does a decision-theoretic weight explain the statistics we see in the lab, or does it only tell us how to bet on them?",
+   "Could a rational agent consistently adopt a non-Born rule that violates one of Wallace's axioms while still being empirically unrefuted on its own branch?"
+  ]
+ },
+ {
+  "id": "envariance",
+  "problem": "Consider a system $S$ entangled with an environment $E$ in the Schmidt form $\\sum_k a_k|s_k\\rangle|e_k\\rangle$. A transformation on $S$ is envariant if it can be undone by a transformation on $E$ alone. Zurek argues that envariance fixes the probabilities of the outcomes $s_k$ to be $|a_k|^2$; the question is which assumptions about probability and locality this argument needs.",
+  "results": [
+   {
+    "text": "For equal Schmidt coefficients, swapping $|s_j\\rangle$ and $|s_k\\rangle$ is envariant, so if probabilities depend only on what is locally accessible in $S$ the outcomes must be equiprobable. Unequal rational coefficients are handled by fine-graining the environment into equal-amplitude pieces, and irrational ones by continuity.",
+    "sources": [
+     "zurek05"
+    ]
+   },
+   {
+    "text": "Critics argue the derivation assumes that probabilities of outcomes of $S$ depend only on the reduced state, or only on the Schmidt coefficients, which is close to assuming the Born rule; also that the phases and the fine-graining step need justification.",
+    "sources": [
+     "zurek05"
+    ]
+   },
+   {
+    "text": "Envariance needs entanglement with an environment and a preferred Schmidt-like decomposition, so it ties the Born rule to decoherence and the emergence of pointer states rather than to a single isolated system.",
+    "sources": [
+     "zurek05"
+    ]
+   },
+   {
+    "text": "Like Gleason's theorem and the Busch theorem, the argument uses an independence or non-contextuality assumption, but it applies to bipartite pure states and does not require the dimension of $S$ to be at least three.",
+    "sources": [
+     "gleason57",
+     "busch03"
+    ]
+   }
+  ],
+  "followups": [
+   "Exactly which step of the envariance argument fails for a rule such as $|a_k|^p$ with $p\\ne 2$, and is that step an assumption about physics or about probability?",
+   "Why should the probability of an outcome on $S$ be unaffected by a swap on $E$ when the two are entangled; is this a no-signalling assumption in disguise?",
+   "Does the argument say what probability is, or only that whatever it is must be a function of $|a_k|^2$?",
+   "How does the argument extend to mixed global states, infinite dimensions or continuous spectra where fine-graining by finite equal-amplitude pieces is unavailable?"
+  ]
+ },
+ {
+  "id": "third-order",
+  "problem": "Sorkin defines a hierarchy of interference terms: for paths $A,B,C$, the second-order term $I_{AB}=P_{AB}-P_A-P_B$ and the third-order term $I_{ABC}=P_{ABC}-P_{AB}-P_{BC}-P_{AC}+P_A+P_B+P_C$, where $P_X$ is the detection probability with only the slits in $X$ open. Classical probability has $I_{AB}=0$; does quantum theory stop at second order, and how well is that tested?",
+  "results": [
+   {
+    "text": "If probabilities are the squared modulus of a sum of path amplitudes, $I_{AB}$ can be nonzero but $I_{ABC}$ and all higher terms vanish identically; quantum theory is a measure theory of order two in Sorkin's hierarchy.",
+    "sources": [
+     "sorkin94"
+    ]
+   },
+   {
+    "text": "A rule $|\\psi|^p$ with $p\\ne 2$ would generally produce nonzero third-order terms, so triple-slit experiments test the exponent in the Born rule rather than its interpretation.",
+    "sources": [
+     "sorkin94"
+    ]
+   },
+   {
+    "text": "Sinha and coworkers measured the normalized third-order term in a photon triple-slit experiment and found it consistent with zero, with a bound at roughly the percent level relative to second-order interference.",
+    "sources": [
+     "sinha10"
+    ]
+   },
+   {
+    "text": "Even exact quantum theory predicts a small nonzero apparent $I_{ABC}$ in real slit experiments, because the 'only slits in $X$ open' approximation neglects looped, nonclassical paths; precision tests must subtract this effect before attributing a signal to new physics.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "The bound is on a specific optical setup; what would a third-order test with massive particles, or with internal degrees of freedom instead of spatial paths, add?",
+   "Does $I_{ABC}=0$ single out the Born rule among all theories, or are there non-quantum generalized probabilistic theories that also have no third-order interference?",
+   "The sum over paths assumes that blocking a slit removes exactly its amplitude and nothing else; how much of the test is a test of this idealization?",
+   "If a nonzero third-order term were found, which other postulate would have to give way: linearity of amplitudes, the squared modulus, or the composition rule?"
+  ]
+ },
+ {
+  "id": "born-exact",
+  "problem": "Is the rule $p(i)=\\operatorname{tr}(\\rho E_i)$ exact, or an approximation to some deeper rule? A precise version asks for the space of alternative rules (other exponents, nonlinear or state-dependent rules, generalized probabilistic theories near quantum theory) and for experiments that bound the distance from quantum predictions.",
+  "results": [
+   {
+    "text": "Gleason and Busch show that, given non-contextuality and additivity, no alternative is possible; any deviation must therefore violate one of those assumptions, not merely tweak an exponent.",
+    "sources": [
+     "gleason57",
+     "busch03"
+    ]
+   },
+   {
+    "text": "Replacing the 2-norm with a $p$-norm for $p\\ne 2$ leaves only trivial norm-preserving linear maps (generalized permutations and phases), so the Born exponent is tied to the existence of rich unitary dynamics.",
+    "sources": [
+     "aar04"
+    ]
+   },
+   {
+    "text": "Sorkin's hierarchy gives a model-independent test: any nonzero third-order interference would signal a deviation, and triple-slit experiments bound it at the percent level.",
+    "sources": [
+     "sorkin94",
+     "sinha10"
+    ]
+   },
+   {
+    "text": "Prepare-and-measure experiments analysed in the space of generalized probabilistic theories have bounded how far the true state and effect spaces of a photonic qubit can differ from the quantum ones.",
+    "sources": [
+     "mazurek21"
+    ]
+   },
+   {
+    "text": "Nonlinear modifications of quantum dynamics, which often accompany modified probability rules, generically allow superluminal signalling when combined with entanglement and standard measurements.",
+    "sources": [
+     "wein89",
+     "gisin90"
+    ]
+   }
+  ],
+  "followups": [
+   "Which class of deviations do current experiments constrain, and which plausible deviations, for example ones affecting only large or gravitating systems, remain essentially untested?",
+   "If the Born rule were approximate, would the deviation more likely show up in the functional form of probabilities, in non-contextuality, or in additivity across outcomes?",
+   "Is there any consistent theory in which the Born rule holds for small systems but fails at macroscopic scale without permitting signalling?",
+   "How should we quote a confidence bound on the Born rule when every test assumes the Born rule to model detector noise and calibration?"
+  ]
+ },
+ {
+  "id": "naimark",
+  "problem": "Given a POVM $\\{E_x\\}$ on $\\mathcal H$, is there a larger Hilbert space $\\mathcal K$, an isometry $V:\\mathcal H\\to\\mathcal K$ and a projection-valued measure $\\{P_x\\}$ on $\\mathcal K$ with $E_x=V^\\dagger P_x V$? If so, are POVMs merely projective measurements seen through a restriction, or is the larger space a mathematical artefact?",
+  "results": [
+   {
+    "text": "Naimark's theorem: every POVM, including one on a continuous outcome space, admits such a projection-valued dilation; for finitely many outcomes one can take $\\mathcal K=\\mathcal H\\otimes\\mathbb C^n$, realized by a unitary coupling to an ancilla followed by a projective measurement of the ancilla.",
+    "sources": [
+     "naimark40"
+    ]
+   },
+   {
+    "text": "Naimark dilation is a special case of Stinespring's dilation theorem for completely positive maps, which also describes the post-measurement state through a Kraus decomposition.",
+    "sources": [
+     "stine55"
+    ]
+   },
+   {
+    "text": "POVMs are strictly more general on the system itself: in dimension $d$ a projective measurement has at most $d$ nonzero outcomes, while informationally complete POVMs need at least $d^2$ outcomes, and tasks such as unambiguous discrimination of two non-orthogonal pure states require non-projective measurements.",
+    "sources": []
+   },
+   {
+    "text": "The dilation is not unique; the minimal dilation is unique up to unitary equivalence, but the physical ancilla and coupling realizing it are not determined by the POVM.",
+    "sources": [
+     "naimark40"
+    ]
+   }
+  ],
+  "followups": [
+   "If the larger space $\\mathcal K$ always exists mathematically, is it physically real, and what forces nature to supply an ancilla of the needed dimension?",
+   "Is there an analogue of Naimark dilation in generalized probabilistic theories, and does its failure in some theories single out quantum theory?",
+   "Should foundational derivations of quantum theory take POVMs or projective measurements as primitive, and does the choice change which postulates are needed?",
+   "For continuous POVMs such as covariant phase or time-of-arrival measurements, is the dilated projective measurement ever an observable one could build?"
+  ]
+ },
+ {
+  "id": "povm-realizable",
+  "problem": "The formalism admits as measurement any POVM on any outcome space. Which of these can be implemented by a physical procedure, given realistic constraints such as conservation laws, superselection rules, locality and relativistic causality, and finite resources? The question is sharpest in infinite dimensions and in quantum field theory.",
+  "results": [
+   {
+    "text": "In finite dimensions every finite-outcome POVM is implementable in principle by Naimark dilation, assuming arbitrary unitaries on system plus ancilla and arbitrary projective measurements on the ancilla are available; universal gate sets approximate the required unitary to any accuracy.",
+    "sources": [
+     "naimark40"
+    ]
+   },
+   {
+    "text": "Every completely positive instrument, including those for continuous observables, has a mathematical measurement model with a probe, a unitary coupling and a probe observable; this shows consistency of the formalism, not that the probe and coupling exist in nature.",
+    "sources": [
+     "ozawa84"
+    ]
+   },
+   {
+    "text": "Conservation laws restrict measurements: by the Wigner–Araki–Yanase theorem, an observable that does not commute with an additive conserved quantity cannot be measured exactly and repeatably, only approximately, with accuracy improved by large apparatus.",
+    "sources": []
+   },
+   {
+    "text": "Some quantities have no self-adjoint operator but are described by POVMs: for a Hamiltonian bounded below there is no self-adjoint time operator conjugate to it, which is why times of arrival are modelled as covariant POVMs.",
+    "sources": [
+     "pauli33"
+    ]
+   },
+   {
+    "text": "In relativistic quantum field theory, naive ideal measurements of some observables would allow superluminal signalling (Sorkin's impossible measurements), so not every self-adjoint operator of a local algebra corresponds to an allowed local measurement.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Is there a characterization of the realizable POVMs in quantum field theory, and is it strictly smaller than the set of POVMs on the local algebras?",
+   "If only a subset of effects is physically realizable, do the Gleason and Busch derivations of the Born rule still go through on that subset?",
+   "Do resource limits, such as finite energy or finite apparatus size, cut the set of implementable measurements down to a compact set, and how should that be built into the axioms?",
+   "Can a measurement be certified as implementing a given POVM device-independently, or only relative to a trusted model of the apparatus?"
+  ]
+ },
+ {
+  "id": "luders",
+  "problem": "For a sharp observable $A=\\sum_a aP_a$ with outcome $a$, the Lüders rule updates $\\rho\\mapsto P_a\\rho P_a/\\operatorname{tr}(\\rho P_a)$. Is this a law of physics, a rule for updating knowledge, or one convention among many? Which conditions on a measurement single it out, and what replaces it for POVMs?",
+  "results": [
+   {
+    "text": "Lüders replaced von Neumann's rule for degenerate eigenvalues, which required choosing a basis of the eigenspace, by projection onto the whole eigenspace; for nondegenerate observables the two coincide.",
+    "sources": [
+     "luders51"
+    ]
+   },
+   {
+    "text": "For a discrete sharp observable, the Lüders instrument is characterized as the unique ideal measurement: one that leaves the state unchanged whenever the outcome is certain. It is also repeatable and does not disturb observables that commute with $A$.",
+    "sources": [
+     "luders51"
+    ]
+   },
+   {
+    "text": "For a POVM the update is not fixed by the effects: any instrument implementing $\\{E_x\\}$ has the form $\\rho\\mapsto\\sum_k K_{x,k}\\rho K_{x,k}^\\dagger$ with $\\sum_k K_{x,k}^\\dagger K_{x,k}=E_x$, so the generalized Lüders map $\\sqrt{E_x}\\rho\\sqrt{E_x}$ is one choice among many, and it is generally not repeatable.",
+    "sources": [
+     "stine55",
+     "ozawa84"
+    ]
+   },
+   {
+    "text": "On the Bayesian reading, the Lüders rule plays the role of conditioning on an outcome, so its status as a law or as belief revision depends on the reading of the quantum state.",
+    "sources": [
+     "cfs02"
+    ]
+   }
+  ],
+  "followups": [
+   "Real laboratory measurements are rarely ideal, often destroying the system; in what sense is the projection postulate a postulate of the theory rather than an idealization of a few devices?",
+   "Is ideality, no change when the outcome is certain, a physical principle, or just the quantum version of Bayesian conditioning on an event of probability one?",
+   "For continuous observables like position there is no normalizable post-measurement eigenstate; what replaces the Lüders rule there, and is the choice of instrument then forced?",
+   "Can the Lüders rule be derived from unitary dynamics plus decoherence, or does every such derivation need an extra assumption about which branch is kept?"
+  ]
+ },
+ {
+  "id": "instruments",
+  "problem": "An instrument assigns to each set of outcomes a completely positive map, summing to a trace-preserving channel, describing both statistics and state change. When does an instrument arise from a measurement model, a system coupled unitarily to a probe in a fixed initial state, followed by a measurement of the probe, and why should state change be completely positive rather than merely positive?",
+  "results": [
+   {
+    "text": "Ozawa proved that every completely positive instrument on a separable Hilbert space, including those for continuous observables, is realized by some measurement model; conversely every measurement model defines a completely positive instrument.",
+    "sources": [
+     "ozawa84"
+    ]
+   },
+   {
+    "text": "Positive maps that are not completely positive cannot arise this way: complete positivity is exactly the requirement that the map stays positive when the system is entangled with an untouched ancilla. Stinespring's and Choi's theorems characterize such maps.",
+    "sources": [
+     "stine55",
+     "choi75"
+    ]
+   },
+   {
+    "text": "If the system is initially correlated with the probe or environment, the induced map on the system need not be completely positive, so complete positivity rests on an assumption about initial product states.",
+    "sources": [
+     "pech94"
+    ]
+   },
+   {
+    "text": "Every instrument determines a unique POVM by $E_x=\\mathcal I_x^\\dagger(I)$, but one POVM admits many instruments, so the statistics alone never fix the state change.",
+    "sources": [
+     "ozawa84"
+    ]
+   }
+  ],
+  "followups": [
+   "Is the product-state assumption between system and probe at the start of a measurement justified, and what replaces complete positivity when it fails?",
+   "Can complete positivity of measurement-induced state change be derived from no-signalling or from the requirement that local operations compose with arbitrary ancillas?",
+   "Ozawa's model exists mathematically; is there a physical argument that every such probe and coupling can be engineered, or is this the same question as whether every POVM is realizable?",
+   "In theories where the system's algebra is not $B(\\mathcal H)$, such as quantum field theory, does the correspondence between instruments and measurement models survive?"
+  ]
+ },
+ {
+  "id": "collapse",
+  "problem": "Standard quantum mechanics has two evolutions, unitary dynamics and the update on measurement. Is the update a physical process, a change of knowledge, a relative fact, or only an apparent effect of entanglement with the apparatus? The sharp question is which of the competing answers make different empirical predictions.",
+  "results": [
+   {
+    "text": "Decoherence explains why interference between macroscopically distinct states becomes unobservable in practice and selects pointer states, but by itself it does not produce a single outcome; the global state remains a superposition.",
+    "sources": [
+     "zurek05"
+    ]
+   },
+   {
+    "text": "Many-worlds denies collapse altogether: all branches persist and the Born rule must be recovered as a weight on branches. QBism treats collapse as an agent's update of personal probabilities after an experience.",
+    "sources": [
+     "wall12",
+     "cfs02"
+    ]
+   },
+   {
+    "text": "The GRW model adds spontaneous localizations to the dynamics, with a rate of about $10^{-16}$ per second per particle and localization width about $10^{-7}$ m, so collapse is negligible for single particles and rapid for macroscopic bodies.",
+    "sources": [
+     "grw86"
+    ]
+   },
+   {
+    "text": "Collapse models predict new effects, such as spontaneous heating, radiation emission and loss of interference for large masses, so they can be constrained experimentally; the gravity-related Diósi–Penrose model has been tested this way.",
+    "sources": [
+     "grw86",
+     "donadi21"
+    ]
+   },
+   {
+    "text": "Extended Wigner's-friend arguments show that, if quantum theory applies universally to observers, some assumption such as single outcomes, consistency between agents, or absoluteness of observed events must fail.",
+    "sources": [
+     "fr18",
+     "bong20"
+    ]
+   }
+  ],
+  "followups": [
+   "Apart from collapse models, does any interpretation predict a difference that could be measured, even in principle, for example in a reversible Wigner's-friend experiment on a quantum computer?",
+   "How large must a superposition be before current interferometry experiments would exclude the GRW parameters, and is there a principled reason for their values?",
+   "If collapse is a physical process, at what point in a measurement does it happen, and how is that compatible with relativistic covariance?",
+   "Does decoherence make the question of collapse empirically meaningless, or just currently untestable?"
+  ]
+ },
+ {
+  "id": "diosi-penrose",
+  "problem": "Diósi and Penrose propose that a superposition of different mass distributions collapses at a rate set by the gravitational self-energy of the difference, $\\tau\\sim\\hbar/\\Delta E_G$. To be well defined, the model needs a regularization length $R_0$ for the mass density. Penrose's version ties $R_0$ to the size of the nuclear mass distribution, leaving no free parameter. Is that version compatible with experiment?",
+  "results": [
+   {
+    "text": "The collapse noise of the Markovian DP model makes charged particles radiate. Because the noise is spontaneous, this radiation shows up as an excess X-ray and gamma-ray background that a sensitive underground detector can bound.",
+    "sources": [
+     "donadi21"
+    ]
+   },
+   {
+    "text": "Donadi and coworkers used a germanium detector at the Gran Sasso underground laboratory and found no excess. This gives a lower bound on $R_0$ of about $0.5\\times10^{-10}$ m, far above the nuclear scale, which excludes the parameter-free version.",
+    "sources": [
+     "donadi21"
+    ]
+   },
+   {
+    "text": "Versions with a larger $R_0$, or with dissipative or non-Markovian (colored) noise that reduces the emitted radiation, are not excluded by this test and remain under experimental study.",
+    "sources": [
+     "donadi21"
+    ]
+   },
+   {
+    "text": "The radiation argument applies to models with spontaneous noisy collapse; Penrose's original proposal concerns the collapse time, and how it should be turned into dynamics is not settled, so not everyone accepts the exclusion as a test of his idea.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "If the regularization length is a free parameter, is the gravity-collapse idea still falsifiable, or can every null result be absorbed by moving $R_0$?",
+   "Is there a version of gravity-related collapse that conserves energy exactly and so emits no radiation, and what experiment would test it?",
+   "How would experiments that put mesoscopic masses in superposition, rather than radiation searches, test the collapse time $\\hbar/\\Delta E_G$ directly?",
+   "Is it physically meaningful to compute the gravitational self-energy of a superposition before knowing how gravity couples to quantum matter?"
+  ]
+ },
+ {
+  "id": "frauchiger-renner",
+  "problem": "In a gedankenexperiment with two friends inside isolated labs and two outside agents (Wigners) who perform measurements on the labs, each agent reasons about the others' outcomes. Frauchiger and Renner show that three assumptions lead to contradictory predictions: (Q) quantum theory applies universally, including to agents, and outcomes predicted with probability one can be relied on; (C) agents can consistently adopt each other's conclusions; (S) each measurement has a single outcome.",
+  "results": [
+   {
+    "text": "The contradiction is a deterministic one: in a fraction of runs an agent, chaining certain predictions through the other agents' reasoning, concludes the opposite of what is then observed. No probabilistic inequality is needed.",
+    "sources": [
+     "fr18"
+    ]
+   },
+   {
+    "text": "Many-worlds rejects (S); QBism, relational quantum mechanics and related views reject or restrict (C), or the use of other agents' certain predictions in (Q); collapse models reject (Q) for macroscopic agents. The theorem itself does not say which assumption fails.",
+    "sources": [
+     "fr18",
+     "wall12",
+     "cfs02"
+    ]
+   },
+   {
+    "text": "The argument needs the outside agents to perform measurements that coherently undo the friends' measurements, which is far beyond present technology for macroscopic observers but possible in principle for small quantum systems.",
+    "sources": [
+     "fr18"
+    ]
+   },
+   {
+    "text": "Related no-go results with weaker assumptions, such as Local Friendliness, have been tested experimentally, unlike the original Frauchiger–Renner setup.",
+    "sources": [
+     "bong20"
+    ]
+   }
+  ],
+  "followups": [
+   "The reasoning chains statements made at different times in different measurement contexts; is the contradiction about quantum theory, or about applying a classical logic of inference across incompatible contexts?",
+   "Which minimal agent, in information-processing terms, is enough for the argument; does it require consciousness, memory, or just a qubit that records an outcome?",
+   "How does the argument fare in Bohmian mechanics, which has single outcomes and universal dynamics?",
+   "Can the trilemma be turned into an experiment, as Local Friendliness was, or is it intrinsically a statement about reasoning rather than about statistics?"
+  ]
+ },
+ {
+  "id": "local-friendliness",
+  "problem": "In an extended Wigner's-friend scenario, two spatially separated friends each measure part of an entangled state, and their superobservers either ask the friend for the outcome or reverse the friend's measurement and measure differently. Local Friendliness assumes absoluteness of observed events (each friend's outcome is a definite fact), no superdeterminism, and locality. The question is whether quantum predictions, and experiments, violate the resulting inequalities.",
+  "results": [
+   {
+    "text": "Local Friendliness implies inequalities on the superobservers' statistics. The set of Local Friendliness correlations contains the local hidden-variable set, so its inequalities are weaker than Bell inequalities and their violation rules out a smaller set of assumptions.",
+    "sources": [
+     "bong20",
+     "bell64"
+    ]
+   },
+   {
+    "text": "Quantum theory, applied unitarily to the friends, predicts violation of some Local Friendliness inequalities, and Bong and coworkers observed such violations in a photonic experiment.",
+    "sources": [
+     "bong20"
+    ]
+   },
+   {
+    "text": "In the experiment the friend is a photon path degree of freedom, so it does not test the assumptions for observers in any rich sense; it confirms the quantum predictions on which the theorem relies.",
+    "sources": [
+     "bong20"
+    ]
+   },
+   {
+    "text": "Unlike Bell's theorem, the conclusion does not depend on hidden variables or determinism: if a reversible friend is an observer and quantum theory holds for her, at least one of absoluteness of events, no superdeterminism, or locality must fail.",
+    "sources": [
+     "bong20",
+     "fr18"
+    ]
+   }
+  ],
+  "followups": [
+   "What property must a system have to count as a friend whose outcome is an observed event: irreversibility, memory, computation, or consciousness?",
+   "How large a quantum system would have to be reversibly controlled to make the experiment philosophically decisive, and could a quantum computer running an artificial agent qualify?",
+   "Which interpretations survive by rejecting absoluteness of events, and do they then owe an account of what is objective in a laboratory?",
+   "Do the loopholes of Bell tests, such as detection efficiency and locality, carry over to Local Friendliness tests, and how far have they been closed?"
+  ]
+ },
+ {
+  "id": "quantum-logic",
+  "problem": "Birkhoff and von Neumann proposed that the experimental propositions of a quantum system are the closed subspaces of $\\mathcal H$, with meet as intersection, join as closed linear span and negation as orthogonal complement. What algebraic structure is this lattice, how does it differ from a Boolean algebra, and does that make quantum theory a revision of logic or just a different structure of propositions?",
+  "results": [
+   {
+    "text": "The lattice of closed subspaces is an orthocomplemented lattice that is orthomodular: if $a\\le b$ then $b=a\\vee(b\\wedge a^\\perp)$. It is not distributive in dimension two or more: for three distinct lines $p,q,r$ in a plane, $p\\wedge(q\\vee r)=p$ while $(p\\wedge q)\\vee(p\\wedge r)=0$.",
+    "sources": [
+     "bvn36"
+    ]
+   },
+   {
+    "text": "The lattice is modular in finite dimensions but not in infinite dimensions; Birkhoff and von Neumann suggested modularity as the right axiom, which led von Neumann to continuous geometries and type $II_1$ factors.",
+    "sources": [
+     "bvn36"
+    ]
+   },
+   {
+    "text": "Representation theorems recover Hilbert space from lattice axioms: by Piron's theorem an irreducible, complete, atomic orthomodular lattice with the covering law and of height at least four is the lattice of closed subspaces of an orthomodular space over a division ring with involution. Solèr's theorem then shows that if the space has an infinite orthonormal sequence, the ring is the reals, complexes or quaternions.",
+    "sources": [
+     "soler95"
+    ]
+   },
+   {
+    "text": "There is no lattice homomorphism from the subspace lattice to the two-element Boolean algebra when $\\dim\\mathcal H\\ge 3$, which is the logical content of the Kochen–Specker theorem.",
+    "sources": [
+     "ks67",
+     "gleason57"
+    ]
+   }
+  ],
+  "followups": [
+   "Does the failure of distributivity reflect a different logic, or only the fact that the join of incompatible propositions is not an experimentally testable proposition?",
+   "Solèr's theorem needs an infinite orthonormal sequence; is there any operational motivation for that axiom in quantum information, which mostly lives in finite dimensions?",
+   "Which physical principle corresponds to the covering law, and what kind of theory do we get if we drop it?",
+   "Can a quantum logic of effects (POVMs), rather than projections, be given a comparable representation theorem?"
+  ]
+ },
+ {
+  "id": "probability-interp",
+  "problem": "Quantum theory outputs probabilities $\\operatorname{tr}(\\rho E)$. Are these limiting relative frequencies in ensembles, degrees of belief of an agent, or physical propensities of single systems? Each reading must explain single-case probabilities, the meaning of a probability-one prediction, and how the quantum state relates to what is probabilistic.",
+  "results": [
+   {
+    "text": "Caves, Fuchs and Schack argue that quantum probabilities, including the certainties assigned by pure states, are Bayesian degrees of belief, constrained by coherence rather than determined by facts; this is the starting point of QBism.",
+    "sources": [
+     "cfs02"
+    ]
+   },
+   {
+    "text": "Frequency readings face the standard problem that finite frequencies only approximate probabilities and infinite ensembles are idealizations; in quantum theory, the frequency operator on $n$ copies has the Born value as an eigenvalue in the limit $n\\to\\infty$, which some take as a derivation and others as circular.",
+    "sources": []
+   },
+   {
+    "text": "The Pusey–Barrett–Rudolph theorem shows that, under preparation independence, a quantum state cannot be merely a probability distribution over underlying ontic states; epistemic readings must therefore deny that ontic states exist, as QBism does, or reject the assumptions.",
+    "sources": [
+     "pbr12"
+    ]
+   },
+   {
+    "text": "Gleason's theorem constrains any reading: given non-contextual additive assignments on projections in dimension at least three, the probabilities must take the Born form, so the debate is about what probability means, not what values it takes.",
+    "sources": [
+     "gleason57"
+    ]
+   }
+  ],
+  "followups": [
+   "If probabilities are personal degrees of belief, why do different agents with access to the same data agree so reliably on quantum predictions?",
+   "What is a probability-one prediction in quantum theory, a certainty about a fact, or a commitment of the agent, and how do the Frauchiger–Renner and Local Friendliness arguments treat it?",
+   "Can a propensity reading be given a precise mathematical form that does not reduce to either frequencies or the quantum state itself?",
+   "Does the choice of reading matter for any task in quantum information, for example for the security definition of quantum key distribution?"
+  ]
+ }
+]

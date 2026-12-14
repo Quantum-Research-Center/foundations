@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fidelity and Bures metrics · Quantum foundations</title>
+<meta name="description" content="Fidelity equals the maximal overlap of purifications; it is not a metric, but the Bures distance and Bures angle built from it are.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111315);--ink:light-dark(#15171a,#e9eaec);--mut:light-dark(#5b5f66,#a2a7ae);--rule:light-dark(#e1e3e6,#2c2f34);--soft:light-dark(#f4f5f6,#1a1d21);--acc:light-dark(#0d7680,#5cc0c8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main,nav.top,footer{max-width:780px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+nav.top{display:flex;flex-wrap:wrap;gap:4px 10px;padding-top:24px;font-size:14px;color:var(--mut)}
+a{color:var(--acc);text-underline-offset:2px}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08}
+h1{font-size:clamp(32px,5vw,46px);margin:14px 0 12px}
+h2{font-size:24px;margin:40px 0 10px;padding-top:14px;border-top:1px solid var(--rule)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--mut)}
+.lede{font-size:19px;margin:0}
+.caveat{background:var(--soft);border-radius:8px;padding:14px 16px;margin-top:18px;font-size:16px}
+.caveat b{display:block;font-size:14px;color:var(--mut);font-weight:600;margin-bottom:2px}
+ul.res{list-style:none;padding:0;margin:0}
+ul.res li{padding:12px 0;border-bottom:1px solid var(--rule)}
+ul.res li:last-child{border-bottom:0}
+sup a{text-decoration:none;font-size:13px;padding:0 1px}
+ol.fu{padding-left:24px;margin:0}
+ol.fu li{margin:10px 0;padding-left:4px}
+ol.fu li::marker{color:var(--acc);font-weight:600}
+ol.refs{padding-left:24px;font-size:15px;color:var(--mut)}
+ol.refs li{margin:6px 0}
+.rel{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.rel a{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule);border-radius:99px;padding:6px 12px;font-size:15px;color:var(--ink);text-decoration:none;min-height:40px}
+.rel a:hover{border-color:var(--acc)}
+.pn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:48px 0 0;padding-top:16px;border-top:1px solid var(--rule);font-size:15px}
+.pn a{text-decoration:none}.pn span{display:block;color:var(--mut);font-size:13px}.pn .n{text-align:right}
+footer{color:var(--mut);font-size:14px;padding-top:28px;padding-bottom:40px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{text-align:left;padding:9px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mut)}
+.scroll{overflow-x:auto}
+.katex{font-size:1.05em}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Breadcrumb"><a href="../../">Quantum foundations map</a><span>›</span><a href="../">All nodes</a><span>›</span><span>Inner product &amp; distance</span></nav>
+<main>
+<h1>Fidelity and Bures metrics</h1>
+<p class="pill"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg> Established · Proved, derived or demonstrated, with a source.</p>
+<p class="lede" style="margin-top:14px">Fidelity equals the maximal overlap of purifications; it is not a metric, but the Bures distance and Bures angle built from it are.<sup><a href="#ref-1">[1]</a></sup></p>
+<div class="caveat"><b>What it does not say</b>It does not say which of these is the natural distance.</div>
+<p style="font-size:15px;color:var(--mut);margin-top:14px">From questions.md §3: Inner product, norm, and distance · <a href="../../#uhlmann">Show on the map</a></p>
+
+<h2>Problem statement</h2>
+<p>For mixed states, the transition probability $|\langle\phi|\psi\rangle|^2$ must be generalized. Define the fidelity $F(\rho,\sigma)=\left(\operatorname{tr}\sqrt{\sqrt\rho\,\sigma\sqrt\rho}\right)^2$ (some authors use the square root). What is its operational meaning, and which metrics on state space can be built from it?</p>
+
+<h2>Known results</h2>
+<ul class="res"><li>Uhlmann&#x27;s theorem: $F(\rho,\sigma)$ equals the maximum of $|\langle\psi_\rho|\psi_\sigma\rangle|^2$ over all purifications of $\rho$ and $\sigma$ in a common larger space, and the maximum can be taken with one purification fixed.<sup><a href="#ref-1">[1]</a></sup></li><li>Fidelity is symmetric, lies in $[0,1]$, equals 1 exactly when $\rho=\sigma$, does not decrease under channels, and equals the minimum over measurements of the squared Bhattacharyya overlap of outcome distributions; it is a similarity, not a distance, and $1-F$ violates the triangle inequality.<sup><a href="#ref-2">[2]</a></sup></li><li>The Bures distance $\sqrt{2(1-\sqrt F)}$ and the Bures angle $\arccos\sqrt F$ are genuine metrics; on pure states the Bures angle is the Fubini–Study geodesic distance.<sup><a href="#ref-1">[1]</a></sup></li><li>Infinitesimally, the Bures metric is (up to a factor) the symmetric logarithmic derivative quantum Fisher metric, the smallest of the monotone Riemannian metrics, and it governs the quantum Cramér–Rao bound in parameter estimation.<sup><a href="#ref-3">[3]</a></sup></li></ul>
+
+<h2>Follow-up questions</h2>
+<ol class="fu"><li>Uhlmann&#x27;s theorem makes fidelity depend on the existence of purifications: in a theory without purification, what would play the role of fidelity?</li><li>The maximizing purification is not unique: does the phase ambiguity in choosing it connect to the Uhlmann geometric phase for mixed states, and is that phase measurable?</li><li>Why should a distance be built from $\arccos\sqrt F$ rather than some other monotone function of $F$, and which tasks single out the angle versus the chord $\sqrt{2(1-\sqrt F)}$?</li><li>Is the fact that Bures is the minimal monotone metric a reason to prefer it, or an accident of the ordering on operator monotone functions?</li></ol>
+
+<h2>Related nodes</h2><ul class="rel"><li><a href="../parallelogram/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Parallelogram law</a></li><li><a href="../lp-isometries/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Only ℓ1 and ℓ2 survive</a></li><li><a href="../wigner-thm/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Wigner&#x27;s theorem</a></li><li><a href="../inner-physical/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.3"/><path d="M0,-4.6A4.6,4.6 0 0 1 0,4.6Z" fill="var(--ink)"/></svg>Is the inner product physical?</a></li><li><a href="../helstrom/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Trace distance = discrimination</a></li><li><a href="../fvdg/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Trace distance ↔ fidelity</a></li><li><a href="../petz/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Petz: many monotone metrics</a></li><li><a href="../chentsov/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Classical Fisher is unique</a></li><li><a href="../stein/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Relative entropy from Stein</a></li><li><a href="../right-distance/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.8"/></svg>Which distance is correct?</a></li><li><a href="../resource-distance/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.8"/></svg>Distances from conversion cost</a></li></ul>
+
+<h2>Sources</h2><ol class="refs"><li id=ref-1>Uhlmann (1976). <i>The transition probability in the state space of a *-algebra</i>. Rep. Math. Phys. 9, 273 (1976).</li><li id=ref-2>Fuchs &amp; van de Graaf (1999). <i>Cryptographic distinguishability measures for quantum-mechanical states</i>. IEEE Trans. Inf. Theory 45, 1216 (1999).</li><li id=ref-3>Petz (1996). <i>Monotone metrics on matrix spaces</i>. Linear Algebra Appl. 244, 81 (1996).</li></ol>
+
+<nav class="pn" aria-label="Neighbouring nodes in this branch">
+<div><a href="../helstrom/"><span>Previous</span>Trace distance = discrimination</a></div>
+<div class="n"><a href="../fvdg/"><span>Next</span>Trace distance ↔ fidelity</a></div>
+</nav>
+</main>
+<footer><p>Part of the <a href="../../">quantum foundations map</a>. Built from data/map.json and data/content by build_problems.py; statuses summarise the cited literature, not a verdict on interpretation.</p></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>{try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}}</script>
+</body>
+</html>

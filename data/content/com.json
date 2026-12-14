@@ -1,0 +1,699 @@
+[
+ {
+  "id": "tensor-derived",
+  "problem": "Quantum theory postulates that two systems with Hilbert spaces $\\mathcal H_A$ and $\\mathcal H_B$ combine into $\\mathcal H_A \\otimes \\mathcal H_B$. In the generalized probabilistic theory (GPT) framework one asks whether this rule can instead be derived from operational requirements on how states and effects of the parts determine those of the whole, such as local tomography (joint states are fixed by statistics of local measurements), no-signalling, and associativity of composition.",
+  "results": [
+   {
+    "text": "In Hardy's reconstruction the number of parameters $K$ needed to specify a state satisfies $K_{AB}=K_AK_B$ and the number of distinguishable states satisfies $N_{AB}=N_AN_B$; these composition axioms, together with the others, single out complex quantum theory with its tensor-product rule.",
+    "sources": [
+     "hardy01"
+    ]
+   },
+   {
+    "text": "Masanes and Müller derive finite-dimensional quantum theory, including the tensor-product composite, from requirements that include local tomography, continuous reversibility and the existence of a finite information unit.",
+    "sources": [
+     "mm11",
+     "cdp11"
+    ]
+   },
+   {
+    "text": "Local tomography fails in real-amplitude quantum theory: composite real systems have more parameters than the product of the local ones, so the counting $K_{AB}=K_AK_B$ is precisely what separates complex from real quantum theory.",
+    "sources": [
+     "hw12",
+     "stu60"
+    ]
+   },
+   {
+    "text": "In general GPTs the composite state space is not fixed by the local ones: with local tomography it must lie between the minimal tensor product (separable states only) and the maximal tensor product (all no-signalling states, as in boxworld), and further axioms are needed to land on the quantum composite.",
+    "sources": [
+     "barrett07"
+    ]
+   },
+   {
+    "text": "Categorical approaches recover the category of Hilbert spaces, with its monoidal product, from axioms on a dagger monoidal category rather than from probabilistic assumptions.",
+    "sources": [
+     "ac04",
+     "hk22"
+    ]
+   }
+  ],
+  "followups": [
+   "Is local tomography an empirical fact, or a convention about what counts as one system and what counts as a joint measurement?",
+   "Which reconstructions use local tomography only to fix the composite, and which use it implicitly elsewhere, for example to fix the field of scalars?",
+   "If the true theory were only bilocally tomographic, which experiment would first reveal the extra holistic parameters?",
+   "Does the derivation survive in infinite dimensions, where the tensor product itself must be chosen among inequivalent completions?"
+  ]
+ },
+ {
+  "id": "mip-re",
+  "problem": "Two ways of modelling spatially separated parties give two sets of correlations $p(ab|xy)$: the tensor-product set $C_q$ (measurements on $\\mathcal H_A\\otimes\\mathcal H_B$, possibly infinite-dimensional, with closure $C_{qa}$) and the commuting-operator set $C_{qc}$ (commuting projective measurements on a single Hilbert space). Tsirelson's problem asks whether $C_{qa}=C_{qc}$; it is known to be equivalent to Connes' embedding conjecture in operator algebras. MIP* = RE claims to resolve it by a complexity-theoretic route.",
+  "results": [
+   {
+    "text": "Ji, Natarajan, Vidick, Wright and Yuen prove that multiprover interactive proofs with entangled provers in the tensor-product model can verify every recursively enumerable language, in particular the halting problem.",
+    "sources": [
+     "mipre"
+    ]
+   },
+   {
+    "text": "Because commuting-operator values of nonlocal games can be bounded from above by a convergent semidefinite hierarchy, while tensor-product values can be approximated from below, equality of the two would make the halting problem decidable; hence there is a game whose two values differ and $C_{qa}\\neq C_{qc}$.",
+    "sources": [
+     "mipre"
+    ]
+   },
+   {
+    "text": "Via the known equivalences (Kirchberg, Fritz, Junge and coauthors, Ozawa) this refutes Connes' embedding conjecture. The argument is not explicit: it does not exhibit a small game or correlation witnessing the gap.",
+    "sources": [
+     "mipre"
+    ]
+   },
+   {
+    "text": "Earlier, Slofstra showed that the set of tensor-product correlations with finite-dimensional or infinite-dimensional tensor factors is not closed, so $C_q\\neq C_{qa}$; MIP* = RE goes further and separates the closure from the commuting-operator set.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Is there an explicit Bell scenario, with a computable gap, separating $C_{qa}$ from $C_{qc}$, and how large can the gap be?",
+   "Which model does relativistic quantum field theory, built on commuting local algebras, actually realise for spacelike-separated labs, and does the split property force the tensor-product side?",
+   "Could any finite-precision experiment ever distinguish the two sets, or is the difference operationally invisible?",
+   "How much independent verification does a proof of this length and complexity need before its consequences are treated as established?"
+  ]
+ },
+ {
+  "id": "tsirelson-finite",
+  "problem": "Given commuting projective measurements $\\{A^x_a\\}$ and $\\{B^y_b\\}$ on a single Hilbert space $\\mathcal H$ and a state, can the resulting correlations always be reproduced with $\\mathcal H=\\mathcal H_A\\otimes\\mathcal H_B$ and measurements of the form $A^x_a\\otimes I$, $I\\otimes B^y_b$? This node concerns the case where $\\mathcal H$ is finite-dimensional.",
+  "results": [
+   {
+    "text": "If $\\mathcal H$ is finite-dimensional, the algebra generated by Alice's operators is a finite-dimensional von Neumann algebra, so $\\mathcal H\\cong\\bigoplus_i \\mathcal H_{A,i}\\otimes\\mathcal H_{B,i}$ with Alice acting on the first factors and Bob's commutant on the second; the correlations are then a convex mixture of tensor-product correlations, which can be realised in a single tensor product.",
+    "sources": []
+   },
+   {
+    "text": "The same conclusion holds whenever one of the two parties' algebras is finite-dimensional; a gap between the two models can only appear when both are infinite-dimensional.",
+    "sources": []
+   },
+   {
+    "text": "Even within finite dimensions per realisation, the union over all dimensions of tensor-product correlations is not closed (Slofstra), so the equivalence here does not settle closure questions.",
+    "sources": []
+   },
+   {
+    "text": "In infinite dimensions the commuting-operator and tensor-product sets differ, as follows from MIP* = RE.",
+    "sources": [
+     "mipre"
+    ]
+   }
+  ],
+  "followups": [
+   "Is there a physical argument that every laboratory system has an effectively finite-dimensional algebra of accessible observables, which would make the distinction moot?",
+   "How large must the dimension be, as a function of inputs and outputs, to approximate a given commuting-operator correlation to precision $\\varepsilon$, when it can be approximated at all?",
+   "Does the direct-sum decomposition hide a physically meaningful superselection label that both parties share?"
+  ]
+ },
+ {
+  "id": "virtual-subsystems",
+  "problem": "Given a Hilbert space $\\mathcal H$ of composite dimension, there are infinitely many unitarily related ways to write $\\mathcal H\\cong\\mathcal H_A\\otimes\\mathcal H_B$. Which one counts as the physical split? Zanardi's proposal is that a tensor-product structure is induced by a choice of subalgebras of observables $\\mathcal A_A,\\mathcal A_B$ that commute, are independent, and together generate the full operator algebra, typically those singled out by accessible interactions and measurements.",
+  "results": [
+   {
+    "text": "A family of commuting, mutually independent subalgebras that jointly generate the whole operator algebra induces a tensor-product structure on $\\mathcal H$ in which each subalgebra acts on one factor; different algebra choices give different subsystems.",
+    "sources": [
+     "zanardi01"
+    ]
+   },
+   {
+    "text": "Entanglement is relative to the tensor-product structure: for a fixed pure state on $\\mathcal H$ of composite dimension, there is a factorization in which it is a product state and others in which it is maximally entangled.",
+    "sources": [
+     "zanardi01"
+    ]
+   },
+   {
+    "text": "The same algebraic view of subsystems is standard in algebraic quantum field theory, where subsystems are local algebras of observables associated with spacetime regions rather than tensor factors.",
+    "sources": []
+   },
+   {
+    "text": "Real quantum theory and other GPTs show that the parameter count of a composite depends on how subsystems are defined, so the choice of subsystem structure enters even basic operational axioms.",
+    "sources": [
+     "hw12",
+     "barrett07"
+    ]
+   }
+  ],
+  "followups": [
+   "If entanglement depends on the choice of algebras, in what sense is entanglement a resource that exists before we decide what to control?",
+   "Which feature of the Hamiltonian, if any, makes one algebra choice better than another: locality of interactions, stability under evolution, or something else?",
+   "Can two observers with access to different algebras disagree about whether a protocol used entanglement, and does that create any operational contradiction?"
+  ]
+ },
+ {
+  "id": "mereology",
+  "problem": "Given only a Hilbert space, a Hamiltonian and a state, is there a canonical tensor-product factorization into subsystems, for example one in which some factor behaves quasiclassically, interactions are local, or decoherence produces stable pointer states? The question asks whether the split into system, apparatus and environment is fixed by the dynamics or must be added as extra structure.",
+  "results": [
+   {
+    "text": "Carroll and Singh propose choosing the factorization that makes a subsystem's dynamics most quasiclassical, i.e. one in which it remains least entangled with the rest under evolution, and give a toy-model algorithm for this criterion.",
+    "sources": [
+     "cs21"
+    ]
+   },
+   {
+    "text": "The spectrum of the Hamiltonian is invariant under unitary changes of basis, so any preferred factorization must come from more than the spectrum alone unless one adds a requirement such as locality; it has been argued that for generic spectra a local tensor-product structure, when one exists, is essentially unique.",
+    "sources": []
+   },
+   {
+    "text": "Algebraic approaches take the split to be defined by chosen subalgebras of observables, which relocates the question to why those algebras are physically preferred.",
+    "sources": [
+     "zanardi01"
+    ]
+   },
+   {
+    "text": "Decoherence-based accounts of classicality presuppose a system-environment split, so they cannot by themselves justify the split without circularity.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Is a preferred factorization needed at all for empirical predictions, or only for interpretive stories about which branch or outcome occurs?",
+   "If two inequivalent factorizations both yield quasiclassical dynamics, what decides between them?",
+   "Does gravity or spacetime locality supply the missing structure, and if so is the factorization of quantum gravity even a tensor product?",
+   "Can the criteria proposed for a preferred split be stated without already assuming the notions of locality they are meant to explain?"
+  ]
+ },
+ {
+  "id": "identical-particles",
+  "problem": "For $N$ identical bosons or fermions the state lives in the symmetric or antisymmetric subspace of $\\mathcal H^{\\otimes N}$, so particle labels are not observable and the naive bipartition into particle 1 and particle 2 is not physical. The question is what entanglement means here: correlations between labelled particles, between modes, or something defined algebraically, and which notion is a usable resource.",
+  "results": [
+   {
+    "text": "Mode entanglement treats occupation numbers of chosen single-particle modes as subsystems; it depends on the choice of mode basis, so a single particle spread over two modes counts as entangled in one basis and not in another.",
+    "sources": []
+   },
+   {
+    "text": "Particle entanglement approaches declare states with minimal Slater rank (fermions) or the analogous permanent structure (bosons) to be non-entangled, so that symmetrization alone does not count as entanglement.",
+    "sources": []
+   },
+   {
+    "text": "For fermions, the parity superselection rule restricts which local operators are physical, which changes the definition of reduced states and of local operations and gives inequivalent entanglement measures.",
+    "sources": []
+   },
+   {
+    "text": "Operational approaches define the entanglement of identical particles by what can be extracted into distinguishable registers, for example by mode splitting into separate labs.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Is the entanglement of a single photon split between two paths a resource in the same sense as that of two distinguishable particles, given that using it requires a shared phase reference?",
+   "Which definition is preserved by the operations actually available in experiments with cold atoms or photons?",
+   "Does the dependence on mode basis signal that entanglement is not an intrinsic property, or that we have not yet fixed the right subsystem algebras?",
+   "How do superselection rules for charge or particle number change the resource theory, and can a reference frame lift them?"
+  ]
+ },
+ {
+  "id": "exponential",
+  "problem": "A pure state of $n$ qubits is specified by $2^n$ complex amplitudes, while $n$ classical bits take $n$ values. Is this exponential description a feature of physical reality (the world tracks that many parameters) or of our representation (a compact calculus for predicting probabilities)? The question bears on psi-ontology, on the source of quantum computational speedups, and on what nature must store.",
+  "results": [
+   {
+    "text": "Holevo's bound limits the classical information accessible from $n$ qubits to $n$ bits, so the exponential parameter count cannot be read out directly.",
+    "sources": [
+     "holevo73"
+    ]
+   },
+   {
+    "text": "Stabilizer circuits on many qubits produce highly entangled states yet are efficiently simulable classically, and circuits with non-negative Wigner functions are too; exponential dimension alone does not yield computational power.",
+    "sources": [
+     "gott98",
+     "me12"
+    ]
+   },
+   {
+    "text": "Under the preparation-independence assumption, the PBR theorem shows that the quantum state must be ontic in any ontological model; Hardy shows that ontological models of even a single qubit require infinitely many ontic states.",
+    "sources": [
+     "pbr12",
+     "hardy04"
+    ]
+   },
+   {
+    "text": "Bernstein and Vazirani show $\\mathsf{BQP}\\subseteq\\mathsf{PSPACE}$, so the exponential state space can be simulated in polynomial space, though apparently not polynomial time.",
+    "sources": [
+     "bv97"
+    ]
+   },
+   {
+    "text": "Epistemic and QBist readings treat the state as a description of an agent's expectations, for which the exponential size is a fact about the calculus, not the world.",
+    "sources": [
+     "cfs02"
+    ]
+   }
+  ],
+  "followups": [
+   "If quantum computers deliver exponential speedups at scale, does that force realism about the amplitudes, or only about the cost of simulating them classically?",
+   "Is there any operational task whose success requires nature to store more than polynomially many parameters, beyond computational speedups?",
+   "Could holographic entropy bounds limit the effective dimension of physical Hilbert spaces, and would that change the counting?",
+   "How do the assumptions of PBR, such as preparation independence, interact with the question of whether the exponential state is real?"
+  ]
+ },
+ {
+  "id": "werner",
+  "problem": "A two-qubit Werner state $\\rho_p=p\\,|\\psi^-\\rangle\\langle\\psi^-|+(1-p)I/4$ is entangled exactly when $p>1/3$. The question is whether entanglement implies Bell nonlocality: for which $p$ can all measurement statistics on $\\rho_p$ be reproduced by a local hidden-variable model, first for projective measurements and then for general POVMs?",
+  "results": [
+   {
+    "text": "Werner constructed a local hidden-variable model for all projective measurements on $d\\otimes d$ Werner states in a range where they are entangled; for two qubits it covers $p\\le 1/2$, so states with $1/3<p\\le 1/2$ are entangled yet local for projective measurements.",
+    "sources": [
+     "werner89"
+    ]
+   },
+   {
+    "text": "The two-qubit Werner state violates the CHSH inequality if and only if $p>1/\\sqrt2$, so there is a range where no known Bell inequality is violated and no local model is known either.",
+    "sources": []
+   },
+   {
+    "text": "Local models for all POVMs were later constructed for a smaller range (Barrett, $p\\le 5/12$ for two qubits). The exact threshold for projective measurements has been bounded numerically to a narrow interval near $0.69$.",
+    "sources": []
+   },
+   {
+    "text": "Locality of a single copy is not stable: local filtering or many copies can reveal nonlocality in some states that admit local models (hidden nonlocality and activation).",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Is Bell nonlocality or entanglement the fundamental resource, given that they come apart on Werner states but each is necessary for different tasks?",
+   "Does a local model for single-copy measurements tell us anything about the state's usefulness in network or sequential scenarios?",
+   "Why does the nonlocality threshold for projective measurements resist exact determination even for two qubits, and what structure would settle it?",
+   "Is the convex-hull definition of separability the right notion of classical, or should the boundary be set by local models instead?"
+  ]
+ },
+ {
+  "id": "separability-np",
+  "problem": "Given the density matrix of a bipartite state on $\\mathbb C^{d_A}\\otimes\\mathbb C^{d_B}$, decide whether it lies in the convex hull of product states. The precise problem is a weak membership problem: decide separability up to a stated precision $\\varepsilon$, with complexity measured in the dimensions and $\\log(1/\\varepsilon)$.",
+  "results": [
+   {
+    "text": "Gurvits proved that the weak membership problem for separable states is NP-hard when the precision is exponentially small in the dimension.",
+    "sources": [
+     "gurvits03"
+    ]
+   },
+   {
+    "text": "NP-hardness was later extended to inverse-polynomial precision (Gharibian), so hardness is not merely an artefact of exponentially fine accuracy.",
+    "sources": []
+   },
+   {
+    "text": "In $2\\otimes2$ and $2\\otimes3$ the problem is easy: the positive-partial-transpose test is necessary and sufficient.",
+    "sources": [
+     "peres96",
+     "hhh96"
+    ]
+   },
+   {
+    "text": "Complete hierarchies of efficiently checkable tests exist, for example symmetric extensions (Doherty, Parrilo and Spedalieri), and quasipolynomial algorithms exist when distance is measured in weaker norms such as one-way LOCC norms.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Does the hardness reflect a physical limit on certifying entanglement, or only the difficulty of a worst-case formulation that real experiments never meet?",
+   "Which choice of distance measure makes separability tractable, and is that measure the operationally relevant one?",
+   "If the set of separable states is hard to describe, why should convex mixtures of products be the right definition of unentangled?",
+   "Do entanglement witnesses that are experimentally cheap cover the states that actually arise in physical systems?"
+  ]
+ },
+ {
+  "id": "ppt",
+  "problem": "Let $\\rho^{T_B}$ denote the partial transpose of a bipartite state. If $\\rho$ is separable then $\\rho^{T_B}\\ge0$. The question is when this necessary condition is also sufficient, and how it relates to the general characterisation of separability by positive maps.",
+  "results": [
+   {
+    "text": "Peres observed that every separable state has a positive partial transpose, giving a simple necessary condition for separability.",
+    "sources": [
+     "peres96"
+    ]
+   },
+   {
+    "text": "The Horodeckis proved that $\\rho$ is separable if and only if $(\\mathrm{id}\\otimes\\Lambda)(\\rho)\\ge0$ for every positive map $\\Lambda$; since in $2\\otimes2$ and $2\\otimes3$ every positive map is decomposable (Størmer, Woronowicz), PPT is sufficient there.",
+    "sources": [
+     "hhh96"
+    ]
+   },
+   {
+    "text": "In $2\\otimes4$ and $3\\otimes3$ there exist entangled states with positive partial transpose (P. Horodecki), so PPT is not sufficient in any larger dimension.",
+    "sources": []
+   },
+   {
+    "text": "PPT states cannot be distilled into singlets by LOCC, so PPT entangled states are bound entangled.",
+    "sources": [
+     "hhh98"
+    ]
+   }
+  ],
+  "followups": [
+   "Why does the partial transpose, which is not a physical operation, carry so much physical information?",
+   "What is the volume fraction of PPT entangled states as the dimension grows, and does it matter for typical states?",
+   "Is there a physical principle that explains why $2\\otimes2$ and $2\\otimes3$ are special, or is it an accident of positive maps in low dimension?"
+  ]
+ },
+ {
+  "id": "bound-entanglement",
+  "problem": "Entanglement distillation asks whether many copies of a state $\\rho$ can be converted by local operations and classical communication into near-perfect singlets at a positive rate. A state is bound entangled if it is entangled but its distillable entanglement is zero. The question is whether such states exist and what they are useful for.",
+  "results": [
+   {
+    "text": "The Horodeckis showed that entangled states with positive partial transpose cannot be distilled, since PPT is preserved under LOCC and tensor powers; this gives bound entangled states in $3\\otimes3$ and higher.",
+    "sources": [
+     "hhh98"
+    ]
+   },
+   {
+    "text": "Bound entanglement still has a positive entanglement cost, so it takes singlets to create these states that can never be recovered, an extreme case of irreversibility.",
+    "sources": [
+     "vc01"
+    ]
+   },
+   {
+    "text": "Bound entanglement is not useless: it can activate the distillability of other states, and some PPT states yield a secret key at a positive rate.",
+    "sources": []
+   },
+   {
+    "text": "Quantum state merging shows that conditional entropy can be negative and has an operational meaning in terms of entanglement, a useful contrast for understanding which entangled states carry usable resources.",
+    "sources": [
+     "how05"
+    ]
+   }
+  ],
+  "followups": [
+   "Is bound entanglement a sign that LOCC is the wrong class of free operations, rather than that some entanglement is inert?",
+   "Does bound entanglement occur naturally in thermal states of physical many-body systems, and at what temperatures?",
+   "What does the existence of PPT entangled states that give secret key tell us about the relation between privacy and entanglement?"
+  ]
+ },
+ {
+  "id": "npt-bound",
+  "problem": "Every PPT state is undistillable. The converse question is whether every state with a negative partial transpose (NPT) is distillable. It reduces to Werner states: an undistillable NPT state exists if and only if some NPT Werner state in $d\\otimes d$, $d\\ge3$, is undistillable.",
+  "results": [
+   {
+    "text": "The question was raised by the Horodeckis alongside the discovery of PPT bound entanglement.",
+    "sources": [
+     "hhh98"
+    ]
+   },
+   {
+    "text": "In $2\\otimes N$ every NPT state is distillable, so any NPT bound entanglement must occur in dimensions at least $3\\otimes3$.",
+    "sources": []
+   },
+   {
+    "text": "Candidate NPT Werner states have been proved $n$-copy undistillable for each fixed $n$ in shrinking parameter ranges, but not for all $n$ at once (DiVincenzo and coauthors; Dür and coauthors).",
+    "sources": []
+   },
+   {
+    "text": "If NPT bound entanglement exists, distillable entanglement would be non-additive and non-convex (Shor, Smolin and Terhal), so the conjecture is tied to the structure of entanglement measures.",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Is the difficulty in proving the conjecture due to the unbounded number of copies, and could a regularisation-free characterisation of distillability exist?",
+   "Could the question be undecidable in the computability sense, given that distillability involves a limit over $n$?",
+   "Would a proof that all NPT states are distillable make PPT the exact boundary of bound entanglement, and what would that say about the role of transposition?",
+   "Which numerical evidence, if any, distinguishes the conjecture's truth from slow but positive distillability?"
+  ]
+ },
+ {
+  "id": "tsirelson-bound",
+  "problem": "In the CHSH scenario two parties each choose one of two $\\pm1$-valued measurements; with $S=\\langle A_0B_0\\rangle+\\langle A_0B_1\\rangle+\\langle A_1B_0\\rangle-\\langle A_1B_1\\rangle$, local hidden-variable models give $|S|\\le2$ and no-signalling allows up to 4. Tsirelson asked for the maximum over quantum strategies.",
+  "results": [
+   {
+    "text": "Tsirelson proved that quantum correlations satisfy $|S|\\le2\\sqrt2$, attained by a maximally entangled two-qubit state with suitably chosen measurements.",
+    "sources": [
+     "tsir80"
+    ]
+   },
+   {
+    "text": "A short proof uses the operator identity $C^2=4I-[A_0,A_1]\\otimes[B_0,B_1]$ for the CHSH operator $C$, giving $\\|C\\|\\le2\\sqrt2$; the bound holds in both tensor-product and commuting-operator models.",
+    "sources": []
+   },
+   {
+    "text": "Maximal violation self-tests the state and measurements: any strategy achieving $2\\sqrt2$ is equivalent, up to local isometries, to the singlet with anticommuting Pauli observables.",
+    "sources": []
+   },
+   {
+    "text": "Loophole-free experiments violate the local bound of 2, consistent with the quantum prediction and not with local hidden variables.",
+    "sources": [
+     "hensen15",
+     "bell64"
+    ]
+   }
+  ],
+  "followups": [
+   "Why does the bound equal the value attained by qubits, and why do larger systems not help in this scenario?",
+   "Is the Tsirelson bound a consequence of the Hilbert-space inner product, of the complex field, or of something weaker shared with the almost-quantum set?",
+   "How tight are experimental upper bounds on $S$, and could a slight excess over $2\\sqrt2$ be detected at all?"
+  ]
+ },
+ {
+  "id": "pr-box",
+  "problem": "Popescu and Rohrlich asked whether relativistic causality, in the form of no-signalling, explains the Tsirelson bound. The PR box is the bipartite correlation $p(ab|xy)=1/2$ if $a\\oplus b=xy$ and $0$ otherwise, with binary inputs and outputs.",
+  "results": [
+   {
+    "text": "The PR box is no-signalling, yet achieves the algebraic maximum $S=4$ of CHSH, so no-signalling alone does not imply the Tsirelson bound.",
+    "sources": [
+     "pr94"
+    ]
+   },
+   {
+    "text": "The no-signalling correlations form a polytope whose non-local extreme points in the two-input two-output scenario are PR boxes up to relabelling; generalized probabilistic theories such as boxworld take them as physical.",
+    "sources": [
+     "barrett07"
+    ]
+   },
+   {
+    "text": "If PR boxes were available, every Boolean function in communication complexity could be computed with one bit of communication.",
+    "sources": [
+     "vd05"
+    ]
+   },
+   {
+    "text": "Several principles proposed to rule out PR boxes, such as information causality and macroscopic locality, do exclude them, but do not single out the quantum set.",
+    "sources": [
+     "ic09",
+     "nw10",
+     "aq15"
+    ]
+   }
+  ],
+  "followups": [
+   "Is no-signalling the right formalisation of relativistic causality for correlations, or should it be strengthened to include constraints on composition of boxes?",
+   "Which features of quantum theory, such as no-cloning or monogamy, already follow from no-signalling alone and so are not distinctively quantum?",
+   "In a theory with PR boxes, what would the dynamics and the state space of a single system look like?"
+  ]
+ },
+ {
+  "id": "info-causality",
+  "problem": "Information causality states that if Alice sends Bob $m$ classical bits, then Bob's total information about Alice's $N$ independent bits cannot exceed $m$, whatever no-signalling resources they share. The question is whether this principle explains the quantum bound on correlations.",
+  "results": [
+   {
+    "text": "Quantum and classical correlations satisfy information causality, while any no-signalling correlations exceeding the Tsirelson bound on the isotropic CHSH slice violate it; in particular PR boxes violate it maximally.",
+    "sources": [
+     "ic09"
+    ]
+   },
+   {
+    "text": "Information causality recovers part of the boundary of the quantum set beyond the CHSH slice, but it is not known to reproduce the full quantum set even in the simplest scenario.",
+    "sources": [
+     "ic09"
+    ]
+   },
+   {
+    "text": "Almost-quantum correlations are strictly larger than the quantum set; whether they satisfy information causality was not proved, though numerical evidence suggests they do.",
+    "sources": [
+     "aq15"
+    ]
+   },
+   {
+    "text": "Any bipartite principle, information causality included, cannot alone single out quantum correlations in multipartite scenarios (Gallego and coauthors).",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Is information causality a principle about correlations, or about the communication channel, and does that matter for its physical justification?",
+   "Which entropy is the right one to state the principle in a generalized probabilistic theory, and does the choice change the excluded set?",
+   "Can information causality be strengthened to a multipartite or many-copy form that reproduces the quantum set exactly?"
+  ]
+ },
+ {
+  "id": "macro-locality",
+  "problem": "Macroscopic locality asks that when many independent pairs of particles share the same correlation and only coarse-grained intensities are measured, the observed statistics admit a classical local description. The question is which non-local correlations survive this requirement of a classical macroscopic limit.",
+  "results": [
+   {
+    "text": "Navascués and Wunderlich show that the set of macroscopically local correlations is exactly the first level of the NPA semidefinite hierarchy, which strictly contains the quantum set.",
+    "sources": [
+     "nw10"
+    ]
+   },
+   {
+    "text": "Since this level already gives the Tsirelson bound $2\\sqrt2$ for CHSH, macroscopic locality excludes PR boxes and recovers the Tsirelson bound for CHSH.",
+    "sources": [
+     "nw10"
+    ]
+   },
+   {
+    "text": "Almost-quantum correlations satisfy macroscopic locality, confirming that the principle does not single out the quantum set.",
+    "sources": [
+     "aq15"
+    ]
+   }
+  ],
+  "followups": [
+   "Is the central-limit coarse-graining used to define macroscopic locality the physically right model of the classical limit?",
+   "Would a stronger macroscopic requirement, for example with sequential or adaptive coarse-grained measurements, select a smaller set?",
+   "Why should a principle about large collections of systems constrain the correlations of a single pair?"
+  ]
+ },
+ {
+  "id": "comm-complexity",
+  "problem": "In communication complexity two parties holding inputs $x$ and $y$ must compute $f(x,y)$ with as little communication as possible. Non-trivial communication complexity is the requirement that some functions need more than a constant number of bits, even with shared non-local resources. The question is which correlations violate this requirement.",
+  "results": [
+   {
+    "text": "Van Dam showed that with shared PR boxes every Boolean function can be computed with one bit of communication, making communication complexity trivial.",
+    "sources": [
+     "vd05"
+    ]
+   },
+   {
+    "text": "Brassard and coauthors extended this to noisy PR boxes: correlations winning CHSH with probability above $(3+\\sqrt6)/6\\approx0.908$ make communication complexity probabilistically trivial; the quantum maximum is $\\cos^2(\\pi/8)\\approx0.854$, so a gap remains.",
+    "sources": []
+   },
+   {
+    "text": "Almost-quantum correlations satisfy non-trivial communication complexity, so this principle cannot single out the quantum set.",
+    "sources": [
+     "aq15"
+    ]
+   }
+  ],
+  "followups": [
+   "Is the remaining gap between $0.854$ and $0.908$ closed by any communication-complexity argument, or is it intrinsic to this approach?",
+   "Why should nature prefer non-trivial communication complexity, and is the principle physical or a statement about our computational world?",
+   "Does trivial communication complexity conflict with any established physical principle, such as thermodynamics or relativity?"
+  ]
+ },
+ {
+  "id": "almost-quantum",
+  "problem": "The almost-quantum set is a set of correlations defined by a semidefinite programme (an intermediate level of the NPA hierarchy) that contains the quantum set. The question is whether known principles about bipartite correlations can distinguish it from the quantum set.",
+  "results": [
+   {
+    "text": "Navascués, Guryanova, Hoban and Acín show that almost-quantum correlations strictly contain the quantum set yet satisfy non-trivial communication complexity, no advantage for non-local computation, macroscopic locality and local orthogonality; for information causality they give numerical evidence only.",
+    "sources": [
+     "aq15"
+    ]
+   },
+   {
+    "text": "Because the almost-quantum set is characterised by a single semidefinite programme, it is easier to optimise over than the quantum set, whose membership problem is hard.",
+    "sources": [
+     "aq15"
+    ]
+   },
+   {
+    "text": "This is a no-go for the programme of recovering quantum correlations from the bipartite principles known at the time; any successful principle must exclude almost-quantum correlations.",
+    "sources": [
+     "aq15",
+     "ic09",
+     "nw10"
+    ]
+   }
+  ],
+  "followups": [
+   "Is there a physical theory, with states, dynamics and measurements, whose correlations are exactly almost-quantum?",
+   "Which multipartite or compositional principle would exclude the almost-quantum set while keeping the quantum one?",
+   "Does the existence of this set suggest that correlations alone are the wrong place to look for the axioms of quantum theory?"
+  ]
+ },
+ {
+  "id": "why-tsirelson",
+  "problem": "Quantum correlations form a convex set strictly between the local polytope and the no-signalling polytope. Is there a physical or information-theoretic principle that yields exactly this set, and in particular explains why CHSH stops at $2\\sqrt2$ rather than 4?",
+  "results": [
+   {
+    "text": "Individual principles such as information causality, macroscopic locality and non-trivial communication complexity each exclude PR boxes and parts of the super-quantum region.",
+    "sources": [
+     "ic09",
+     "nw10",
+     "vd05"
+    ]
+   },
+   {
+    "text": "The almost-quantum set satisfies all bipartite principles known in 2015, so none of them alone singles out quantum correlations.",
+    "sources": [
+     "aq15"
+    ]
+   },
+   {
+    "text": "Operational reconstructions derive the whole of quantum theory, and hence the quantum correlation set, from axioms about systems, states and transformations rather than about correlations.",
+    "sources": [
+     "hardy01",
+     "cdp11",
+     "mm11"
+    ]
+   },
+   {
+    "text": "Experimental tests can bound deviations from quantum theory in the space of generalized probabilistic theories, giving empirical rather than principled constraints.",
+    "sources": [
+     "mazurek21"
+    ]
+   }
+  ],
+  "followups": [
+   "Should the answer come from correlations alone, or must it involve dynamics, composition or measurement structure?",
+   "If an algebraic structure such as the Hilbert-space inner product fixes $2\\sqrt2$, which physical principle fixes that structure?",
+   "Could the quantum set be selected by thermodynamic or computational constraints rather than information-theoretic ones?",
+   "Is it possible that no simple principle exists, and the quantum set is an accident of the specific mathematics nature uses?"
+  ]
+ },
+ {
+  "id": "pure-entanglement",
+  "problem": "For pure bipartite states, how many maximally entangled pairs can be extracted from $n$ copies of $|\\psi\\rangle_{AB}$ by LOCC (concentration), and how many are needed to create them (dilution), as $n\\to\\infty$? The question is whether a single number governs both.",
+  "results": [
+   {
+    "text": "Bennett, Bernstein, Popescu and Schumacher showed that concentration and dilution both proceed at the rate given by the entanglement entropy $S(\\rho_A)$, so pure-state entanglement is asymptotically reversible.",
+    "sources": [
+     "bbps96"
+    ]
+   },
+   {
+    "text": "As a consequence, under natural axioms on asymptotic LOCC conversion, the entanglement entropy is the unique measure of pure bipartite entanglement.",
+    "sources": []
+   },
+   {
+    "text": "For single copies, Nielsen showed that LOCC conversion of $|\\psi\\rangle$ into $|\\phi\\rangle$ is possible exactly when the Schmidt coefficients of $|\\psi\\rangle$ are majorized by those of $|\\phi\\rangle$; this order is partial and catalysis can change it.",
+    "sources": []
+   },
+   {
+    "text": "The same reversibility fails for mixed states and for pure multipartite states, where no single number determines asymptotic convertibility.",
+    "sources": [
+     "vc01"
+    ]
+   }
+  ],
+  "followups": [
+   "Is the reversibility of pure-state entanglement a consequence of LOCC or of the asymptotic limit, and how fast does it break down at finite $n$?",
+   "Why is the von Neumann entropy of the reduced state, rather than another Rényi entropy, the governing quantity, and what changes under catalytic conversions?",
+   "Does the analogy with thermodynamics, where entropy also governs reversible conversions, rest on a shared mathematical structure?"
+  ]
+ },
+ {
+  "id": "irreversibility",
+  "problem": "For mixed bipartite states define the entanglement cost $E_C$, the rate of singlets needed to create the state by LOCC, and the distillable entanglement $E_D$, the rate of singlets extractable from it. The question is whether $E_C=E_D$ in general, as for pure states, or whether entanglement manipulation is irreversible.",
+  "results": [
+   {
+    "text": "Vidal and Cirac showed that some states, including bound entangled ones, have $E_D=0$ but $E_C>0$, so mixed-state entanglement manipulation under LOCC is irreversible.",
+    "sources": [
+     "vc01"
+    ]
+   },
+   {
+    "text": "Entanglement cost equals the regularised entanglement of formation (Hayden, Horodecki and Terhal); since entanglement of formation is not additive (Hastings), the regularisation is genuinely needed.",
+    "sources": []
+   },
+   {
+    "text": "Bound entangled states give the extreme case, where creating the state costs entanglement and nothing can be distilled back.",
+    "sources": [
+     "hhh98"
+    ]
+   },
+   {
+    "text": "Whether a larger class of free operations, such as non-entangling or asymptotically non-entangling maps, restores reversibility has been studied; it has been argued that irreversibility persists even under all non-entangling operations (Lami and Regula).",
+    "sources": []
+   }
+  ],
+  "followups": [
+   "Is irreversibility a property of entanglement itself, or of the choice of LOCC as the class of free operations?",
+   "Which entanglement measure, if any, plays the role of a thermodynamic entropy for mixed states?",
+   "How does irreversibility at the asymptotic level appear in finite-size protocols with realistic error tolerances?",
+   "Does the absence of a unique measure for mixed states show that entanglement is a family of resources rather than one?"
+  ]
+ }
+]

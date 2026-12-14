@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Negativity as a resource · Quantum foundations</title>
+<meta name="description" content="Circuits whose states and operations have non-negative Wigner functions can be simulated efficiently on a classical computer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111315);--ink:light-dark(#15171a,#e9eaec);--mut:light-dark(#5b5f66,#a2a7ae);--rule:light-dark(#e1e3e6,#2c2f34);--soft:light-dark(#f4f5f6,#1a1d21);--acc:light-dark(#0d7680,#5cc0c8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main,nav.top,footer{max-width:780px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+nav.top{display:flex;flex-wrap:wrap;gap:4px 10px;padding-top:24px;font-size:14px;color:var(--mut)}
+a{color:var(--acc);text-underline-offset:2px}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08}
+h1{font-size:clamp(32px,5vw,46px);margin:14px 0 12px}
+h2{font-size:24px;margin:40px 0 10px;padding-top:14px;border-top:1px solid var(--rule)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--mut)}
+.lede{font-size:19px;margin:0}
+.caveat{background:var(--soft);border-radius:8px;padding:14px 16px;margin-top:18px;font-size:16px}
+.caveat b{display:block;font-size:14px;color:var(--mut);font-weight:600;margin-bottom:2px}
+ul.res{list-style:none;padding:0;margin:0}
+ul.res li{padding:12px 0;border-bottom:1px solid var(--rule)}
+ul.res li:last-child{border-bottom:0}
+sup a{text-decoration:none;font-size:13px;padding:0 1px}
+ol.fu{padding-left:24px;margin:0}
+ol.fu li{margin:10px 0;padding-left:4px}
+ol.fu li::marker{color:var(--acc);font-weight:600}
+ol.refs{padding-left:24px;font-size:15px;color:var(--mut)}
+ol.refs li{margin:6px 0}
+.rel{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.rel a{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule);border-radius:99px;padding:6px 12px;font-size:15px;color:var(--ink);text-decoration:none;min-height:40px}
+.rel a:hover{border-color:var(--acc)}
+.pn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:48px 0 0;padding-top:16px;border-top:1px solid var(--rule);font-size:15px}
+.pn a{text-decoration:none}.pn span{display:block;color:var(--mut);font-size:13px}.pn .n{text-align:right}
+footer{color:var(--mut);font-size:14px;padding-top:28px;padding-bottom:40px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{text-align:left;padding:9px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mut)}
+.scroll{overflow-x:auto}
+.katex{font-size:1.05em}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Breadcrumb"><a href="../../">Quantum foundations map</a><span>›</span><a href="../">All nodes</a><span>›</span><span>States &amp; observables</span></nav>
+<main>
+<h1>Negativity as a resource</h1>
+<p class="pill"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg> Established · Proved, derived or demonstrated, with a source.</p>
+<p class="lede" style="margin-top:14px">Circuits whose states and operations have non-negative Wigner functions can be simulated efficiently on a classical computer.<sup><a href="#ref-1">[1]</a></sup></p>
+<div class="caveat"><b>What it does not say</b>Shown for specific settings (odd dimensions, continuous variables); negativity is necessary there, not sufficient.</div>
+<p style="font-size:15px;color:var(--mut);margin-top:14px">From questions.md §4: States · <a href="../../#wigner-negativity">Show on the map</a></p>
+
+<h2>Problem statement</h2>
+<p>Quasi-probability representations, such as the Wigner function on phase space for continuous variables or Gross&#x27;s discrete Wigner function for qudits of odd dimension, assign real but possibly negative weights to phase-space points. The question is whether negativity of these representations is what separates efficiently simulable quantum computations from those that can outperform classical computers, and under what precise conditions.</p>
+
+<h2>Known results</h2>
+<ul class="res"><li>Mari and Eisert showed that if the initial state, every operation and every measurement in a circuit have non-negative Wigner representations, the output distribution can be sampled efficiently by a classical algorithm. Negativity somewhere in the circuit is therefore necessary for a speed-up in this setting.<sup><a href="#ref-1">[1]</a></sup></li><li>For odd-dimensional qudits, the pure states with non-negative discrete Wigner functions are exactly the stabilizer states (a discrete Hudson theorem), and Clifford operations preserve non-negativity, which places the Gottesman–Knill theorem inside the negativity picture. In the continuous-variable case, Hudson&#x27;s theorem says the pure states with non-negative Wigner function are exactly the Gaussian states.<sup><a href="#ref-2">[2]</a></sup></li><li>For qudits of odd prime dimension, Wigner negativity of a magic state is equivalent to its contextuality with respect to stabilizer measurements, so the two candidate resources coincide in that setting.<sup><a href="#ref-3">[3]</a></sup></li><li>Negativity is not sufficient for hardness: there are classically simulable circuits involving states with negative Wigner function, and for qubits there is no single Wigner function with all the properties of the odd-dimensional one, so the picture does not transfer directly.</li></ul>
+
+<h2>Follow-up questions</h2>
+<ol class="fu"><li>Wigner functions are not unique; if a different quasi-probability representation removes the negativity, what is the representation-independent quantity that measures the resource?</li><li>Does the necessity of negativity bear on foundations at all, or only on the efficiency of one family of simulation algorithms?</li><li>Why does the qubit case break the odd-dimension picture, and does this point to dimension two being special in the foundations rather than merely technically awkward?</li><li>Can the amount of negativity (for example the sum of absolute values of the quasi-probabilities) be turned into a tight cost of classical simulation, and is that cost monotone under the free operations of a resource theory?</li></ol>
+
+<h2>Related nodes</h2><ul class="rel"><li><a href="../pbr/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>PBR theorem</a></li><li><a href="../excess-baggage/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Ontological excess baggage</a></li><li><a href="../what-state/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-5.75L5.75,0L0,5.75L-5.75,0Z" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.6"/></svg>What is a quantum state?</a></li><li><a href="../hjw/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Ensembles of one density matrix</a></li><li><a href="../purification/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Purification</a></li><li><a href="../singular-states/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.8"/></svg>Singular states</a></li><li><a href="../gns/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>States as functionals (GNS)</a></li></ul>
+
+<h2>Sources</h2><ol class="refs"><li id=ref-1>Mari &amp; Eisert (2012). <i>Positive Wigner functions render classical simulation of quantum computation efficient</i>. Phys. Rev. Lett. 109, 230503 (2012).</li><li id=ref-2>Gottesman (1998). <i>The Heisenberg representation of quantum computers</i>. arXiv:quant-ph/9807006.</li><li id=ref-3>Howard, Wallman, Veitch &amp; Emerson (2014). <i>Contextuality supplies the magic for quantum computation</i>. Nature 510, 351 (2014).</li></ol>
+
+<nav class="pn" aria-label="Neighbouring nodes in this branch">
+<div><a href="../purification/"><span>Previous</span>Purification</a></div>
+<div class="n"><a href="../singular-states/"><span>Next</span>Singular states</a></div>
+</nav>
+</main>
+<footer><p>Part of the <a href="../../">quantum foundations map</a>. Built from data/map.json and data/content by build_problems.py; statuses summarise the cited literature, not a verdict on interpretation.</p></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>{try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}}</script>
+</body>
+</html>

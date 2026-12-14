@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jordan algebra classification · Quantum foundations</title>
+<meta name="description" content="Finite-dimensional formally real Jordan algebras are sums of self-adjoint matrices over R, C or H, spin factors, and one exceptional algebra.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111315);--ink:light-dark(#15171a,#e9eaec);--mut:light-dark(#5b5f66,#a2a7ae);--rule:light-dark(#e1e3e6,#2c2f34);--soft:light-dark(#f4f5f6,#1a1d21);--acc:light-dark(#0d7680,#5cc0c8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main,nav.top,footer{max-width:780px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+nav.top{display:flex;flex-wrap:wrap;gap:4px 10px;padding-top:24px;font-size:14px;color:var(--mut)}
+a{color:var(--acc);text-underline-offset:2px}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08}
+h1{font-size:clamp(32px,5vw,46px);margin:14px 0 12px}
+h2{font-size:24px;margin:40px 0 10px;padding-top:14px;border-top:1px solid var(--rule)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--mut)}
+.lede{font-size:19px;margin:0}
+.caveat{background:var(--soft);border-radius:8px;padding:14px 16px;margin-top:18px;font-size:16px}
+.caveat b{display:block;font-size:14px;color:var(--mut);font-weight:600;margin-bottom:2px}
+ul.res{list-style:none;padding:0;margin:0}
+ul.res li{padding:12px 0;border-bottom:1px solid var(--rule)}
+ul.res li:last-child{border-bottom:0}
+sup a{text-decoration:none;font-size:13px;padding:0 1px}
+ol.fu{padding-left:24px;margin:0}
+ol.fu li{margin:10px 0;padding-left:4px}
+ol.fu li::marker{color:var(--acc);font-weight:600}
+ol.refs{padding-left:24px;font-size:15px;color:var(--mut)}
+ol.refs li{margin:6px 0}
+.rel{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.rel a{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule);border-radius:99px;padding:6px 12px;font-size:15px;color:var(--ink);text-decoration:none;min-height:40px}
+.rel a:hover{border-color:var(--acc)}
+.pn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:48px 0 0;padding-top:16px;border-top:1px solid var(--rule);font-size:15px}
+.pn a{text-decoration:none}.pn span{display:block;color:var(--mut);font-size:13px}.pn .n{text-align:right}
+footer{color:var(--mut);font-size:14px;padding-top:28px;padding-bottom:40px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{text-align:left;padding:9px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mut)}
+.scroll{overflow-x:auto}
+.katex{font-size:1.05em}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Breadcrumb"><a href="../../">Quantum foundations map</a><span>›</span><a href="../">All nodes</a><span>›</span><span>States &amp; observables</span></nav>
+<main>
+<h1>Jordan algebra classification</h1>
+<p class="pill"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg> Established · Proved, derived or demonstrated, with a source.</p>
+<p class="lede" style="margin-top:14px">Finite-dimensional formally real Jordan algebras are sums of self-adjoint matrices over R, C or H, spin factors, and one exceptional algebra.<sup><a href="#ref-1">[1]</a></sup></p>
+<div class="caveat"><b>What it does not say</b>It narrows the options but does not single out the complex case.</div>
+<p style="font-size:15px;color:var(--mut);margin-top:14px">From questions.md §5: Observables · <a href="../../#jordan">Show on the map</a></p>
+
+<h2>Problem statement</h2>
+<p>Observables are self-adjoint, but the product $AB$ of two self-adjoint operators is self-adjoint only if they commute; the symmetrised product $A\circ B=\tfrac12(AB+BA)$ always is. Jordan, von Neumann and Wigner asked which finite-dimensional algebras with a commutative, power-associative product satisfying the formally real condition ($\sum_i a_i^2=0$ implies all $a_i=0$) can serve as algebras of observables.</p>
+
+<h2>Known results</h2>
+<ul class="res"><li>Every finite-dimensional formally real Jordan algebra is a direct sum of simple ones, each of which is the Hermitian $n\times n$ matrices over the reals, complex numbers or quaternions, a spin factor, or the exceptional algebra of $3\times 3$ Hermitian octonionic matrices.<sup><a href="#ref-1">[1]</a></sup></li><li>The exceptional algebra cannot be embedded in any associative algebra, so it has no Hilbert space representation; the other cases can be realised by operators on real, complex or quaternionic Hilbert spaces.<sup><a href="#ref-1">[1]</a></sup></li><li>By the Koecher–Vinberg theorem, finite-dimensional formally real Jordan algebras correspond exactly to cones that are homogeneous and self-dual, which lets the classification be reached from convex state-space geometry in generalised probabilistic theories.</li><li>Among the options, complex quantum theory is singled out by additional requirements on composite systems, such as local tomography; real-vector-space theory violates local tomography, and real quantum theory with the standard tensor-product composition has been tested and refuted experimentally.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-3">[3]</a></sup></li></ul>
+
+<h2>Follow-up questions</h2>
+<ol class="fu"><li>Why should the observable algebra be formally real; is this a consequence of positivity of probabilities or a separate assumption?</li><li>The Jordan product encodes only the symmetric part of $AB$; where does the commutator, and with it the link to dynamics, come from in a purely Jordan-algebraic theory?</li><li>Spin factors describe &#x27;qubits&#x27; with Bloch balls of any dimension; which physical principle rules out a Bloch ball of dimension other than three?</li><li>Is there any consistent way to compose the exceptional algebra with other systems, and if not, is that a principled reason to exclude it?</li></ol>
+
+<h2>Related nodes</h2><ul class="rel"><li><a href="../pt-symmetry/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.3"/><path d="M0,-4.6A4.6,4.6 0 0 1 0,4.6Z" fill="var(--ink)"/></svg>Is self-adjointness needed?</a></li><li><a href="../kochen-specker/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-4.6,-4.6L4.6,4.6M4.6,-4.6L-4.6,4.6" stroke="var(--ink)" stroke-width="1.8"/></svg>Kochen–Specker</a></li><li><a href="../bell/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-4.6,-4.6L4.6,4.6M4.6,-4.6L-4.6,4.6" stroke="var(--ink)" stroke-width="1.8"/></svg>Bell nonlocality</a></li><li><a href="../which-assumption/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-5.75L5.75,0L0,5.75L-5.75,0Z" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.6"/></svg>Which assumption to drop?</a></li><li><a href="../contextuality-magic/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Contextuality supplies magic</a></li></ul>
+
+<h2>Sources</h2><ol class="refs"><li id=ref-1>Jordan, von Neumann &amp; Wigner (1934). <i>On an algebraic generalization of the quantum mechanical formalism</i>. Ann. Math. 35, 29 (1934).</li><li id=ref-2>Hardy &amp; Wootters (2012). <i>Limited holism and real-vector-space quantum theory</i>. Found. Phys. 42, 454 (2012).</li><li id=ref-3>Renou et al. (2021). <i>Quantum theory based on real numbers can be experimentally falsified</i>. Nature 600, 625 (2021).</li></ol>
+
+<nav class="pn" aria-label="Neighbouring nodes in this branch">
+<div><a href="../gns/"><span>Previous</span>States as functionals (GNS)</a></div>
+<div class="n"><a href="../pt-symmetry/"><span>Next</span>Is self-adjointness needed?</a></div>
+</nav>
+</main>
+<footer><p>Part of the <a href="../../">quantum foundations map</a>. Built from data/map.json and data/content by build_problems.py; statuses summarise the cited literature, not a verdict on interpretation.</p></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>{try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}}</script>
+</body>
+</html>

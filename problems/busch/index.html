@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gleason for POVMs · Quantum foundations</title>
+<meta name="description" content="Taking POVM effects as the events, the Born rule follows in every dimension, including two.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111315);--ink:light-dark(#15171a,#e9eaec);--mut:light-dark(#5b5f66,#a2a7ae);--rule:light-dark(#e1e3e6,#2c2f34);--soft:light-dark(#f4f5f6,#1a1d21);--acc:light-dark(#0d7680,#5cc0c8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main,nav.top,footer{max-width:780px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+nav.top{display:flex;flex-wrap:wrap;gap:4px 10px;padding-top:24px;font-size:14px;color:var(--mut)}
+a{color:var(--acc);text-underline-offset:2px}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08}
+h1{font-size:clamp(32px,5vw,46px);margin:14px 0 12px}
+h2{font-size:24px;margin:40px 0 10px;padding-top:14px;border-top:1px solid var(--rule)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--mut)}
+.lede{font-size:19px;margin:0}
+.caveat{background:var(--soft);border-radius:8px;padding:14px 16px;margin-top:18px;font-size:16px}
+.caveat b{display:block;font-size:14px;color:var(--mut);font-weight:600;margin-bottom:2px}
+ul.res{list-style:none;padding:0;margin:0}
+ul.res li{padding:12px 0;border-bottom:1px solid var(--rule)}
+ul.res li:last-child{border-bottom:0}
+sup a{text-decoration:none;font-size:13px;padding:0 1px}
+ol.fu{padding-left:24px;margin:0}
+ol.fu li{margin:10px 0;padding-left:4px}
+ol.fu li::marker{color:var(--acc);font-weight:600}
+ol.refs{padding-left:24px;font-size:15px;color:var(--mut)}
+ol.refs li{margin:6px 0}
+.rel{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.rel a{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule);border-radius:99px;padding:6px 12px;font-size:15px;color:var(--ink);text-decoration:none;min-height:40px}
+.rel a:hover{border-color:var(--acc)}
+.pn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:48px 0 0;padding-top:16px;border-top:1px solid var(--rule);font-size:15px}
+.pn a{text-decoration:none}.pn span{display:block;color:var(--mut);font-size:13px}.pn .n{text-align:right}
+footer{color:var(--mut);font-size:14px;padding-top:28px;padding-bottom:40px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{text-align:left;padding:9px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mut)}
+.scroll{overflow-x:auto}
+.katex{font-size:1.05em}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Breadcrumb"><a href="../../">Quantum foundations map</a><span>›</span><a href="../">All nodes</a><span>›</span><span>Measurement &amp; probability</span></nav>
+<main>
+<h1>Gleason for POVMs</h1>
+<p class="pill"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg> Established · Proved, derived or demonstrated, with a source.</p>
+<p class="lede" style="margin-top:14px">Taking POVM effects as the events, the Born rule follows in every dimension, including two.<sup><a href="#ref-1">[1]</a></sup></p>
+<div class="caveat"><b>What it does not say</b>Assuming POVMs and effect-only dependence already does much of the work.</div>
+<p style="font-size:15px;color:var(--mut);margin-top:14px">From questions.md §6: Measurement and the Born rule · <a href="../../#busch">Show on the map</a></p>
+
+<h2>Problem statement</h2>
+<p>Take as events the effects $E$ on $\mathcal H$, operators with $0\le E\le I$, which are the elements of POVMs. Suppose $v$ assigns to each effect a number in $[0,1]$ with $v(I)=1$ and $v(\sum_i E_i)=\sum_i v(E_i)$ whenever $\sum_i E_i\le I$. Must $v(E)=\operatorname{tr}(\rho E)$, and does this hold in every dimension including two?</p>
+
+<h2>Known results</h2>
+<ul class="res"><li>Every such generalized probability measure on the effects of a separable Hilbert space has the form $\operatorname{tr}(\rho E)$ for a unique density operator $\rho$, in any dimension, including $\dim\mathcal H=2$.<sup><a href="#ref-1">[1]</a></sup></li><li>The proof is short: additivity forces $v(qE)=q\,v(E)$ for rational $q$, positivity gives monotonicity and hence real homogeneity, and $v$ extends to a positive linear functional on self-adjoint operators, which in finite dimensions is $\operatorname{tr}(\rho\,\cdot)$. The heavy geometric step of Gleason&#x27;s proof is avoided.<sup><a href="#ref-1">[1]</a></sup></li><li>The result assumes that all effects are physically available as outcomes and that $v(E)$ depends only on $E$ and not on the POVM containing it. Non-contextuality for effects is a stronger assumption than for projections, because an effect sits in far more measurement contexts, so linearity is in effect assumed rather than derived.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></li><li>In the language of generalized probabilistic theories, the result says states are exactly the normalized positive linear functionals on the effect space; the same argument works in any theory whose effects form a cone in a finite-dimensional ordered vector space.<sup><a href="#ref-3">[3]</a></sup></li></ul>
+
+<h2>Follow-up questions</h2>
+<ol class="fu"><li>If additivity over all POVMs already implies linearity, is the Busch theorem a derivation of the Born rule or a restatement of the assumption that states are linear functionals on effects?</li><li>Can every effect in $\dim 2$ actually be realized as an outcome by a physical procedure, and if only a subset of effects is realizable, which subsets still force trace form?</li><li>Does Naimark dilation turn the POVM version back into Gleason&#x27;s projective version on a larger space, and if so why does dimension two cease to be a problem there?</li><li>What is the weakest form of additivity, for example only over POVMs with at most three outcomes, under which the conclusion still holds?</li></ol>
+
+<h2>Related nodes</h2><ul class="rel"><li><a href="../gleason/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Gleason&#x27;s theorem</a></li><li><a href="../decision-born/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-5.75L5.75,0L0,5.75L-5.75,0Z" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.6"/></svg>Born rule from decisions</a></li><li><a href="../envariance/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-5.75L5.75,0L0,5.75L-5.75,0Z" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.6"/></svg>Born rule from envariance</a></li><li><a href="../third-order/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>No third-order interference</a></li><li><a href="../born-exact/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.8"/></svg>Is the Born rule exact?</a></li><li><a href="../naimark/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>Naimark dilation</a></li><li><a href="../povm-realizable/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.8"/></svg>Is every POVM realizable?</a></li><li><a href="../luders/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.3"/><path d="M0,-4.6A4.6,4.6 0 0 1 0,4.6Z" fill="var(--ink)"/></svg>Lüders rule</a></li><li><a href="../instruments/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4.6" fill="var(--ink)"/></svg>CP instruments = models</a></li><li><a href="../collapse/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-5.75L5.75,0L0,5.75L-5.75,0Z" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.6"/></svg>Is collapse physical?</a></li><li><a href="../diosi-penrose/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-4.6,-4.6L4.6,4.6M4.6,-4.6L-4.6,4.6" stroke="var(--ink)" stroke-width="1.8"/></svg>Parameter-free DP collapse</a></li><li><a href="../frauchiger-renner/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-4.6,-4.6L4.6,4.6M4.6,-4.6L-4.6,4.6" stroke="var(--ink)" stroke-width="1.8"/></svg>Frauchiger–Renner</a></li><li><a href="../local-friendliness/"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-4.6,-4.6L4.6,4.6M4.6,-4.6L-4.6,4.6" stroke="var(--ink)" stroke-width="1.8"/></svg>Local friendliness</a></li></ul>
+
+<h2>Sources</h2><ol class="refs"><li id=ref-1>Busch (2003). <i>Quantum states and generalized observables: a simple proof of Gleason&#x27;s theorem</i>. Phys. Rev. Lett. 91, 120403 (2003).</li><li id=ref-2>Gleason (1957). <i>Measures on the closed subspaces of a Hilbert space</i>. J. Math. Mech. 6, 885 (1957).</li><li id=ref-3>Barrett (2007). <i>Information processing in generalized probabilistic theories</i>. Phys. Rev. A 75, 032304 (2007).</li></ol>
+
+<nav class="pn" aria-label="Neighbouring nodes in this branch">
+<div><a href="../gleason/"><span>Previous</span>Gleason&#x27;s theorem</a></div>
+<div class="n"><a href="../decision-born/"><span>Next</span>Born rule from decisions</a></div>
+</nav>
+</main>
+<footer><p>Part of the <a href="../../">quantum foundations map</a>. Built from data/map.json and data/content by build_problems.py; statuses summarise the cited literature, not a verdict on interpretation.</p></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>{try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}}</script>
+</body>
+</html>
