@@ -1,4 +1,4 @@
-# Publishes the research map at https://quantumresearch.center/foundations/ (the organization site's domain
+# Publishes the research map (index.html) at https://quantumresearch.center/foundations/ (the organization site's domain
 # serves every project site of the organization under its repository name).
 name: Deploy to GitHub Pages
 
@@ -24,7 +24,7 @@ jobs:
       - name: Collect site files
         run: |
           mkdir _site
-          cp map/index.html _site/index.html
+          cp index.html _site/index.html
           cp questions.md _site/
           touch _site/.nojekyll
       - uses: actions/configure-pages@v6
