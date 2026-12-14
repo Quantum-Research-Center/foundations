@@ -76,6 +76,8 @@ svg#map.drag{cursor:grabbing}
 .browse ul{list-style:none;margin:0;padding:0}
 .browse button{display:grid;grid-template-columns:16px 1fr;gap:8px;width:100%;text-align:left;background:none;border:0;color:inherit;font:15px/1.4 Inter,sans-serif;padding:7px 2px;cursor:pointer;border-radius:4px}
 .browse button:hover{background:var(--soft)}
+.browse li{padding-bottom:6px}
+.browse .rp{display:inline-block;margin-left:26px;font-size:13px;color:var(--acc);text-underline-offset:2px;padding:2px 0}
 .browse svg,.legend svg,.meta svg{margin-top:3px;flex:none}
 .lede{color:var(--mut);max-width:68ch;margin:0}
 .lit{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:0 40px}
@@ -373,7 +375,7 @@ $("q").oninput=e=>{state.q=e.target.value.trim().toLowerCase();draw()};
 
 $("stats").innerHTML=`<b>${N.length}</b> claims and questions · <b>${N.filter(n=>FR.has(n.st)).length}</b> on the frontier · <b>${srcIds.length}</b> sources`;
 
-$("browse").innerHTML=B.map(([key,name])=>`<div><h3>${esc(name)}<span>${br[key].ns.length}</span></h3><ul>${br[key].ns.map(n=>`<li><button data-id="${n.id}">${icon(n.st)}<span>${esc(n.c)}</span></button></li>`).join("")}</ul></div>`).join("");
+$("browse").innerHTML=B.map(([key,name])=>`<div><h3>${esc(name)}<span>${br[key].ns.length}</span></h3><ul>${br[key].ns.map(n=>`<li><button data-id="${n.id}">${icon(n.st)}<span>${esc(n.c)}</span></button><a class="rp" href="problems/${n.id}/" aria-label="Research page: ${esc(n.l)}">Research page →</a></li>`).join("")}</ul></div>`).join("");
 $("browse").addEventListener("click",e=>{const b=e.target.closest("[data-id]");if(b)select(b.dataset.id,true)});
 
 $("lit").innerHTML=srcIds.map(s=>{const c=N.filter(n=>n.src.includes(s)).length;return `<li><span class="yr">${S[s][0]}</span><div><div class="t">${esc(S[s][2])}</div><div class="r">${esc(S[s][1])} · ${esc(S[s][3])}</div><button class="srcbtn" data-src="${s}">Show its ${c} result${c>1?"s":""} on the map</button></div></li>`}).join("");
