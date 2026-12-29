@@ -1,0 +1,14 @@
+{
+  "title": "Quantum foundations",
+  "objective": "To study and build the mathematical foundations of quantum mechanics and information theory from first principles. Each structure, from the complex numbers to the tensor product, has to earn its place: what does it make possible, and what is lost without it?",
+  "description": "A map of the mathematical foundations of quantum information, from inner products and distances to the assumptions behind quantum mechanics.",
+  "places": [
+    "hilbert-space",
+    "inner-product",
+    "state-vectors",
+    "observables",
+    "born-rule",
+    "tensor-product",
+    "time-evolution"
+  ]
+}
