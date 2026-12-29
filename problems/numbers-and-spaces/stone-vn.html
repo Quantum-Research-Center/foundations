@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stone–von Neumann uniqueness · Quantum foundations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=stone-vn">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Numbers &amp; spaces</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Numbers &amp; spaces</div>
+<h1>Stone–von Neumann uniqueness</h1>
+<p class="claim">For finitely many degrees of freedom, all irreducible representations of the Weyl relations are unitarily equivalent.<sup><a href="#ref-1">[1]</a></sup></p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Given a system with n canonical degrees of freedom, is the Hilbert-space representation of the canonical commutation relations unique? The Stone–von Neumann theorem answers this for the Weyl form. The question is when uniqueness holds, and what physics enters when it fails.</p>
+<p class="note"><span class="lbl">The question behind it</span> Infinite dimensions, continuity, and limits (<a href="../../questions.md">questions.md</a>, section 13)</p></section>
+<section id="known"><h2>What is known</h2><ul class="res">
+<li>For finitely many degrees of freedom, every irreducible strongly continuous representation of the Weyl relations is unitarily equivalent to the Schrödinger representation on $L^2(\mathbb{R}^n)$.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></li>
+<li>For infinitely many degrees of freedom, as in quantum field theory and the thermodynamic limit, there are uncountably many unitarily inequivalent representations, such as Fock and non-Fock ones. Choosing one is a physical input.</li>
+<li>Uniqueness also fails if configuration space is not $\mathbb{R}^n$: for a particle on a circle, inequivalent representations are labelled by an angle that has the physical meaning of an Aharonov–Bohm flux.</li>
+<li>The finite-dimensional analogue holds: the discrete Heisenberg–Weyl group has an essentially unique irreducible representation of dimension d for each nontrivial central character.</li>
+</ul></section>
+<section id="limits"><h2>What it does not say</h2><p>It fails for infinitely many degrees of freedom, as in field theory and the thermodynamic limit.</p></section>
+<section id="directions"><h2>Research directions</h2><ol class="dirs">
+<li><p>When uniqueness fails, as in field theory, is there a principled way to pick the right representation, or does the representation encode the physical vacuum and so become part of the state?</p></li>
+<li><p>Does the algebraic approach, which works with the abstract algebra and lets representations come from states via GNS, make Hilbert space a derived concept rather than a basic one?</p></li>
+<li><p>Is the uniqueness theorem the real reason quantum mechanics feels representation-independent, and does quantum information need anything stronger?</p></li>
+<li><p>Do inequivalent representations have any operational meaning in a quantum information task, for example as distinct resources?</p></li>
+</ol></section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../numbers-and-spaces/need-infinite.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Does QI need infinite dimensions?</span><small>Numbers &amp; spaces</small></a></li>
+<li><a href="../numbers-and-spaces/ccr-unbounded.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>CCR need unbounded operators</span><small>Numbers &amp; spaces</small></a></li>
+<li><a href="../states-and-observables/gns.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>States as functionals (GNS)</span><small>States &amp; observables</small></a></li>
+<li><a href="../dynamics-and-information/stone.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Stone&#x27;s theorem</span><small>Dynamics &amp; information</small></a></li>
+<li><a href="../dynamics-and-information/time-operator.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-3.2,-3.2L3.2,3.2M3.2,-3.2L-3.2,3.2" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg><span>No time operator</span><small>Dynamics &amp; information</small></a></li>
+</ul></section>
+<section><h2>Sources</h2><ol class="srcs">
+<li id="ref-1">von Neumann (1931). <i>Die Eindeutigkeit der Schrödingerschen Operatoren</i>. Math. Ann. 104, 570 (1931)</li>
+<li id="ref-2">Stone (1932). <i>On one-parameter unitary groups in Hilbert space</i>. Ann. Math. 33, 643 (1932)</li>
+</ol></section>
+</main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
+</body>
+</html>

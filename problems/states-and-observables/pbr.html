@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PBR theorem · Quantum foundations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=pbr">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">States &amp; observables</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">States &amp; observables</div>
+<h1>PBR theorem</h1>
+<p class="claim">If independently prepared systems have independent physical states, the quantum state cannot be merely knowledge about an underlying physical state.<sup><a href="#ref-1">[1]</a></sup></p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">In an ontological model each preparation of a pure state $|\psi\rangle$ induces a probability distribution $\mu_\psi$ over ontic states $\lambda$, and measurement statistics depend only on $\lambda$. The model is $\psi$-epistemic if some pair of distinct pure states have distributions that overlap, so that a single $\lambda$ is compatible with both. The question is whether quantum predictions, together with the assumption that independently prepared systems have independent ontic states (preparation independence), allow any $\psi$-epistemic model.</p>
+<p class="note"><span class="lbl">The question behind it</span> States (<a href="../../questions.md">questions.md</a>, section 4)</p></section>
+<section id="known"><h2>What is known</h2><ul class="res">
+<li>Under preparation independence, any ontological model reproducing quantum statistics must assign non-overlapping distributions to every pair of distinct pure states, so the pure state is a function of the ontic state ($\psi$-ontic). For $|0\rangle$ and $|+\rangle$ the proof uses two copies and an entangled four-outcome measurement; for states closer together more copies are needed.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>The argument is robust to small noise: approximate versions bound the overlap of the distributions in terms of the experimental error, which is what makes laboratory tests of the theorem meaningful.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Dropping preparation independence reopens the door: $\psi$-epistemic models reproducing all quantum statistics for pure states have been constructed in every finite dimension. What fails in dimension three or more is maximal $\psi$-epistemicity, where the overlap would fully account for the quantum indistinguishability of states, ruled out by Kochen–Specker-type arguments.</li>
+<li>Related results reach $\psi$-ontic conclusions from different premises, for example the claim that no extension of quantum theory improves its predictions given a free-choice assumption.<sup><a href="#ref-2">[2]</a></sup></li>
+</ul></section>
+<section id="limits"><h2>What it does not say</h2><p>It drops if preparation independence is denied, and does not touch views that reject ontological models altogether.</p></section>
+<section id="directions"><h2>Research directions</h2><ol class="dirs">
+<li><p>Preparation independence is a claim about ontic states of systems that never interacted; what physical principle, if any, justifies it beyond its role in classical statistics?</p></li>
+<li><p>If the ontic state of a joint system need not factorise even for product preparations, does that move the PBR argument into the same territory as Bell&#x27;s locality assumption?</p></li>
+<li><p>How large an overlap between $\mu_\psi$ and $\mu_\phi$ do current experiments actually exclude, and does any realistic noise level leave a quantitatively meaningful $\psi$-epistemic model alive?</p></li>
+<li><p>Does the theorem tell a QBist or an operationalist anything, given that they reject the ontological-model framework it is stated in?</p></li>
+<li><p>Is the dichotomy between $\psi$-ontic and $\psi$-epistemic itself well posed for mixed states, or for systems described only by an algebra of observables rather than a Hilbert space?</p></li>
+</ol></section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../states-and-observables/what-state.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-4.8L4.8,0L0,4.8L-4.8,0Z" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>What is a quantum state?</span><small>States &amp; observables</small></a></li>
+<li><a href="../measurement-and-probability/probability-interp.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-4.8L4.8,0L0,4.8L-4.8,0Z" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>Which kind of probability?</span><small>Measurement &amp; probability</small></a></li>
+<li><a href="../composition-and-correlation/exponential.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-4.8L4.8,0L0,4.8L-4.8,0Z" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>Is the exponential space real?</span><small>Composition &amp; correlation</small></a></li>
+<li><a href="../dynamics-and-information/it-from-bit.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-4.8L4.8,0L0,4.8L-4.8,0Z" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>It from bit?</span><small>Dynamics &amp; information</small></a></li>
+<li><a href="../reconstructions-and-tests/complete.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Is quantum theory complete?</span><small>Reconstructions &amp; tests</small></a></li>
+<li><a href="../reconstructions-and-tests/no-extension.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-3.2,-3.2L3.2,3.2M3.2,-3.2L-3.2,3.2" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg><span>No better extension</span><small>Reconstructions &amp; tests</small></a></li>
+</ul></section>
+<section><h2>Sources</h2><ol class="srcs">
+<li id="ref-1">Pusey, Barrett &amp; Rudolph (2012). <i>On the reality of the quantum state</i>. Nat. Phys. 8, 475 (2012)</li>
+<li id="ref-2">Colbeck &amp; Renner (2011). <i>No extension of quantum theory can have improved predictive power</i>. Nat. Commun. 2, 411 (2011)</li>
+</ol></section>
+</main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
+</body>
+</html>

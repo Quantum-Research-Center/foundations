@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is every POVM realizable? · Quantum foundations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=povm-realizable">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Measurement &amp; probability</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Measurement &amp; probability</div>
+<h1>Is every POVM realizable?</h1>
+<p class="claim">Whether every mathematically valid measurement, especially in infinite dimensions, can be implemented physically is unresolved.</p>
+<div class="meta-row"><span class="st st-open"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg> Open</span><span class="hint">Posed as an unresolved question.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">The formalism admits as measurement any POVM on any outcome space. Which of these can be implemented by a physical procedure, given realistic constraints such as conservation laws, superselection rules, locality and relativistic causality, and finite resources? The question is sharpest in infinite dimensions and in quantum field theory.</p>
+<p class="note"><span class="lbl">The question behind it</span> Measurement and the Born rule (<a href="../../questions.md">questions.md</a>, section 6)</p></section>
+<section id="known"><h2>What is known</h2><ul class="res">
+<li>In finite dimensions every finite-outcome POVM is implementable in principle by Naimark dilation, assuming arbitrary unitaries on system plus ancilla and arbitrary projective measurements on the ancilla are available; universal gate sets approximate the required unitary to any accuracy.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Every completely positive instrument, including those for continuous observables, has a mathematical measurement model with a probe, a unitary coupling and a probe observable; this shows consistency of the formalism, not that the probe and coupling exist in nature.<sup><a href="#ref-2">[2]</a></sup></li>
+<li>Conservation laws restrict measurements: by the Wigner–Araki–Yanase theorem, an observable that does not commute with an additive conserved quantity cannot be measured exactly and repeatably, only approximately, with accuracy improved by large apparatus.</li>
+<li>Some quantities have no self-adjoint operator but are described by POVMs: for a Hamiltonian bounded below there is no self-adjoint time operator conjugate to it, which is why times of arrival are modelled as covariant POVMs.<sup><a href="#ref-3">[3]</a></sup></li>
+<li>In relativistic quantum field theory, naive ideal measurements of some observables would allow superluminal signalling (Sorkin&#x27;s impossible measurements), so not every self-adjoint operator of a local algebra corresponds to an allowed local measurement.</li>
+</ul></section>
+<section id="limits"><h2>What it does not say</h2><p>Finite-dimensional POVMs are implementable in principle.</p></section>
+<section id="directions"><h2>Research directions</h2><ol class="dirs">
+<li><p>Is there a characterization of the realizable POVMs in quantum field theory, and is it strictly smaller than the set of POVMs on the local algebras?</p></li>
+<li><p>If only a subset of effects is physically realizable, do the Gleason and Busch derivations of the Born rule still go through on that subset?</p></li>
+<li><p>Do resource limits, such as finite energy or finite apparatus size, cut the set of implementable measurements down to a compact set, and how should that be built into the axioms?</p></li>
+<li><p>Can a measurement be certified as implementing a given POVM device-independently, or only relative to a trusted model of the apparatus?</p></li>
+</ol></section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../measurement-and-probability/naimark.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Naimark dilation</span><small>Measurement &amp; probability</small></a></li>
+<li><a href="../measurement-and-probability/instruments.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>CP instruments = models</span><small>Measurement &amp; probability</small></a></li>
+<li><a href="../dynamics-and-information/time-operator.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-3.2,-3.2L3.2,3.2M3.2,-3.2L-3.2,3.2" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg><span>No time operator</span><small>Dynamics &amp; information</small></a></li>
+</ul></section>
+<section><h2>Sources</h2><ol class="srcs">
+<li id="ref-1">Naimark (1940). <i>Spectral functions of a symmetric operator</i>. Izv. Akad. Nauk SSSR Ser. Mat. 4, 277 (1940)</li>
+<li id="ref-2">Ozawa (1984). <i>Quantum measuring processes of continuous observables</i>. J. Math. Phys. 25, 79 (1984)</li>
+<li id="ref-3">Pauli (1933). <i>Die allgemeinen Prinzipien der Wellenmechanik</i>. Handbuch der Physik 24 (1933)</li>
+</ol></section>
+</main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
+</body>
+</html>

@@ -21,12 +21,25 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      # Writes branches/index.html. If it fails, the committed page is published.
+      - name: Refresh the list of active branches
+        continue-on-error: true
+        run: python3 build_branches.py
       - name: Collect site files
         run: |
           mkdir _site
-          cp index.html _site/index.html
-          cp questions.md _site/
+          cp index.html claims.json questions.md _site/
+          cp -r assets _site/
           cp -r problems _site/
+          cp -r branches _site/
+          # The problem pages used to be at problems/<node-id>/: keep the old addresses working.
+          for f in problems/*/*.html; do
+            id="$(basename "$f" .html)"
+            [ "$id" = index ] && continue
+            to="../../$f"
+            mkdir -p "_site/problems/$id"
+            echo "<!doctype html><meta charset=utf-8><title>Moved</title><meta http-equiv=refresh content='1;url=$to'><script>location.replace('$to'+location.hash)</script><a href='$to'>This page has moved</a>" > "_site/problems/$id/index.html"
+          done
           touch _site/.nojekyll
       - uses: actions/configure-pages@v6
         with:

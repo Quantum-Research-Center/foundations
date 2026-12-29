@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Negativity as a resource · Quantum foundations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=wigner-negativity">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">States &amp; observables</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">States &amp; observables</div>
+<h1>Negativity as a resource</h1>
+<p class="claim">Circuits whose states and operations have non-negative Wigner functions can be simulated efficiently on a classical computer.<sup><a href="#ref-1">[1]</a></sup></p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Quasi-probability representations, such as the Wigner function on phase space for continuous variables or Gross&#x27;s discrete Wigner function for qudits of odd dimension, assign real but possibly negative weights to phase-space points. The question is whether negativity of these representations is what separates efficiently simulable quantum computations from those that can outperform classical computers, and under what precise conditions.</p>
+<p class="note"><span class="lbl">The question behind it</span> States (<a href="../../questions.md">questions.md</a>, section 4)</p></section>
+<section id="known"><h2>What is known</h2><ul class="res">
+<li>Mari and Eisert showed that if the initial state, every operation and every measurement in a circuit have non-negative Wigner representations, the output distribution can be sampled efficiently by a classical algorithm. Negativity somewhere in the circuit is therefore necessary for a speed-up in this setting.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>For odd-dimensional qudits, the pure states with non-negative discrete Wigner functions are exactly the stabilizer states (a discrete Hudson theorem), and Clifford operations preserve non-negativity, which places the Gottesman–Knill theorem inside the negativity picture. In the continuous-variable case, Hudson&#x27;s theorem says the pure states with non-negative Wigner function are exactly the Gaussian states.<sup><a href="#ref-2">[2]</a></sup></li>
+<li>For qudits of odd prime dimension, Wigner negativity of a magic state is equivalent to its contextuality with respect to stabilizer measurements, so the two candidate resources coincide in that setting.<sup><a href="#ref-3">[3]</a></sup></li>
+<li>Negativity is not sufficient for hardness: there are classically simulable circuits involving states with negative Wigner function, and for qubits there is no single Wigner function with all the properties of the odd-dimensional one, so the picture does not transfer directly.</li>
+</ul></section>
+<section id="limits"><h2>What it does not say</h2><p>Shown for specific settings (odd dimensions, continuous variables); negativity is necessary there, not sufficient.</p></section>
+<section id="directions"><h2>Research directions</h2><ol class="dirs">
+<li><p>Wigner functions are not unique; if a different quasi-probability representation removes the negativity, what is the representation-independent quantity that measures the resource?</p></li>
+<li><p>Does the necessity of negativity bear on foundations at all, or only on the efficiency of one family of simulation algorithms?</p></li>
+<li><p>Why does the qubit case break the odd-dimension picture, and does this point to dimension two being special in the foundations rather than merely technically awkward?</p></li>
+<li><p>Can the amount of negativity (for example the sum of absolute values of the quasi-probabilities) be turned into a tight cost of classical simulation, and is that cost monotone under the free operations of a resource theory?</p></li>
+</ol></section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../states-and-observables/contextuality-magic.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Contextuality supplies magic</span><small>States &amp; observables</small></a></li>
+<li><a href="../composition-and-correlation/exponential.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-4.8L4.8,0L0,4.8L-4.8,0Z" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>Is the exponential space real?</span><small>Composition &amp; correlation</small></a></li>
+<li><a href="../dynamics-and-information/gottesman-knill.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Gottesman–Knill</span><small>Dynamics &amp; information</small></a></li>
+<li><a href="../dynamics-and-information/speedup-source.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Source of quantum speedup</span><small>Dynamics &amp; information</small></a></li>
+</ul></section>
+<section><h2>Sources</h2><ol class="srcs">
+<li id="ref-1">Mari &amp; Eisert (2012). <i>Positive Wigner functions render classical simulation of quantum computation efficient</i>. Phys. Rev. Lett. 109, 230503 (2012)</li>
+<li id="ref-2">Gottesman (1998). <a href="https://arxiv.org/abs/quant-ph/9807006" target="_blank" rel="noopener"><i>The Heisenberg representation of quantum computers</i></a>. arXiv:quant-ph/9807006</li>
+<li id="ref-3">Howard, Wallman, Veitch &amp; Emerson (2014). <i>Contextuality supplies the magic for quantum computation</i>. Nature 510, 351 (2014)</li>
+</ol></section>
+</main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
+</body>
+</html>

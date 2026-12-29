@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NPT bound entanglement · Quantum foundations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=npt-bound">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Composition &amp; correlation</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Composition &amp; correlation</div>
+<h1>NPT bound entanglement</h1>
+<p class="claim">It is conjectured that some states with a negative partial transpose are still undistillable.<sup><a href="#ref-1">[1]</a></sup></p>
+<div class="meta-row"><span class="st st-conjectured"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6" stroke-dasharray="2 2"/></svg> Conjectured</span><span class="hint">Stated as a conjecture, not proved in general.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Every PPT state is undistillable. The converse question is whether every state with a negative partial transpose (NPT) is distillable. It reduces to Werner states: an undistillable NPT state exists if and only if some NPT Werner state in $d\otimes d$, $d\ge3$, is undistillable.</p>
+<p class="note"><span class="lbl">The question behind it</span> Entanglement and nonlocality (<a href="../../questions.md">questions.md</a>, section 8)</p></section>
+<section id="known"><h2>What is known</h2><ul class="res">
+<li>The question was raised by the Horodeckis alongside the discovery of PPT bound entanglement.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>In $2\otimes N$ every NPT state is distillable, so any NPT bound entanglement must occur in dimensions at least $3\otimes3$.</li>
+<li>Candidate NPT Werner states have been proved $n$-copy undistillable for each fixed $n$ in shrinking parameter ranges, but not for all $n$ at once (DiVincenzo and coauthors; Dür and coauthors).</li>
+<li>If NPT bound entanglement exists, distillable entanglement would be non-additive and non-convex (Shor, Smolin and Terhal), so the conjecture is tied to the structure of entanglement measures.</li>
+</ul></section>
+<section id="limits"><h2>What it does not say</h2><p>Unproved after decades; candidate states exist.</p></section>
+<section id="directions"><h2>Research directions</h2><ol class="dirs">
+<li><p>Is the difficulty in proving the conjecture due to the unbounded number of copies, and could a regularisation-free characterisation of distillability exist?</p></li>
+<li><p>Could the question be undecidable in the computability sense, given that distillability involves a limit over $n$?</p></li>
+<li><p>Would a proof that all NPT states are distillable make PPT the exact boundary of bound entanglement, and what would that say about the role of transposition?</p></li>
+<li><p>Which numerical evidence, if any, distinguishes the conjecture&#x27;s truth from slow but positive distillability?</p></li>
+</ol></section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../inner-product-and-distance/resource-distance.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Distances from conversion cost</span><small>Inner product &amp; distance</small></a></li>
+<li><a href="../composition-and-correlation/ppt.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>PPT criterion</span><small>Composition &amp; correlation</small></a></li>
+<li><a href="../composition-and-correlation/bound-entanglement.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Bound entanglement</span><small>Composition &amp; correlation</small></a></li>
+<li><a href="../composition-and-correlation/irreversibility.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Mixed-state irreversibility</span><small>Composition &amp; correlation</small></a></li>
+</ul></section>
+<section><h2>Sources</h2><ol class="srcs">
+<li id="ref-1">Horodecki, Horodecki &amp; Horodecki (1998). <i>Mixed-state entanglement and distillation: is there a bound entanglement in nature?</i>. Phys. Rev. Lett. 80, 5239 (1998)</li>
+</ol></section>
+</main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
+</body>
+</html>

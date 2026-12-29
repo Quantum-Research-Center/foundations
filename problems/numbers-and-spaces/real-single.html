@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Real QT mimics single systems · Quantum foundations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=real-single">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Numbers &amp; spaces</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Numbers &amp; spaces</div>
+<h1>Real QT mimics single systems</h1>
+<p class="claim">A complex Hilbert space of dimension d can be represented as a real one of dimension 2d with a fixed complex structure, reproducing every single-system prediction.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Can a real Hilbert space reproduce all predictions of complex quantum theory for a single system? The construction views $\mathbb{C}^d$ as $\mathbb{R}^{2d}$ with an operator $J$ satisfying $J^2 = -1$ that represents multiplication by $i$. The question is what $J$ does physically and where the equivalence breaks.</p>
+<p class="note"><span class="lbl">The question behind it</span> Scalars: why the complex numbers? (<a href="../../questions.md">questions.md</a>, section 1)</p></section>
+<section id="known"><h2>What is known</h2><ul class="res">
+<li>Stueckelberg showed that quantum theory can be written on a real Hilbert space if there is an operator $J$ with $J^2 = -1$ that commutes with all observables. That recovers complex theory, with $J$ playing the role of $i$.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Realification sends a d-dimensional complex system to a 2d-dimensional real one. Unitaries become orthogonal maps commuting with $J$, and Born probabilities are unchanged, so no single-system experiment can tell the two descriptions apart.</li>
+<li>For composite systems the construction needs one $J$ for the whole system, not one per subsystem, so the simulation is not local. Hardy and Wootters describe real theory as having limited holism: some correlations are invisible to local measurements.<sup><a href="#ref-2">[2]</a></sup></li>
+<li>One can simulate complex quantum theory inside real quantum theory by adding a single global rebit that encodes real and imaginary parts and is shared by all parties. This simulation is non-local in the sense that matters for network tests.<sup><a href="#ref-3">[3]</a></sup></li>
+</ul></section>
+<section id="limits"><h2>What it does not say</h2><p>The simulation fails to respect locality for composite systems; that is where real and complex theories split.</p></section>
+<section id="directions"><h2>Research directions</h2><ol class="dirs">
+<li><p>If $J$ must commute with every observable, is it a superselection rule? What physical quantity, if any, does it correspond to?</p></li>
+<li><p>Is time-reversal symmetry, realized antiunitarily in complex theory, the natural place where the complex structure shows itself physically?</p></li>
+<li><p>Can a real theory with a different rule for composing $J$s reproduce all multipartite complex predictions while staying local?</p></li>
+<li><p>Does the rebit simulation cost something measurable, such as dimension, communication or entanglement, that could be tested directly?</p></li>
+</ol></section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../numbers-and-spaces/local-tomography.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Complex from local tomography</span><small>Numbers &amp; spaces</small></a></li>
+<li><a href="../numbers-and-spaces/real-falsified.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Real QT falsified in networks</span><small>Numbers &amp; spaces</small></a></li>
+<li><a href="../numbers-and-spaces/quaternions.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Quaternions vs tensor products</span><small>Numbers &amp; spaces</small></a></li>
+<li><a href="../states-and-observables/jordan.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Jordan algebra classification</span><small>States &amp; observables</small></a></li>
+<li><a href="../composition-and-correlation/tensor-derived.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Tensor product from axioms</span><small>Composition &amp; correlation</small></a></li>
+<li><a href="../composition-and-correlation/virtual-subsystems.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Subsystems are chosen</span><small>Composition &amp; correlation</small></a></li>
+<li><a href="../reconstructions-and-tests/hardy-axioms.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Hardy&#x27;s five axioms</span><small>Reconstructions &amp; tests</small></a></li>
+<li><a href="../reconstructions-and-tests/masanes-muller.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Masanes–Müller</span><small>Reconstructions &amp; tests</small></a></li>
+<li><a href="../reconstructions-and-tests/which-axiom.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Which axiom does the work?</span><small>Reconstructions &amp; tests</small></a></li>
+<li><a href="../reconstructions-and-tests/physics-vs-math.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-4.8L4.8,0L0,4.8L-4.8,0Z" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>Physics or convention?</span><small>Reconstructions &amp; tests</small></a></li>
+</ul></section>
+<section><h2>Sources</h2><ol class="srcs">
+<li id="ref-1">Stueckelberg (1960). <i>Quantum theory in real Hilbert space</i>. Helv. Phys. Acta 33, 727 (1960)</li>
+<li id="ref-2">Hardy &amp; Wootters (2012). <i>Limited holism and real-vector-space quantum theory</i>. Found. Phys. 42, 454 (2012)</li>
+<li id="ref-3">Renou et al. (2021). <i>Quantum theory based on real numbers can be experimentally falsified</i>. Nature 600, 625 (2021)</li>
+</ol></section>
+</main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
+</body>
+</html>

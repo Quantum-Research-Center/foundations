@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One-shot entropies · Quantum foundations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=one-shot">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Dynamics &amp; information</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Dynamics &amp; information</div>
+<h1>One-shot entropies</h1>
+<p class="claim">Smooth min- and max-entropies govern single-use tasks where von Neumann entropy fails.<sup><a href="#ref-1">[1]</a></sup></p>
+<div class="meta-row"><span class="st st-partial"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg> Partial</span><span class="hint">Settled in some cases, or only under extra assumptions.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Von Neumann entropy characterises tasks only in the asymptotic i.i.d. limit. For a single use of a resource, or a finite number with non-i.i.d. structure, what quantities give the optimal rates for compression, randomness extraction, hypothesis testing and channel coding?</p>
+<p class="note"><span class="lbl">The question behind it</span> Information and entropy (<a href="../../questions.md">questions.md</a>, section 10)</p></section>
+<section id="known"><h2>What is known</h2><ul class="res">
+<li>Renner introduced smooth min- and max-entropies, which characterise one-shot tasks such as privacy amplification (extractable randomness given quantum side information) and compression, up to small error terms.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>The quantum asymptotic equipartition property states that $\frac1nH_{\min}^\varepsilon(A^n|B^n)$ and $\frac1nH_{\max}^\varepsilon(A^n|B^n)$ converge to $S(A|B)$ for i.i.d. states, recovering von Neumann entropies as a limit.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>In hypothesis testing, the optimal type-II error exponent for i.i.d. states is the relative entropy $D(\rho\|\sigma)$ (quantum Stein&#x27;s lemma), with a strong converse; one-shot versions use the hypothesis-testing relative entropy.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-3">[3]</a></sup></li>
+<li>Many families of quantum Rényi divergences have been introduced, and identifying which family is operationally relevant in which task is ongoing work.</li>
+</ul></section>
+<section id="limits"><h2>What it does not say</h2><p>How the many entropies fit together is still being worked out.</p></section>
+<section id="directions"><h2>Research directions</h2><ol class="dirs">
+<li><p>Is there a single axiomatic principle that selects which entropies are operationally meaningful, or is the zoo irreducible?</p></li>
+<li><p>Are smooth entropies fundamental and von Neumann entropy derived, or the reverse?</p></li>
+<li><p>How does the choice of smoothing distance, such as purified distance versus trace distance, affect operational statements?</p></li>
+<li><p>Which one-shot results depend on quantum side information in an essential way, and which carry over directly from classical results?</p></li>
+</ol></section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../inner-product-and-distance/stein.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Relative entropy from Stein</span><small>Inner product &amp; distance</small></a></li>
+<li><a href="../dynamics-and-information/schumacher.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Schumacher compression</span><small>Dynamics &amp; information</small></a></li>
+</ul></section>
+<section><h2>Sources</h2><ol class="srcs">
+<li id="ref-1">Renner (2005). <a href="https://arxiv.org/abs/quant-ph/0512258" target="_blank" rel="noopener"><i>Security of quantum key distribution (PhD thesis)</i></a>. ETH Zurich; arXiv:quant-ph/0512258</li>
+<li id="ref-2">Hiai &amp; Petz (1991). <i>The proper formula for relative entropy and its asymptotics in quantum probability</i>. Commun. Math. Phys. 143, 99 (1991)</li>
+<li id="ref-3">Ogawa &amp; Nagaoka (2000). <i>Strong converse and Stein&#x27;s lemma in quantum hypothesis testing</i>. IEEE Trans. Inf. Theory 46, 2428 (2000)</li>
+</ol></section>
+</main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
+</body>
+</html>

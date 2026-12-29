@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Global phase is invisible · Quantum foundations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=global-phase">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Numbers &amp; spaces</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Numbers &amp; spaces</div>
+<h1>Global phase is invisible</h1>
+<p class="claim">Vectors differing by a global phase give identical probabilities, so physical pure states are rays in projective space.</p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Two vectors $\psi$ and $e^{i\theta}\psi$ give the same probabilities $|\langle \phi|\psi\rangle|^2$ for every outcome, so pure states are usually identified with rays, points of projective Hilbert space. The question is whether global phase is unobservable in principle, or only relative to how the system is embedded and compared.</p>
+<p class="note"><span class="lbl">The question behind it</span> Vector spaces and Hilbert spaces (<a href="../../questions.md">questions.md</a>, section 2)</p></section>
+<section id="known"><h2>What is known</h2><ul class="res">
+<li>Born probabilities and expectation values $\langle \psi|A|\psi\rangle$ do not change under $\psi \mapsto e^{i\theta}\psi$, so the space of pure states is the projective space $\mathbb{CP}^{d-1}$.</li>
+<li>Wigner&#x27;s theorem: any bijection of rays that preserves transition probabilities comes from a unitary or antiunitary operator, unique up to a phase. Symmetries therefore act through projective representations.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></li>
+<li>A phase that is global for a subsystem becomes relative once the subsystem is put in superposition with another branch. The sign change of a spin-1/2 under a $2\pi$ rotation, for example, is visible in interferometry.</li>
+<li>Phase can also be acquired geometrically: a cyclic evolution in projective space gives a phase that depends only on the path, and it is observable through interference.</li>
+</ul></section>
+<section id="limits"><h2>What it does not say</h2><p>Relative phases between superposed components are observable, and phases become visible again when a system is part of a larger one.</p></section>
+<section id="directions"><h2>Research directions</h2><ol class="dirs">
+<li><p>Is there an operational test that shows the phase of a single system without using a reference system? If not, is unobservability simply relationality?</p></li>
+<li><p>Superselection rules, like the one between bosons and fermions, forbid certain relative phases. Are they fundamental, or the result of not having the right reference frame?</p></li>
+<li><p>If physical states are rays, why is the theory formulated on the vector space at all? What would a calculus defined directly on projective space look like?</p></li>
+<li><p>Does the projective structure explain why symmetry groups appear through central extensions, such as SU(2) for rotations?</p></li>
+</ol></section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../inner-product-and-distance/wigner-thm.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Wigner&#x27;s theorem</span><small>Inner product &amp; distance</small></a></li>
+<li><a href="../inner-product-and-distance/inner-physical.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Is the inner product physical?</span><small>Inner product &amp; distance</small></a></li>
+<li><a href="../dynamics-and-information/unitarity.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Why unitarity?</span><small>Dynamics &amp; information</small></a></li>
+</ul></section>
+<section><h2>Sources</h2><ol class="srcs">
+<li id="ref-1">Wigner (1931). <i>Gruppentheorie und ihre Anwendung auf die Quantenmechanik der Atomspektren</i>. Vieweg (1931)</li>
+<li id="ref-2">Bargmann (1964). <i>Note on Wigner&#x27;s theorem on symmetry operations</i>. J. Math. Phys. 5, 862 (1964)</li>
+</ol></section>
+</main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
+</body>
+</html>

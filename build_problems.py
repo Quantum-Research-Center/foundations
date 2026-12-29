@@ -1,227 +1,359 @@
-"""Build problems/<id>/index.html (one research page per map node) and refresh the map's inline data.
+"""Build one page per map node, grouped in a folder per branch, from claims.json,
+results.json and directions.json, and refresh the data inside the map (index.html).
 
-Sources of truth:
-  data/map.json          branches, statuses, questions.md sections, sources and nodes
-  data/content/*.json    per-node problem statement, known results and follow-up questions
+  problems/index.html                  all branches
+  problems/<branch>/index.html         the nodes of one branch
+  problems/<branch>/<node-id>.html     problem, what is known, what it does not say, research directions
+
+Two nodes are connected when the page of one cites a source that the other rests on.
 
 Run from the repository root:  python3 build_problems.py
 """
 import html
 import json
 import re
+import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "problems"
-FRONTIER = ["con", "open", "cont", "clm"]
 
-data = json.loads((ROOT / "data/map.json").read_text())
-content = {}
-for f in sorted((ROOT / "data/content").glob("*.json")):
-    for e in json.loads(f.read_text()):
-        content[e["id"]] = e
+STATUS = {
+    "established": ("Established", "Proved, derived or demonstrated, with a source."),
+    "partial": ("Partial", "Settled in some cases, or only under extra assumptions."),
+    "conjectured": ("Conjectured", "Stated as a conjecture, not proved in general."),
+    "open": ("Open", "Posed as an unresolved question."),
+    "contested": ("Contested", "Answers exist but rest on interpretation; no consensus."),
+    "claimed": ("Claimed", "A recent result, not yet fully absorbed or checked."),
+    "refuted": ("No-go", "Shown impossible, or the naive statement is false."),
+}
+CATS = {
+    "numbers": "Numbers & spaces",
+    "geometry": "Inner product & distance",
+    "states": "States & observables",
+    "measurement": "Measurement & probability",
+    "composition": "Composition & correlation",
+    "dynamics": "Dynamics & information",
+    "reconstructions": "Reconstructions & tests",
+}
+# Folder for each branch; index.html keeps the same table to build links from the map.
+FOLDERS = {
+    "numbers": "numbers-and-spaces",
+    "geometry": "inner-product-and-distance",
+    "states": "states-and-observables",
+    "measurement": "measurement-and-probability",
+    "composition": "composition-and-correlation",
+    "dynamics": "dynamics-and-information",
+    "reconstructions": "reconstructions-and-tests",
+}
 
-nodes, S, ST = data["nodes"], data["sources"], data["statuses"]
-branch = {b["id"]: b["name"] for b in data["branches"]}
-missing = [n["id"] for n in nodes if n["id"] not in content]
-if missing:
-    raise SystemExit(f"No content for: {', '.join(missing)}")
-bad = sorted({s for e in content.values() for r in e["results"] for s in r["sources"] if s not in S})
-if bad:
-    raise SystemExit(f"Unknown source keys: {', '.join(bad)}")
+
+def page_path(c):
+    """Path of a node's page, relative to problems/."""
+    return f"{FOLDERS[c['category']]}/{c['id']}.html"
 
 
 def esc(s):
-    return html.escape(str(s), quote=True)
+    return html.escape(str(s if s is not None else ""), quote=True)
 
 
-def mark(st, r=4.6):
-    a, k, b = "var(--acc)", "var(--ink)", "var(--bg)"
+def mark(status, r=5):
+    """Inline SVG status mark, matching the map's legend."""
+    s, c = r, "var(--ink)"
     shapes = {
-        "est": f'<circle r="{r}" fill="{k}"/>',
-        "par": f'<circle r="{r}" fill="{b}" stroke="{k}" stroke-width="1.3"/><path d="M0,{-r}A{r},{r} 0 0 1 0,{r}Z" fill="{k}"/>',
-        "con": f'<circle r="{r}" fill="{b}" stroke="{a}" stroke-width="1.5" stroke-dasharray="2 1.7"/>',
-        "open": f'<circle r="{r}" fill="{b}" stroke="{a}" stroke-width="1.8"/>',
-        "cont": f'<path d="M0,{-r*1.25}L{r*1.25},0L0,{r*1.25}L{-r*1.25},0Z" fill="{b}" stroke="{a}" stroke-width="1.6"/>',
-        "clm": f'<rect x="{-r*.9}" y="{-r*.9}" width="{r*1.8}" height="{r*1.8}" fill="{b}" stroke="{a}" stroke-width="1.6"/>',
-        "nogo": f'<path d="M{-r},{-r}L{r},{r}M{r},{-r}L{-r},{r}" stroke="{k}" stroke-width="1.8"/>',
+        "established": f'<circle r="{s}" style="fill:{c}"/>',
+        "partial": f'<circle r="{s}" style="fill:var(--bg);stroke:{c}" stroke-width="1.4"/>'
+                   f'<path d="M0,-{s} A{s},{s} 0 0 1 0,{s} Z" style="fill:{c}"/>',
+        "conjectured": f'<circle r="{s}" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6" stroke-dasharray="2 2"/>',
+        "open": f'<circle r="{s}" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/>',
+        "contested": f'<path d="M0,-{s*1.2}L{s*1.2},0L0,{s*1.2}L-{s*1.2},0Z" '
+                     f'style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/>',
+        "claimed": f'<rect x="-{s*.8}" y="-{s*.8}" width="{s*1.6}" height="{s*1.6}" '
+                   f'style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/>',
+        "refuted": f'<path d="M-{s*.8},-{s*.8}L{s*.8},{s*.8}M{s*.8},-{s*.8}L-{s*.8},{s*.8}" '
+                   f'style="stroke:{c};fill:none" stroke-width="1.8"/>',
     }
-    return f'<svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true">{shapes[st]}</svg>'
+    w = 2 * r + 6
+    return (f'<svg width="{w}" height="{w}" viewBox="{-r-3} {-r-3} {w} {w}" aria-hidden="true">'
+            f'{shapes.get(status, "")}</svg>')
 
 
-def cite(k):
-    s = S[k]
-    return f'{esc(s["authors"])} ({s["year"]}). <i>{esc(s["title"])}</i>. {esc(s["venue"])}.'
+def status_pill(status):
+    name = STATUS[status][0]
+    return f'<span class="st st-{status}">{mark(status)} {name}</span>'
 
 
-STYLE = """
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111315);--ink:light-dark(#15171a,#e9eaec);--mut:light-dark(#5b5f66,#a2a7ae);--rule:light-dark(#e1e3e6,#2c2f34);--soft:light-dark(#f4f5f6,#1a1d21);--acc:light-dark(#0d7680,#5cc0c8)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-main,nav.top,footer{max-width:780px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-nav.top{display:flex;flex-wrap:wrap;gap:4px 10px;padding-top:24px;font-size:14px;color:var(--mut)}
-a{color:var(--acc);text-underline-offset:2px}
-h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08}
-h1{font-size:clamp(32px,5vw,46px);margin:14px 0 12px}
-h2{font-size:24px;margin:40px 0 10px;padding-top:14px;border-top:1px solid var(--rule)}
-.pill{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--mut)}
-.lede{font-size:19px;margin:0}
-.caveat{background:var(--soft);border-radius:8px;padding:14px 16px;margin-top:18px;font-size:16px}
-.caveat b{display:block;font-size:14px;color:var(--mut);font-weight:600;margin-bottom:2px}
-ul.res{list-style:none;padding:0;margin:0}
-ul.res li{padding:12px 0;border-bottom:1px solid var(--rule)}
-ul.res li:last-child{border-bottom:0}
-sup a{text-decoration:none;font-size:13px;padding:0 1px}
-ol.fu{padding-left:24px;margin:0}
-ol.fu li{margin:10px 0;padding-left:4px}
-ol.fu li::marker{color:var(--acc);font-weight:600}
-ol.refs{padding-left:24px;font-size:15px;color:var(--mut)}
-ol.refs li{margin:6px 0}
-.rel{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
-.rel a{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule);border-radius:99px;padding:6px 12px;font-size:15px;color:var(--ink);text-decoration:none;min-height:40px}
-.rel a:hover{border-color:var(--acc)}
-.pn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:48px 0 0;padding-top:16px;border-top:1px solid var(--rule);font-size:15px}
-.pn a{text-decoration:none}.pn span{display:block;color:var(--mut);font-size:13px}.pn .n{text-align:right}
-footer{color:var(--mut);font-size:14px;padding-top:28px;padding-bottom:40px}
-table{border-collapse:collapse;width:100%;font-size:15px}
-td,th{text-align:left;padding:9px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
-th{font-weight:600;font-size:14px;color:var(--mut)}
-.scroll{overflow-x:auto}
-.katex{font-size:1.05em}
-"""
+def cite(p):
+    title = f"<i>{esc(p['title'])}</i>"
+    if p.get("url"):
+        title = f'<a href="{esc(p["url"])}" target="_blank" rel="noopener">{title}</a>'
+    return f"{esc(p['authors'])} ({esc(p['year'])}). {title}. {esc(p['venue'])}"
 
-HEAD = """<!DOCTYPE html>
+
+# The center's logo, a link to its home page; the first item in the navigation of every page.
+LOGO = ('<a class="site-logo" href="https://quantumresearch.center/">'
+        '<svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/>'
+        '<rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg>'
+        '<span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a>')
+
+HEAD = """<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
-<meta name="description" content="{desc}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
-<style>{style}</style>
-</head>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="{css}">
+<link rel="icon" href="{root}assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{root}assets/logo.css">
+{extra}</head>
 <body>
 """
 
-TAIL = """<footer><p>Part of the <a href="{root}">quantum foundations map</a>. Built from data/map.json and data/content by build_problems.py; statuses summarise the cited literature, not a verdict on interpretation.</p></footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>{{try{{renderMathInElement(document.body,{{delimiters:[{{left:"$",right:"$",display:false}}],throwOnError:false}})}}catch(e){{}}}}</script>
-</body>
-</html>
+
+# The node pages hold formulas between dollar signs.
+KATEX = "https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/"
+MATH_CSS = f'<link rel="stylesheet" href="{KATEX}katex.min.css">\n'
+MATH_JS = (f'<script src="{KATEX}katex.min.js"></script>\n<script src="{KATEX}contrib/auto-render.min.js"></script>\n'
+           '<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],'
+           'throwOnError:false})}catch(e){}</script>\n')
+
+
+def connect(claims, results):
+    """Connected nodes of each node, in both directions, in the order of claims.json."""
+    joined = {c["id"]: set() for c in claims}
+    for c in claims:
+        cited = set(c["papers"]).union(*(r["papers"] for r in results[c["id"]]["results"]))
+        for o in claims:
+            if o is not c and cited & set(o["papers"]):
+                joined[c["id"]].add(o["id"])
+                joined[o["id"]].add(c["id"])
+    return {c["id"]: [o["id"] for o in claims if o["id"] in joined[c["id"]]] for c in claims}
+
+
+def node_page(c, res, dirs, papers, by_id, related, questions):
+    refs = list(c["papers"])
+
+    def ref(keys):
+        out = ""
+        for k in keys:
+            if k not in refs:
+                refs.append(k)
+            i = refs.index(k) + 1
+            out += f'<sup><a href="#ref-{i}">[{i}]</a></sup>'
+        return out
+
+    cat = CATS[c["category"]]
+    out = [HEAD.format(title=esc(c["label"]) + " · Quantum foundations", css="../style.css", root="../../", extra=MATH_CSS)]
+    out.append('<nav class="crumbs wrap">' + LOGO +
+               f'<a href="../../index.html?node={esc(c["id"])}">← Show on the map</a>'
+               '<a href="../index.html">All problems</a>'
+               f'<a href="index.html">{esc(cat)}</a></nav>')
+    out.append('<header class="mast wrap">')
+    out.append(f'<div class="eyebrow">{esc(cat)}</div>')
+    out.append(f'<h1>{esc(c["label"])}</h1>')
+    out.append(f'<p class="claim">{esc(c["title"])}{ref(c["papers"])}</p>')
+    out.append(f'<div class="meta-row">{status_pill(c["status"])}'
+               f'<span class="hint">{esc(STATUS[c["status"]][1])}</span></div>')
+    toc = [("problem", "The problem"), ("known", "What is known"), ("limits", "What it does not say"),
+           ("directions", "Research directions")]
+    out.append('<nav class="toc" aria-label="On this page">' +
+               "".join(f'<a href="#{k}">{v}</a>' for k, v in toc) + '</nav>')
+    out.append('</header><main class="wrap page">')
+
+    out.append('<section id="problem"><h2>The problem</h2>')
+    out.append(f'<p class="lede">{esc(res["overview"])}</p>')
+    q = c["question"]
+    out.append(f'<p class="note"><span class="lbl">The question behind it</span> '
+               f'{esc(questions[str(q)])} (<a href="../../questions.md">questions.md</a>, section {q})</p></section>')
+
+    out.append('<section id="known"><h2>What is known</h2><ul class="res">')
+    out += [f'<li>{esc(r["text"])}{ref(r["papers"])}</li>' for r in res["results"]]
+    out.append('</ul></section>')
+
+    out.append(f'<section id="limits"><h2>What it does not say</h2><p>{esc(c["limits"])}</p></section>')
+
+    out.append('<section id="directions"><h2>Research directions</h2><ol class="dirs">')
+    out += [f'<li><p>{esc(x)}</p></li>' for x in dirs]
+    out.append('</ol></section>')
+
+    if related:
+        out.append('<section><h2>Connected problems</h2><ul class="rel">')
+        for r in related:
+            rc = by_id[r]
+            out.append(f'<li><a href="../{page_path(rc)}">{mark(rc["status"], 4)}<span>{esc(rc["label"])}</span>'
+                       f'<small>{esc(CATS[rc["category"]])}</small></a></li>')
+        out.append('</ul></section>')
+
+    if refs:
+        out.append('<section><h2>Sources</h2><ol class="srcs">')
+        out += [f'<li id="ref-{i}">{cite(papers[k])}</li>' for i, k in enumerate(refs, 1)]
+        out.append('</ol></section>')
+
+    out.append('</main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a '
+               'verdict on interpretation.</footer>')
+    out.append(MATH_JS + '</body>\n</html>\n')
+    return "\n".join(out)
+
+
+def node_list(lst, prefix):
+    out = ['<ul class="list">']
+    for c in lst:
+        out.append(f'<li><a href="{prefix}{esc(c["id"])}.html">{mark(c["status"], 4)}'
+                   f'<span><b>{esc(c["label"])}</b>{esc(c["title"])}</span></a></li>')
+    out.append('</ul>')
+    return out
+
+
+def branch_page(cat, lst):
+    name = CATS[cat]
+    out = [HEAD.format(title=f"{esc(name)} · Quantum foundations", css="../style.css", root="../../", extra="")]
+    out.append('<nav class="crumbs wrap">' + LOGO + '<a href="../../index.html">← Back to the map</a>'
+               '<a href="../index.html">All problems</a></nav>')
+    out.append(f'<header class="mast wrap"><div class="eyebrow">Branch</div><h1>{esc(name)}</h1>'
+               f'<div class="meta-row"><span class="hint">{len(lst)} problems</span></div></header>')
+    out.append('<main class="wrap page"><section>')
+    out += node_list(lst, "")
+    out.append('</section></main></body>\n</html>\n')
+    return "\n".join(out)
+
+
+def index_page(claims):
+    out = [HEAD.format(title="Problems · Quantum foundations", css="style.css", root="../", extra="")]
+    out.append('<nav class="crumbs wrap">' + LOGO + '<a href="../index.html">← Back to the map</a></nav>')
+    out.append('<header class="mast wrap"><div class="eyebrow">Frontier map · Mathematical foundations of quantum information</div>'
+               '<h1>Problems</h1><p class="claim">One page per node on the map: the problem, what is known, '
+               'what it does not say, and research directions to take next.</p>'
+               f'<div class="meta-row"><span class="hint">{len(claims)} pages in {len(CATS)} branches</span></div></header>')
+    out.append('<main class="wrap page">')
+    for k, name in CATS.items():
+        lst = [c for c in claims if c["category"] == k]
+        if not lst:
+            continue
+        out.append(f'<section><h2><a href="{FOLDERS[k]}/index.html">{esc(name)}</a> '
+                   f'<span class="hint">{len(lst)}</span></h2>')
+        out += node_list(lst, f"{FOLDERS[k]}/")
+        out.append('</section>')
+    out.append('</main></body>\n</html>\n')
+    return "\n".join(out)
+
+
+CSS = """:root{
+  --bg:#f5f6f8; --panel:#ffffff; --ink:#191b24; --muted:#5d6273; --line:#d9dce4;
+  --accent:#4338ca; --accent-soft:#e7e6fb;
+  --f-display:"Literata", Georgia, "Times New Roman", serif;
+  --f-body:"Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono:"JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#12131a; --panel:#1a1c25; --ink:#e7e8ef; --muted:#9aa0b3; --line:#2c2f3c;
+  --accent:#a5a0ff; --accent-soft:#2a2850; color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.6}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:860px;margin:0 auto;padding-inline:max(18px,env(safe-area-inset-left,0px))}
+.crumbs{display:flex;gap:18px;padding-top:18px;font-size:13px}
+.crumbs a{text-decoration:none}
+header.mast{padding-block:18px 20px;border-bottom:1px solid var(--line)}
+.eyebrow{font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--f-display);font-weight:600;font-size:clamp(26px,4vw,36px);margin:4px 0 6px;line-height:1.2;text-wrap:balance;letter-spacing:-.01em}
+.claim{color:var(--muted);margin:0;max-width:68ch;font-size:16px}
+.meta-row{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin-top:12px}
+.hint{font-size:13px;color:var(--muted)}
+.st{display:inline-flex;align-items:center;gap:6px;font-family:var(--f-mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:2px 10px 2px 6px}
+.page section{padding-block:22px;border-bottom:1px solid var(--line)}
+.page h2{font-family:var(--f-display);font-weight:600;font-size:20px;margin:0 0 10px}
+.lede{font-size:16px;margin:0;max-width:70ch}
+.rel{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.srcs{margin:0;padding-left:24px;display:grid;gap:6px}
+.res{list-style:none;margin:0;padding:0}
+.res li{padding-block:10px;border-top:1px solid var(--line);max-width:72ch}
+.res li:first-child{border-top:0;padding-top:0}
+sup{line-height:0}
+sup a{text-decoration:none;font-size:11px;padding-left:1px}
+.rel a{display:inline-grid;grid-template-columns:14px auto auto;gap:8px;align-items:center;text-decoration:none;color:var(--ink)}
+.rel a:hover span{color:var(--accent)}
+.srcs li{font-size:14px}
+footer{padding-block:20px 36px;color:var(--muted);font-size:12px}
+.toc{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:14px;font-size:13px}
+.toc a{text-decoration:none}
+.page section p{max-width:72ch}
+.page h2 a{color:inherit;text-decoration:none}
+.page h2 a:hover{color:var(--accent)}
+.note{border-left:2px solid var(--accent);padding-left:12px;margin:16px 0 0}
+.lbl{display:block;font-family:var(--f-mono);font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.dirs{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px;counter-reset:d}
+.dirs li{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 16px 12px 48px;position:relative;counter-increment:d}
+.dirs li::before{content:counter(d);position:absolute;left:16px;top:12px;font-family:var(--f-mono);font-size:13px;color:var(--accent)}
+.dirs p{margin:4px 0}
+.rel small{color:var(--muted);font-size:12px;margin-left:6px}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.list a{display:grid;grid-template-columns:14px 1fr;gap:10px;align-items:start;text-decoration:none;color:var(--ink);font-size:14px;line-height:1.45}
+.list a svg{margin-top:3px}
+.list b{display:block;font-weight:600}
+.list a span{color:var(--muted)}
+.list a b{color:var(--ink)}
+.list a:hover b{color:var(--accent)}
 """
 
 
-def page(n, prev, nxt):
-    c = content[n["id"]]
-    refs = []
-
-    def ref(k):
-        if k not in refs:
-            refs.append(k)
-        i = refs.index(k) + 1
-        return f'<sup><a href="#ref-{i}">[{i}]</a></sup>'
-
-    for k in n["sources"]:
-        ref(k)
-    results = "".join(
-        f'<li>{esc(r["text"])}{"".join(ref(k) for k in r["sources"])}</li>' for r in c["results"]
-    )
-    follow = "".join(f"<li>{esc(q)}</li>" for q in c["followups"])
-    related = [m for m in nodes if m["section"] == n["section"] and m["id"] != n["id"]]
-    rel = "".join(
-        f'<li><a href="../{m["id"]}/">{mark(m["status"])}{esc(m["label"])}</a></li>' for m in related
-    )
-    st = ST[n["status"]]
-    body = f"""<nav class="top" aria-label="Breadcrumb"><a href="../../">Quantum foundations map</a><span>›</span><a href="../">All nodes</a><span>›</span><span>{esc(branch[n["branch"]])}</span></nav>
-<main>
-<h1>{esc(n["label"])}</h1>
-<p class="pill">{mark(n["status"])} {esc(st["name"])} · {esc(st["desc"])}</p>
-<p class="lede" style="margin-top:14px">{esc(n["claim"])}{"".join(ref(k) for k in n["sources"])}</p>
-<div class="caveat"><b>What it does not say</b>{esc(n["caveat"])}</div>
-<p style="font-size:15px;color:var(--mut);margin-top:14px">From questions.md §{n["section"]}: {esc(data["sections"][n["section"]])} · <a href="../../#{n["id"]}">Show on the map</a></p>
-
-<h2>Problem statement</h2>
-<p>{esc(c["problem"])}</p>
-
-<h2>Known results</h2>
-<ul class="res">{results}</ul>
-
-<h2>Follow-up questions</h2>
-<ol class="fu">{follow}</ol>
-
-{f'<h2>Related nodes</h2><ul class="rel">{rel}</ul>' if rel else ""}
-
-{f'<h2>Sources</h2><ol class="refs">{"".join(f"<li id=ref-{i+1}>{cite(k)}</li>" for i, k in enumerate(refs))}</ol>' if refs else ""}
-
-<nav class="pn" aria-label="Neighbouring nodes in this branch">
-<div>{f'<a href="../{prev["id"]}/"><span>Previous</span>{esc(prev["label"])}</a>' if prev else ""}</div>
-<div class="n">{f'<a href="../{nxt["id"]}/"><span>Next</span>{esc(nxt["label"])}</a>' if nxt else ""}</div>
-</nav>
-</main>
-"""
-    return (
-        HEAD.format(title=esc(n["label"]) + " · Quantum foundations", desc=esc(n["claim"]), style=STYLE)
-        + body
-        + TAIL.format(root="../../")
-    )
+def refresh_map(d, joined):
+    """Rewrite the line of index.html that holds the map's data."""
+    data = {"questions": d["questions"], "papers": d["papers"],
+            "claims": [{**c, "related": joined[c["id"]]} for c in d["claims"]]}
+    line = "const DATA = " + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + ";"
+    page = ROOT / "index.html"
+    text, n = re.subn(r"^const DATA = .*$", lambda m: line, page.read_text(), flags=re.M)
+    if n != 1:
+        raise SystemExit("could not find the data line in index.html")
+    page.write_text(text)
 
 
-def index_page():
-    rows = []
-    for b in data["branches"]:
-        ns = [n for n in nodes if n["branch"] == b["id"]]
-        rows.append(f'<h2>{esc(b["name"])} <span style="color:var(--mut);font-weight:400">· {len(ns)}</span></h2><div class="scroll"><table><thead><tr><th>Node</th><th>Status</th><th>Claim</th></tr></thead><tbody>')
-        for n in ns:
-            rows.append(
-                f'<tr><td><a href="{n["id"]}/">{esc(n["label"])}</a></td><td style="white-space:nowrap">{mark(n["status"])} {esc(ST[n["status"]]["name"])}</td><td>{esc(n["claim"])}</td></tr>'
-            )
-        rows.append("</tbody></table></div>")
-    body = f"""<nav class="top" aria-label="Breadcrumb"><a href="../">Quantum foundations map</a><span>›</span><span>All nodes</span></nav>
-<main>
-<h1>Every node of the map</h1>
-<p class="lede">{len(nodes)} research pages, one per node, each with a problem statement, the known results and follow-up questions.</p>
-{"".join(rows)}
-</main>
-"""
-    return HEAD.format(title="All nodes · Quantum foundations", desc="Index of research pages for every node of the quantum foundations map.", style=STYLE) + body + TAIL.format(root="../")
+def check(d, results, dirs):
+    """Stop before anything is written if the three files do not fit together."""
+    ids = [c["id"] for c in d["claims"]]
+    keys = {p["key"] for p in d["papers"]}
+    bad = [f"repeated id: {i}" for i in sorted({i for i in ids if ids.count(i) > 1})]
+    for c in d["claims"]:
+        i = c["id"]
+        if c["category"] not in FOLDERS or c["status"] not in STATUS or str(c["question"]) not in d["questions"]:
+            bad.append(f"{i}: unknown category, status or question")
+        if i not in results or i not in dirs:
+            bad.append(f"{i}: missing from results.json or directions.json")
+            continue
+        cited = set(c["papers"]).union(*(r["papers"] for r in results[i]["results"]))
+        bad += [f"{i}: unknown source {k}" for k in sorted(cited - keys)]
+    bad += [f"{i}: not in claims.json" for i in sorted((set(results) | set(dirs)) - set(ids))]
+    if bad:
+        raise SystemExit("\n".join(bad))
 
 
-def refresh_map():
-    """Rewrite the map's inline data block from data/map.json."""
-    j = lambda v: json.dumps(v, ensure_ascii=False)
-    block = (
-        f'const B={j([[b["id"], b["name"]] for b in data["branches"]])};\n'
-        f'const ST={j({k: [v["name"], v["desc"]] for k, v in ST.items()})};\n'
-        f"const FR=new Set({j(FRONTIER)});\n"
-        f'const SEC={j(data["sections"])};\n'
-        f'const S={j({k: [v["year"], v["authors"], v["title"], v["venue"]] for k, v in S.items()})};\n'
-        "const D=[\n"
-        + ",\n".join(
-            j([n["id"], n["branch"], n["label"], n["status"], n["section"], n["claim"], n["caveat"], " ".join(n["sources"])])
-            for n in nodes
-        )
-        + "\n];\n"
-    )
-    p = ROOT / "index.html"
-    h = p.read_text()
-    new, k = re.subn(r"const B=\[.*?(?=const N=D\.map)", lambda m: block, h, count=1, flags=re.S)
-    if k != 1:
-        raise SystemExit("Could not find the data block in index.html")
-    p.write_text(new)
+def main():
+    d, results, dirs = (json.loads((ROOT / f).read_text()) for f in ("claims.json", "results.json", "directions.json"))
+    check(d, results, dirs)
+    papers = {p["key"]: p for p in d["papers"]}
+    by_id = {c["id"]: c for c in d["claims"]}
+    joined = connect(d["claims"], results)
+
+    # Rebuild problems/ from scratch so renamed or removed nodes leave no stale pages.
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    OUT.mkdir()
+    (OUT / "style.css").write_text(CSS)
+    for cat, folder in FOLDERS.items():
+        lst = [c for c in d["claims"] if c["category"] == cat]
+        (OUT / folder).mkdir()
+        (OUT / folder / "index.html").write_text(branch_page(cat, lst))
+        for c in lst:
+            i = c["id"]
+            (OUT / page_path(c)).write_text(node_page(c, results[i], dirs[i], papers, by_id, joined[i], d["questions"]))
+    (OUT / "index.html").write_text(index_page(d["claims"]))
+    refresh_map(d, joined)
+    print(f"wrote {len(d['claims'])} pages in {len(FOLDERS)} folders and refreshed the map; "
+          f"{sum(map(len, joined.values())) // 2} connections")
 
 
-OUT.mkdir(exist_ok=True)
-for b in data["branches"]:
-    ns = [n for n in nodes if n["branch"] == b["id"]]
-    for i, n in enumerate(ns):
-        d = OUT / n["id"]
-        d.mkdir(exist_ok=True)
-        (d / "index.html").write_text(page(n, ns[i - 1] if i else None, ns[i + 1] if i + 1 < len(ns) else None))
-(OUT / "index.html").write_text(index_page())
-refresh_map()
-print(f"Wrote {len(nodes)} node pages and problems/index.html; refreshed index.html data.")
+if __name__ == "__main__":
+    main()

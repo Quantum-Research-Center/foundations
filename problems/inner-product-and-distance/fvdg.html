@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trace distance ↔ fidelity · Quantum foundations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=fvdg">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Inner product &amp; distance</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Inner product &amp; distance</div>
+<h1>Trace distance ↔ fidelity</h1>
+<p class="claim">Trace distance and fidelity bound each other from above and below, so they define the same topology.<sup><a href="#ref-1">[1]</a></sup></p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Trace distance $T$ and fidelity $F$ are both monotone under channels and both reduce to functions of $|\langle\phi|\psi\rangle|^2$ on pure states. How tightly does each bound the other, and do they agree on which of two pairs of states is closer?</p>
+<p class="note"><span class="lbl">The question behind it</span> Inner product, norm, and distance (<a href="../../questions.md">questions.md</a>, section 3)</p></section>
+<section id="known"><h2>What is known</h2><ul class="res">
+<li>With $F$ the squared fidelity, $1-\sqrt F\le T(\rho,\sigma)\le\sqrt{1-F}$ for all density matrices.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>The upper bound is an equality for pure states, and the lower bound is attained by commuting states that agree on part of their support and are orthogonal elsewhere, such as $(\tfrac12,\tfrac12,0)$ and $(\tfrac12,0,\tfrac12)$, so neither bound can be improved in general.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Consequently trace distance, Bures distance and Bures angle are uniformly equivalent and generate the same topology on finite-dimensional state space; convergence in one is convergence in all.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></li>
+<li>They are not monotonically related: there exist pairs with $T(\rho_1,\sigma_1)&lt;T(\rho_2,\sigma_2)$ but $F(\rho_1,\sigma_1)&lt;F(\rho_2,\sigma_2)$, so the two measures can order pairs of states differently.</li>
+</ul></section>
+<section id="limits"><h2>What it does not say</h2><p>The bounds are not tight in general; the two can rank pairs of states differently.</p></section>
+<section id="directions"><h2>Research directions</h2><ol class="dirs">
+<li><p>When two measures order pairs of states differently, is there any task whose figure of merit is sensitive only to the ordering, and which measure does it follow?</p></li>
+<li><p>The bounds are dimension independent; do they remain the right comparison in infinite dimensions, where trace-norm and weaker topologies on states differ?</p></li>
+<li><p>Is there a single-parameter family of quantities interpolating between $T$ and $1-\sqrt F$ (for instance via Rényi-type divergences), and does each member have an operational meaning?</p></li>
+<li><p>Fuchs and van de Graaf were motivated by cryptography: which security definitions actually require trace distance, and which could equally be stated with fidelity at a quadratic loss?</p></li>
+</ol></section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../inner-product-and-distance/helstrom.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Trace distance = discrimination</span><small>Inner product &amp; distance</small></a></li>
+<li><a href="../inner-product-and-distance/uhlmann.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Fidelity and Bures metrics</span><small>Inner product &amp; distance</small></a></li>
+<li><a href="../inner-product-and-distance/right-distance.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Which distance is correct?</span><small>Inner product &amp; distance</small></a></li>
+<li><a href="../dynamics-and-information/non-markov.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Non-Markovianity</span><small>Dynamics &amp; information</small></a></li>
+</ul></section>
+<section><h2>Sources</h2><ol class="srcs">
+<li id="ref-1">Fuchs &amp; van de Graaf (1999). <i>Cryptographic distinguishability measures for quantum-mechanical states</i>. IEEE Trans. Inf. Theory 45, 1216 (1999)</li>
+<li id="ref-2">Uhlmann (1976). <i>The transition probability in the state space of a *-algebra</i>. Rep. Math. Phys. 9, 273 (1976)</li>
+</ol></section>
+</main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
+</body>
+</html>

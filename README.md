@@ -1,9 +1,25 @@
 # foundations
 Exploring mathematical foundations of quantum information
 
-Research map: https://quantumresearch.center/foundations/ (source in [index.html](index.html), built from [questions.md](questions.md)).
+Research map: https://quantumresearch.center/foundations/
 
-Each node has a research page in [problems/](problems/) (`problems/<node-id>/`) with a problem statement, known results and follow-up questions. Node data lives in `data/map.json` and page content in `data/content/`; run `python3 build_problems.py` after editing either to regenerate the pages and the map's data.
+## Layout
+
+The repository is arranged like [quantumexperiments](https://github.com/Quantum-Research-Center/quantumexperiments).
+
+| Path | Contents |
+| --- | --- |
+| `index.html` | The map. Its data line is written by `build_problems.py`; the rest is edited by hand. |
+| `claims.json` | The sources, and one claim or question per node: its branch, status, limits and sources |
+| `results.json` | The problem statement and known results of each node |
+| `directions.json` | Research directions for each node |
+| `questions.md` | The probing questions that the nodes come from |
+| `problems/<branch>/<node-id>.html` | One page per node, written by `build_problems.py` |
+| `branches/` | Pages of work in progress, in one folder per git branch; `build_branches.py` writes the list |
+| `assets/` | Logo, icon and font |
+
+After editing a JSON file, run `python3 build_problems.py`. It rebuilds `problems/` from scratch, so do not edit the pages there.
+
 ## Questions to explore
 * Characterize inner product, norm, and distance
 * Which definitions give consistent formulation of quantum mechanics?

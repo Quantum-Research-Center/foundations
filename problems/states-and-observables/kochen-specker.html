@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kochen–Specker · Quantum foundations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=kochen-specker">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">States &amp; observables</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">States &amp; observables</div>
+<h1>Kochen–Specker</h1>
+<p class="claim">In dimension three or more, no assignment of definite values to all observables can be independent of which compatible observables are measured with them.<sup><a href="#ref-1">[1]</a></sup></p>
+<div class="meta-row"><span class="st st-refuted"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><path d="M-4.0,-4.0L4.0,4.0M4.0,-4.0L-4.0,4.0" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg> No-go</span><span class="hint">Shown impossible, or the naive statement is false.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">A noncontextual value assignment gives each observable a definite value, with the value of an observable independent of which other compatible observables are measured with it, and respects functional relations among commuting observables. For projections this means assigning 0 or 1 to every projection so that exactly one projection in each orthonormal basis receives 1. The question is whether such an assignment exists for the projections of a Hilbert space of dimension $d$.</p>
+<p class="note"><span class="lbl">The question behind it</span> Observables (<a href="../../questions.md">questions.md</a>, section 5)</p></section>
+<section id="known"><h2>What is known</h2><ul class="res">
+<li>For $d\ge 3$ no noncontextual value assignment exists; Kochen and Specker proved this with a finite set of 117 directions in $\mathbb R^3$, which embeds in every higher dimension.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>In $d=2$ noncontextual hidden-variable models do exist, since no two distinct bases share an element; Kochen and Specker gave one explicitly.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Gleason&#x27;s theorem implies the result for $d\ge3$ by a continuity argument, since the only measures on projections are of the form $\operatorname{tr}(\rho P)$, which never take only the values 0 and 1. Much smaller proofs are known, for example 18 vectors in $d=4$.<sup><a href="#ref-2">[2]</a></sup></li>
+<li>Contextuality has been linked to computational advantage: for odd prime dimension it is necessary for universality in the magic-state injection model.<sup><a href="#ref-3">[3]</a></sup></li>
+</ul></section>
+<section id="limits"><h2>What it does not say</h2><p>It rules out non-contextual values, not hidden variables as such.</p></section>
+<section id="directions"><h2>Research directions</h2><ol class="dirs">
+<li><p>The theorem uses exact orthogonality; does it survive when measurements are only known to finite precision, and what does the debate over finite-precision models show about this?</p></li>
+<li><p>Noncontextuality assumes that the same projection measured in different bases is the same observable; is that operationally justified, or does it already encode the Hilbert space structure being tested?</p></li>
+<li><p>How does Kochen–Specker contextuality relate to Spekkens&#x27; generalised contextuality, which applies to preparations and to unsharp measurements; which notion should count as the resource?</p></li>
+<li><p>Why is dimension two exempt, and should a qubit then be considered a classically explicable system?</p></li>
+</ol></section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../states-and-observables/excess-baggage.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Ontological excess baggage</span><small>States &amp; observables</small></a></li>
+<li><a href="../states-and-observables/which-assumption.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-4.8L4.8,0L0,4.8L-4.8,0Z" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>Which assumption to drop?</span><small>States &amp; observables</small></a></li>
+<li><a href="../states-and-observables/contextuality-magic.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Contextuality supplies magic</span><small>States &amp; observables</small></a></li>
+<li><a href="../measurement-and-probability/gleason.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Gleason&#x27;s theorem</span><small>Measurement &amp; probability</small></a></li>
+<li><a href="../measurement-and-probability/quantum-logic.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Quantum logic</span><small>Measurement &amp; probability</small></a></li>
+<li><a href="../dynamics-and-information/speedup-source.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Source of quantum speedup</span><small>Dynamics &amp; information</small></a></li>
+<li><a href="../reconstructions-and-tests/no-extension.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-3.2,-3.2L3.2,3.2M3.2,-3.2L-3.2,3.2" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg><span>No better extension</span><small>Reconstructions &amp; tests</small></a></li>
+</ul></section>
+<section><h2>Sources</h2><ol class="srcs">
+<li id="ref-1">Kochen &amp; Specker (1967). <i>The problem of hidden variables in quantum mechanics</i>. J. Math. Mech. 17, 59 (1967)</li>
+<li id="ref-2">Gleason (1957). <i>Measures on the closed subspaces of a Hilbert space</i>. J. Math. Mech. 6, 885 (1957)</li>
+<li id="ref-3">Howard, Wallman, Veitch &amp; Emerson (2014). <i>Contextuality supplies the magic for quantum computation</i>. Nature 510, 351 (2014)</li>
+</ol></section>
+</main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testing the framework · Quantum foundations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=test-framework">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Reconstructions &amp; tests</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Reconstructions &amp; tests</div>
+<h1>Testing the framework</h1>
+<p class="claim">Experiments can bound how far nature lies from quantum theory inside the GPT landscape.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></p>
+<div class="meta-row"><span class="st st-partial"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg> Partial</span><span class="hint">Settled in some cases, or only under extra assumptions.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">How can quantum theory be tested as a framework rather than through particular Hamiltonians or states? The idea is to embed it in a larger family of theories, such as generalized probabilistic theories or theories with higher-order interference, and design experiments whose outcomes bound the parameters measuring deviation from the quantum case, while keeping track of which framework assumptions are not being tested.</p>
+<p class="note"><span class="lbl">The question behind it</span> Physics vs. mathematics (<a href="../../questions.md">questions.md</a>, section 14)</p></section>
+<section id="known"><h2>What is known</h2><ul class="res">
+<li>Quantum theory predicts that interference is at most of second order: the Sorkin parameter combining one-, two- and three-path intensities vanishes. A triple-slit experiment with single photons bounded this parameter to about $10^{-2}$ of the expected second-order interference term.<sup><a href="#ref-3">[3]</a></sup><sup><a href="#ref-2">[2]</a></sup></li>
+<li>A theory-agnostic tomography of single-photon polarisation in the GPT framework found state and effect spaces consistent with those of a qubit, putting quantitative bounds on how far the true GPT could be from quantum theory.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Network Bell-type experiments test real-number quantum theory against complex quantum theory, under assumptions that the sources are independent and that composites are described by tensor products.<sup><a href="#ref-4">[4]</a></sup></li>
+<li>Loophole-free Bell tests exclude local hidden-variable theories without relying on quantum theory being correct, providing a framework-independent constraint.<sup><a href="#ref-5">[5]</a></sup><sup><a href="#ref-6">[6]</a></sup></li>
+</ul></section>
+<section id="limits"><h2>What it does not say</h2><p>They test assumptions of the GPT framework, not of everything.</p></section>
+<section id="directions"><h2>Research directions</h2><ol class="dirs">
+<li><p>Triple-slit tests must account for non-classical (looped) paths that can mimic a non-zero Sorkin parameter; how sure can one be that a null result tests the Born rule and not only the approximations made in modelling paths?</p></li>
+<li><p>The GPT approach assumes that preparations and measurements can be freely combined and that probabilities are linear in states; what experiment could test those assumptions themselves?</p></li>
+<li><p>Which feature of Hilbert space (complex scalars, tensor products, the Born rule, linearity of dynamics) is currently least tightly constrained by experiment?</p></li>
+<li><p>What would a positive deviation look like in data, and how would one rule out systematic errors in a theory-agnostic analysis?</p></li>
+</ol></section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../numbers-and-spaces/real-falsified.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Real QT falsified in networks</span><small>Numbers &amp; spaces</small></a></li>
+<li><a href="../numbers-and-spaces/linearity-exact.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Is linearity exact?</span><small>Numbers &amp; spaces</small></a></li>
+<li><a href="../states-and-observables/bell.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-3.2,-3.2L3.2,3.2M3.2,-3.2L-3.2,3.2" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg><span>Bell nonlocality</span><small>States &amp; observables</small></a></li>
+<li><a href="../states-and-observables/which-assumption.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-4.8L4.8,0L0,4.8L-4.8,0Z" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>Which assumption to drop?</span><small>States &amp; observables</small></a></li>
+<li><a href="../measurement-and-probability/third-order.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>No third-order interference</span><small>Measurement &amp; probability</small></a></li>
+<li><a href="../measurement-and-probability/born-exact.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Is the Born rule exact?</span><small>Measurement &amp; probability</small></a></li>
+<li><a href="../composition-and-correlation/why-tsirelson.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Why 2√2?</span><small>Composition &amp; correlation</small></a></li>
+<li><a href="../reconstructions-and-tests/gpt.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Generalized probabilistic theories</span><small>Reconstructions &amp; tests</small></a></li>
+</ul></section>
+<section><h2>Sources</h2><ol class="srcs">
+<li id="ref-1">Mazurek, Pusey, Resch &amp; Spekkens (2021). <i>Experimentally bounding deviations from quantum theory in the landscape of generalized probabilistic theories</i>. PRX Quantum 2, 020302 (2021)</li>
+<li id="ref-2">Sinha et al. (2010). <i>Ruling out multi-order interference in quantum mechanics</i>. Science 329, 418 (2010)</li>
+<li id="ref-3">Sorkin (1994). <i>Quantum mechanics as quantum measure theory</i>. Mod. Phys. Lett. A 9, 3119 (1994)</li>
+<li id="ref-4">Renou et al. (2021). <i>Quantum theory based on real numbers can be experimentally falsified</i>. Nature 600, 625 (2021)</li>
+<li id="ref-5">Hensen et al. (2015). <i>Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres</i>. Nature 526, 682 (2015)</li>
+<li id="ref-6">Bell (1964). <i>On the Einstein Podolsky Rosen paradox</i>. Physics 1, 195 (1964)</li>
+</ol></section>
+</main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
+</body>
+</html>

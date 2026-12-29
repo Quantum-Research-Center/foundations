@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Born rule from decisions · Quantum foundations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=decision-born">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Measurement &amp; probability</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Measurement &amp; probability</div>
+<h1>Born rule from decisions</h1>
+<p class="claim">In many-worlds, rational agents should weight branches by squared amplitudes (Deutsch–Wallace).<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></p>
+<div class="meta-row"><span class="st st-contested"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><path d="M0,-6.0L6.0,0L0,6.0L-6.0,0Z" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg> Contested</span><span class="hint">Answers exist but rest on interpretation; no consensus.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">In Everettian quantum mechanics every outcome of a measurement occurs on some decohered branch, so &#x27;the probability of an outcome&#x27; needs a new meaning. Deutsch and Wallace ask how a rational agent who knows the branching structure should weigh outcomes when choosing between quantum bets, and argue that axioms of rationality force weights equal to $|\langle i|\psi\rangle|^2$. The question is whether those axioms are independently motivated or smuggle in the Born rule.</p>
+<p class="note"><span class="lbl">The question behind it</span> Measurement and the Born rule (<a href="../../questions.md">questions.md</a>, section 6)</p></section>
+<section id="known"><h2>What is known</h2><ul class="res">
+<li>Deutsch showed that, under decision-theoretic axioms and the assumption that physically equivalent games have equal value, a rational agent values a quantum game as the Born-weighted average of its payoffs; the key step is symmetry for equal-amplitude superpositions, extended to unequal amplitudes by fine-graining.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Wallace recast the argument as a representation theorem: given axioms including diachronic consistency, state supervenience and branching indifference, an agent&#x27;s preferences over quantum acts are represented by Born-rule expectations and by nothing else.<sup><a href="#ref-2">[2]</a></sup></li>
+<li>Main criticisms: branching indifference and the claim that only the quantum state matters exclude rules such as branch counting by fiat; the argument presupposes a decoherence-defined branch structure; and a decision-theoretic weight may not explain why observed relative frequencies match it. Defenders reply that branch number is not well defined, so branch counting is not a coherent rival.<sup><a href="#ref-2">[2]</a></sup></li>
+<li>Whatever its status, the derivation applies only within a many-worlds reading; it is not available to single-outcome interpretations, where probabilities must be explained differently.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></li>
+</ul></section>
+<section id="limits"><h2>What it does not say</h2><p>Critics argue the derivation presupposes what it sets out to prove.</p></section>
+<section id="directions"><h2>Research directions</h2><ol class="dirs">
+<li><p>Branching indifference says an agent should not care about splitting that has no payoff consequences; is there an argument for it that does not already treat amplitude-squared as the measure of what matters?</p></li>
+<li><p>If the number of branches is not well defined, what fixes the branch structure that the rational agent reasons about, and how coarse can decoherence be before the derivation fails?</p></li>
+<li><p>Does a decision-theoretic weight explain the statistics we see in the lab, or does it only tell us how to bet on them?</p></li>
+<li><p>Could a rational agent consistently adopt a non-Born rule that violates one of Wallace&#x27;s axioms while still being empirically unrefuted on its own branch?</p></li>
+</ol></section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../measurement-and-probability/collapse.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-4.8L4.8,0L0,4.8L-4.8,0Z" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>Is collapse physical?</span><small>Measurement &amp; probability</small></a></li>
+<li><a href="../measurement-and-probability/frauchiger-renner.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-3.2,-3.2L3.2,3.2M3.2,-3.2L-3.2,3.2" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg><span>Frauchiger–Renner</span><small>Measurement &amp; probability</small></a></li>
+</ul></section>
+<section><h2>Sources</h2><ol class="srcs">
+<li id="ref-1">Deutsch (1999). <i>Quantum theory of probability and decisions</i>. Proc. R. Soc. A 455, 3129 (1999)</li>
+<li id="ref-2">Wallace (2012). <i>The Emergent Multiverse</i>. Oxford University Press (2012)</li>
+</ol></section>
+</main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
+</body>
+</html>

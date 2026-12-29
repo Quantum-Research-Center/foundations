@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quantum logic · Quantum foundations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=quantum-logic">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Measurement &amp; probability</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Measurement &amp; probability</div>
+<h1>Quantum logic</h1>
+<p class="claim">The lattice of closed subspaces is orthomodular but not distributive.<sup><a href="#ref-1">[1]</a></sup></p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Birkhoff and von Neumann proposed that the experimental propositions of a quantum system are the closed subspaces of $\mathcal H$, with meet as intersection, join as closed linear span and negation as orthogonal complement. What algebraic structure is this lattice, how does it differ from a Boolean algebra, and does that make quantum theory a revision of logic or just a different structure of propositions?</p>
+<p class="note"><span class="lbl">The question behind it</span> Probability and logic (<a href="../../questions.md">questions.md</a>, section 11)</p></section>
+<section id="known"><h2>What is known</h2><ul class="res">
+<li>The lattice of closed subspaces is an orthocomplemented lattice that is orthomodular: if $a\le b$ then $b=a\vee(b\wedge a^\perp)$. It is not distributive in dimension two or more: for three distinct lines $p,q,r$ in a plane, $p\wedge(q\vee r)=p$ while $(p\wedge q)\vee(p\wedge r)=0$.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>The lattice is modular in finite dimensions but not in infinite dimensions; Birkhoff and von Neumann suggested modularity as the right axiom, which led von Neumann to continuous geometries and type $II_1$ factors.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Representation theorems recover Hilbert space from lattice axioms: by Piron&#x27;s theorem an irreducible, complete, atomic orthomodular lattice with the covering law and of height at least four is the lattice of closed subspaces of an orthomodular space over a division ring with involution. Solèr&#x27;s theorem then shows that if the space has an infinite orthonormal sequence, the ring is the reals, complexes or quaternions.<sup><a href="#ref-2">[2]</a></sup></li>
+<li>There is no lattice homomorphism from the subspace lattice to the two-element Boolean algebra when $\dim\mathcal H\ge 3$, which is the logical content of the Kochen–Specker theorem.<sup><a href="#ref-3">[3]</a></sup><sup><a href="#ref-4">[4]</a></sup></li>
+</ul></section>
+<section id="limits"><h2>What it does not say</h2><p>Whether this is a fact about logic or about propositions is disputed.</p></section>
+<section id="directions"><h2>Research directions</h2><ol class="dirs">
+<li><p>Does the failure of distributivity reflect a different logic, or only the fact that the join of incompatible propositions is not an experimentally testable proposition?</p></li>
+<li><p>Solèr&#x27;s theorem needs an infinite orthonormal sequence; is there any operational motivation for that axiom in quantum information, which mostly lives in finite dimensions?</p></li>
+<li><p>Which physical principle corresponds to the covering law, and what kind of theory do we get if we drop it?</p></li>
+<li><p>Can a quantum logic of effects (POVMs), rather than projections, be given a comparable representation theorem?</p></li>
+</ol></section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../states-and-observables/kochen-specker.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-3.2,-3.2L3.2,3.2M3.2,-3.2L-3.2,3.2" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg><span>Kochen–Specker</span><small>States &amp; observables</small></a></li>
+<li><a href="../states-and-observables/which-assumption.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-4.8L4.8,0L0,4.8L-4.8,0Z" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>Which assumption to drop?</span><small>States &amp; observables</small></a></li>
+<li><a href="../measurement-and-probability/gleason.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Gleason&#x27;s theorem</span><small>Measurement &amp; probability</small></a></li>
+<li><a href="../reconstructions-and-tests/soler.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Solèr&#x27;s theorem</span><small>Reconstructions &amp; tests</small></a></li>
+<li><a href="../reconstructions-and-tests/operational-form.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Minimal operational formulation</span><small>Reconstructions &amp; tests</small></a></li>
+</ul></section>
+<section><h2>Sources</h2><ol class="srcs">
+<li id="ref-1">Birkhoff &amp; von Neumann (1936). <i>The logic of quantum mechanics</i>. Ann. Math. 37, 823 (1936)</li>
+<li id="ref-2">Solèr (1995). <i>Characterization of Hilbert spaces by orthomodular spaces</i>. Commun. Algebra 23, 219 (1995)</li>
+<li id="ref-3">Kochen &amp; Specker (1967). <i>The problem of hidden variables in quantum mechanics</i>. J. Math. Mech. 17, 59 (1967)</li>
+<li id="ref-4">Gleason (1957). <i>Measures on the closed subspaces of a Hilbert space</i>. J. Math. Mech. 6, 885 (1957)</li>
+</ol></section>
+</main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
+</body>
+</html>

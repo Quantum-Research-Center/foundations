@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stone&#x27;s theorem · Quantum foundations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=stone">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Dynamics &amp; information</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Dynamics &amp; information</div>
+<h1>Stone&#x27;s theorem</h1>
+<p class="claim">Continuous one-parameter unitary groups correspond exactly to self-adjoint generators.<sup><a href="#ref-1">[1]</a></sup></p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Given a family $U(t)$, $t\in\mathbb{R}$, of unitaries on a Hilbert space with $U(s+t)=U(s)U(t)$ and $U(0)=I$, when does it have a generator, and what kind of operator is it? Stone&#x27;s theorem answers this under strong continuity, i.e. $t\mapsto U(t)\psi$ continuous for every vector $\psi$, and identifies the generator as a possibly unbounded self-adjoint operator defined on a dense domain.</p>
+<p class="note"><span class="lbl">The question behind it</span> Dynamics and channels (<a href="../../questions.md">questions.md</a>, section 9)</p></section>
+<section id="known"><h2>What is known</h2><ul class="res">
+<li>Every strongly continuous one-parameter unitary group has the form $U(t)=e^{-itH}$ for a unique self-adjoint $H$, and conversely every self-adjoint $H$ generates such a group via the spectral theorem. The domain of $H$ is exactly the set of vectors on which $U(t)\psi$ is differentiable at $t=0$.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>On a separable Hilbert space, weak measurability of $t\mapsto U(t)$ already implies strong continuity (von Neumann), so the continuity assumption can be weakened to a measurability assumption but not dropped entirely.</li>
+<li>A merely symmetric (Hermitian but not self-adjoint) operator does not generate a unitary group. Its self-adjoint extensions, classified by von Neumann&#x27;s deficiency indices, may be none, one, or many, and different extensions give physically different dynamics, for example different boundary conditions for a particle in a box.</li>
+<li>The theorem is the $\mathbb{R}$ case of a general correspondence: strongly continuous unitary representations of a Lie group are determined by self-adjoint representatives of its Lie algebra on a common dense domain, which is why conserved quantities appear as self-adjoint generators of symmetries.</li>
+</ul></section>
+<section id="limits"><h2>What it does not say</h2><p>It assumes continuous time and strong continuity.</p></section>
+<section id="directions"><h2>Research directions</h2><ol class="dirs">
+<li><p>If time evolution were only measurable or only defined for rational $t$, which physical predictions would change, if any?</p></li>
+<li><p>When a Hamiltonian is given as a differential expression on smooth functions, what physical principle, rather than mathematical convenience, selects one self-adjoint extension over another?</p></li>
+<li><p>Is the self-adjointness of the Hamiltonian an independent postulate, or is it fully explained by demanding a strongly continuous unitary group?</p></li>
+<li><p>Does the group law $U(s+t)=U(s)U(t)$ itself encode a hidden assumption of time homogeneity, and what replaces Stone&#x27;s theorem for time-dependent Hamiltonians with unbounded generators?</p></li>
+</ol></section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../numbers-and-spaces/ccr-unbounded.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>CCR need unbounded operators</span><small>Numbers &amp; spaces</small></a></li>
+<li><a href="../numbers-and-spaces/stone-vn.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Stone–von Neumann uniqueness</span><small>Numbers &amp; spaces</small></a></li>
+<li><a href="../dynamics-and-information/unitarity.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Why unitarity?</span><small>Dynamics &amp; information</small></a></li>
+<li><a href="../dynamics-and-information/time-operator.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-3.2,-3.2L3.2,3.2M3.2,-3.2L-3.2,3.2" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg><span>No time operator</span><small>Dynamics &amp; information</small></a></li>
+</ul></section>
+<section><h2>Sources</h2><ol class="srcs">
+<li id="ref-1">Stone (1932). <i>On one-parameter unitary groups in Hilbert space</i>. Ann. Math. 33, 643 (1932)</li>
+</ol></section>
+</main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
+</body>
+</html>
