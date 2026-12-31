@@ -1,0 +1,19 @@
+{
+ "title": "Distance as the cost of conversion",
+ "domain": "Distances between states",
+ "question": "Which distances between quantum states arise as the least cost of turning one into the other?",
+ "why": "We usually call two states close when they are hard to tell apart. One could as well call them close when little work turns one into the other, and the two ideas need not agree.",
+ "first": "State the axioms for a cost of conversion under unitaries and compare the induced distance with the Bures angle for pure states.",
+ "done": "A characterisation for pure states, and one theorem or counterexample for mixed states.",
+ "stage": "question",
+ "opened": "2026-12-31",
+ "updated": "2026-12-31",
+ "results": [],
+ "open": [],
+ "log": [
+  {
+   "date": "2026-12-31",
+   "text": "The question was chosen and the branch opened."
+  }
+ ]
+}
