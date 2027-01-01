@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,12 +22,12 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Quantum theory postulates that two systems with Hilbert spaces $\mathcal H_A$ and $\mathcal H_B$ combine into $\mathcal H_A \otimes \mathcal H_B$. In the generalized probabilistic theory (GPT) framework one asks whether this rule can instead be derived from operational requirements on how states and effects of the parts determine those of the whole, such as local tomography (joint states are fixed by statistics of local measurements), no-signalling, and associativity of composition.</p>
+<p class="lede">Quantum theory postulates that two systems with Hilbert spaces \(\mathcal H_A\) and \(\mathcal H_B\) combine into \(\mathcal H_A \otimes \mathcal H_B\). In the generalized probabilistic theory (GPT) framework one asks whether this rule can instead be derived from operational requirements on how states and effects of the parts determine those of the whole, such as local tomography (joint states are fixed by statistics of local measurements), no-signalling, and associativity of composition.</p>
 <p class="note"><span class="lbl">The question behind it</span> Composite systems and the tensor product (<a href="../../questions.md">questions.md</a>, section 7)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>In Hardy&#x27;s reconstruction the number of parameters $K$ needed to specify a state satisfies $K_{AB}=K_AK_B$ and the number of distinguishable states satisfies $N_{AB}=N_AN_B$; these composition axioms, together with the others, single out complex quantum theory with its tensor-product rule.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>In Hardy&#x27;s reconstruction the number of parameters \(K\) needed to specify a state satisfies \(K_{AB}=K_AK_B\) and the number of distinguishable states satisfies \(N_{AB}=N_AN_B\); these composition axioms, together with the others, single out complex quantum theory with its tensor-product rule.<sup><a href="#ref-1">[1]</a></sup></li>
 <li>Masanes and Müller derive finite-dimensional quantum theory, including the tensor-product composite, from requirements that include local tomography, continuous reversibility and the existence of a finite information unit.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-3">[3]</a></sup></li>
-<li>Local tomography fails in real-amplitude quantum theory: composite real systems have more parameters than the product of the local ones, so the counting $K_{AB}=K_AK_B$ is precisely what separates complex from real quantum theory.<sup><a href="#ref-4">[4]</a></sup><sup><a href="#ref-5">[5]</a></sup></li>
+<li>Local tomography fails in real-amplitude quantum theory: composite real systems have more parameters than the product of the local ones, so the counting \(K_{AB}=K_AK_B\) is precisely what separates complex from real quantum theory.<sup><a href="#ref-4">[4]</a></sup><sup><a href="#ref-5">[5]</a></sup></li>
 <li>In general GPTs the composite state space is not fixed by the local ones: with local tomography it must lie between the minimal tensor product (separable states only) and the maximal tensor product (all no-signalling states, as in boxworld), and further axioms are needed to land on the quantum composite.<sup><a href="#ref-6">[6]</a></sup></li>
 <li>Categorical approaches recover the category of Hilbert spaces, with its monoidal product, from axioms on a dagger monoidal category rather than from probabilistic assumptions.<sup><a href="#ref-7">[7]</a></sup><sup><a href="#ref-8">[8]</a></sup></li>
 </ul></section>
@@ -42,7 +42,7 @@
 <li><a href="../numbers-and-spaces/local-tomography.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Complex from local tomography</span><small>Numbers &amp; spaces</small></a></li>
 <li><a href="../numbers-and-spaces/real-single.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Real QT mimics single systems</span><small>Numbers &amp; spaces</small></a></li>
 <li><a href="../numbers-and-spaces/finitist.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>A finitist quantum theory?</span><small>Numbers &amp; spaces</small></a></li>
-<li><a href="../composition-and-correlation/why-tsirelson.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Why 2√2?</span><small>Composition &amp; correlation</small></a></li>
+<li><a href="../composition-and-correlation/why-tsirelson.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Why \(2\sqrt{2}\)?</span><small>Composition &amp; correlation</small></a></li>
 <li><a href="../dynamics-and-information/it-from-bit.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-4.8L4.8,0L0,4.8L-4.8,0Z" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>It from bit?</span><small>Dynamics &amp; information</small></a></li>
 <li><a href="../reconstructions-and-tests/hardy-axioms.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Hardy&#x27;s five axioms</span><small>Reconstructions &amp; tests</small></a></li>
 <li><a href="../reconstructions-and-tests/cdp.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Informational derivation</span><small>Reconstructions &amp; tests</small></a></li>
@@ -66,8 +66,5 @@
 <li id="ref-8">Heunen &amp; Kornell (2022). <i>Axioms for the category of Hilbert spaces</i>. Proc. Natl. Acad. Sci. 119, e2117024119 (2022)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

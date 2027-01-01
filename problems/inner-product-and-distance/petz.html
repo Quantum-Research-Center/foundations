@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,11 +22,11 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">A Riemannian metric on the interior of the set of $n\times n$ density matrices is monotone if the length of tangent vectors does not increase under any completely positive trace-preserving map. Classify all such metrics and ask what, if anything, distinguishes one of them.</p>
+<p class="lede">A Riemannian metric on the interior of the set of \(n\times n\) density matrices is monotone if the length of tangent vectors does not increase under any completely positive trace-preserving map. Classify all such metrics and ask what, if anything, distinguishes one of them.</p>
 <p class="note"><span class="lbl">The question behind it</span> Inner product, norm, and distance (<a href="../../questions.md">questions.md</a>, section 3)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>Monotone Riemannian metrics are in one-to-one correspondence (up to normalization) with operator monotone functions $f:(0,\infty)\to(0,\infty)$ satisfying $f(t)=tf(1/t)$ and $f(1)=1$; this classification, building on Morozova and Čencov, is Petz&#x27;s theorem.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>There is a smallest monotone metric, from $f(t)=(1+t)/2$, which is the Bures or symmetric logarithmic derivative metric, and a largest, from $f(t)=2t/(1+t)$, the right logarithmic derivative metric; others include the Bogoliubov–Kubo–Mori metric (the Hessian of Umegaki relative entropy) and the Wigner–Yanase metric.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Monotone Riemannian metrics are in one-to-one correspondence (up to normalization) with operator monotone functions \(f:(0,\infty)\to(0,\infty)\) satisfying \(f(t)=tf(1/t)\) and \(f(1)=1\); this classification, building on Morozova and Čencov, is Petz&#x27;s theorem.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>There is a smallest monotone metric, from \(f(t)=(1+t)/2\), which is the Bures or symmetric logarithmic derivative metric, and a largest, from \(f(t)=2t/(1+t)\), the right logarithmic derivative metric; others include the Bogoliubov–Kubo–Mori metric (the Hessian of Umegaki relative entropy) and the Wigner–Yanase metric.<sup><a href="#ref-1">[1]</a></sup></li>
 <li>Every monotone metric restricts on commuting (simultaneously diagonal) density matrices to a multiple of the classical Fisher information metric, so all of them extend the Čencov-unique classical metric.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></li>
 <li>The family is infinite, so monotonicity alone does not single out a quantum Fisher metric; the differences arise entirely from noncommutativity.<sup><a href="#ref-1">[1]</a></sup></li>
 </ul></section>
@@ -47,8 +47,5 @@
 <li id="ref-2">Čencov (1982). <i>Statistical Decision Rules and Optimal Inference</i>. AMS Translations of Math. Monographs 53 (1982)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

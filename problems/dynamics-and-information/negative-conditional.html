@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,12 +22,12 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Classically $H(A|B)\ge0$. The quantum conditional entropy $S(A|B)=S(AB)-S(B)$ can be negative, down to $-\log d_A$ for maximally entangled states. What does a negative value mean operationally?</p>
+<p class="lede">Classically \(H(A|B)\ge0\). The quantum conditional entropy \(S(A|B)=S(AB)-S(B)\) can be negative, down to \(-\log d_A\) for maximally entangled states. What does a negative value mean operationally?</p>
 <p class="note"><span class="lbl">The question behind it</span> Information and entropy (<a href="../../questions.md">questions.md</a>, section 10)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>In state merging, Alice and Bob share copies of $\rho_{AB}$ purified by a referee; the optimal entanglement cost for Alice to transfer her part to Bob, using LOCC, is $S(A|B)$ ebits per copy. When $S(A|B)&lt;0$ they end with $-S(A|B)$ ebits of extra entanglement.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>Negative conditional entropy implies entanglement: separable states satisfy $S(A|B)\ge0$, although many entangled states also have $S(A|B)\ge0$.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>The coherent information $-S(A|B)$ is an achievable rate for one-way entanglement distillation (the hashing bound).</li>
+<li>In state merging, Alice and Bob share copies of \(\rho_{AB}\) purified by a referee; the optimal entanglement cost for Alice to transfer her part to Bob, using LOCC, is \(S(A|B)\) ebits per copy. When \(S(A|B)&lt;0\) they end with \(-S(A|B)\) ebits of extra entanglement.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Negative conditional entropy implies entanglement: separable states satisfy \(S(A|B)\ge0\), although many entangled states also have \(S(A|B)\ge0\).<sup><a href="#ref-1">[1]</a></sup></li>
+<li>The coherent information \(-S(A|B)\) is an achievable rate for one-way entanglement distillation (the hashing bound).</li>
 <li>Thermodynamically, erasing a system in the presence of a quantum memory with which it is entangled can extract work when the conditional entropy is negative, extending Landauer&#x27;s bound.<sup><a href="#ref-2">[2]</a></sup></li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>It gives the quantity an operational meaning but does not explain it fully.</p></section>
@@ -46,8 +46,5 @@
 <li id="ref-2">Landauer (1961). <i>Irreversibility and heat generation in the computing process</i>. IBM J. Res. Dev. 5, 183 (1961)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

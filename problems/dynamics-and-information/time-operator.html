@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,11 +22,11 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Position and momentum are conjugate self-adjoint operators; is there an analogous self-adjoint time operator $T$ with $[T,H]=i$, or at least $e^{-iHs}Te^{iHs}=T+s$, when the Hamiltonian $H$ is bounded below? Pauli&#x27;s objection says no; the question is what precise statement is ruled out and what is left.</p>
+<p class="lede">Position and momentum are conjugate self-adjoint operators; is there an analogous self-adjoint time operator \(T\) with \([T,H]=i\), or at least \(e^{-iHs}Te^{iHs}=T+s\), when the Hamiltonian \(H\) is bounded below? Pauli&#x27;s objection says no; the question is what precise statement is ruled out and what is left.</p>
 <p class="note"><span class="lbl">The question behind it</span> Dynamics and channels (<a href="../../questions.md">questions.md</a>, section 9)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>Pauli&#x27;s argument: if $T$ were self-adjoint and conjugate to $H$, then $e^{i\epsilon T}$ would shift the spectrum of $H$ by $\epsilon$ for every real $\epsilon$, so the spectrum would be all of $\mathbb{R}$, contradicting a ground state. The original argument ignores domain issues.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>A rigorous version uses the Weyl form of the commutation relations: by the Stone–von Neumann uniqueness theorem, any pair satisfying them is unitarily equivalent to copies of the Schrödinger pair, in which both operators have spectrum $\mathbb{R}$; so no semibounded $H$ admits a Weyl-conjugate self-adjoint $T$.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-3">[3]</a></sup></li>
+<li>Pauli&#x27;s argument: if \(T\) were self-adjoint and conjugate to \(H\), then \(e^{i\epsilon T}\) would shift the spectrum of \(H\) by \(\epsilon\) for every real \(\epsilon\), so the spectrum would be all of \(\mathbb{R}\), contradicting a ground state. The original argument ignores domain issues.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>A rigorous version uses the Weyl form of the commutation relations: by the Stone–von Neumann uniqueness theorem, any pair satisfying them is unitarily equivalent to copies of the Schrödinger pair, in which both operators have spectrum \(\mathbb{R}\); so no semibounded \(H\) admits a Weyl-conjugate self-adjoint \(T\).<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-3">[3]</a></sup></li>
 <li>Time-covariant POVMs, such as time-of-arrival observables for a free particle, exist for suitable semibounded Hamiltonians. They are not projection-valued, but by Naimark&#x27;s theorem they are the restriction of projective measurements on a larger space.<sup><a href="#ref-4">[4]</a></sup></li>
 <li>Symmetric but not self-adjoint operators satisfying the canonical commutator on a dense domain can also exist; Pauli&#x27;s argument excludes self-adjointness, not every operator with the right commutator.</li>
 </ul></section>
@@ -51,8 +51,5 @@
 <li id="ref-4">Naimark (1940). <i>Spectral functions of a symmetric operator</i>. Izv. Akad. Nauk SSSR Ser. Mat. 4, 277 (1940)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

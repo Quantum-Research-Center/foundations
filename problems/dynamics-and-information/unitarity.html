@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,11 +22,11 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Why should the evolution of a closed quantum system be unitary? The standard argument takes symmetries to be bijections of pure states (rays) that preserve transition probabilities $|\langle\phi|\psi\rangle|^2$, invokes Wigner&#x27;s theorem to represent each by a unitary or antiunitary operator, and then uses continuity and the group structure of time translations to exclude the antiunitary case and fix phases.</p>
+<p class="lede">Why should the evolution of a closed quantum system be unitary? The standard argument takes symmetries to be bijections of pure states (rays) that preserve transition probabilities \(|\langle\phi|\psi\rangle|^2\), invokes Wigner&#x27;s theorem to represent each by a unitary or antiunitary operator, and then uses continuity and the group structure of time translations to exclude the antiunitary case and fix phases.</p>
 <p class="note"><span class="lbl">The question behind it</span> Dynamics and channels (<a href="../../questions.md">questions.md</a>, section 9)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
 <li>Wigner&#x27;s theorem: every bijection of the rays of a complex Hilbert space preserving transition probabilities is induced by an operator that is either unitary or antiunitary, unique up to a phase. Bargmann gave a rigorous proof and clarified the phase choices.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></li>
-<li>For a one-parameter group, $U(t)=U(t/2)^2$ and the square of an antiunitary operator is unitary, so every element is unitary. Continuous projective representations of $\mathbb{R}$ lift to genuine unitary representations, so the phase ambiguity can be removed and Stone&#x27;s theorem then supplies a self-adjoint Hamiltonian.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-3">[3]</a></sup></li>
+<li>For a one-parameter group, \(U(t)=U(t/2)^2\) and the square of an antiunitary operator is unitary, so every element is unitary. Continuous projective representations of \(\mathbb{R}\) lift to genuine unitary representations, so the phase ambiguity can be removed and Stone&#x27;s theorem then supplies a self-adjoint Hamiltonian.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-3">[3]</a></sup></li>
 <li>Weinberg&#x27;s proposed nonlinear generalisation of quantum dynamics, when combined with entanglement and standard measurement, allows superluminal signalling, as shown by Gisin. This is often read as evidence that linearity, and hence unitarity of closed-system evolution, is tied to no-signalling.<sup><a href="#ref-4">[4]</a></sup><sup><a href="#ref-5">[5]</a></sup></li>
 <li>Objective-collapse models such as GRW modify the Schrödinger equation with stochastic nonlinear terms that break unitarity for macroscopic systems while preserving no-signalling at the level of the ensemble. Experiments, including underground tests, increasingly constrain their parameters.<sup><a href="#ref-6">[6]</a></sup><sup><a href="#ref-7">[7]</a></sup></li>
 </ul></section>
@@ -58,8 +58,5 @@
 <li id="ref-7">Donadi et al. (2021). <i>Underground test of gravity-related wave function collapse</i>. Nat. Phys. 17, 74 (2021)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

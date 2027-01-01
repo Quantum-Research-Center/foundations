@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -17,24 +17,24 @@
 <header class="mast wrap">
 <div class="eyebrow">Composition &amp; correlation</div>
 <h1>PPT criterion</h1>
-<p class="claim">A positive partial transpose is necessary for separability, and sufficient only in 2×2 and 2×3 dimensions.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></p>
+<p class="claim">A positive partial transpose is necessary for separability, and sufficient only in \(2\times2\) and \(2\times3\) dimensions.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></p>
 <div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Let $\rho^{T_B}$ denote the partial transpose of a bipartite state. If $\rho$ is separable then $\rho^{T_B}\ge0$. The question is when this necessary condition is also sufficient, and how it relates to the general characterisation of separability by positive maps.</p>
+<p class="lede">Let \(\rho^{T_B}\) denote the partial transpose of a bipartite state. If \(\rho\) is separable then \(\rho^{T_B}\ge0\). The question is when this necessary condition is also sufficient, and how it relates to the general characterisation of separability by positive maps.</p>
 <p class="note"><span class="lbl">The question behind it</span> Entanglement and nonlocality (<a href="../../questions.md">questions.md</a>, section 8)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
 <li>Peres observed that every separable state has a positive partial transpose, giving a simple necessary condition for separability.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>The Horodeckis proved that $\rho$ is separable if and only if $(\mathrm{id}\otimes\Lambda)(\rho)\ge0$ for every positive map $\Lambda$; since in $2\otimes2$ and $2\otimes3$ every positive map is decomposable (Størmer, Woronowicz), PPT is sufficient there.<sup><a href="#ref-2">[2]</a></sup></li>
-<li>In $2\otimes4$ and $3\otimes3$ there exist entangled states with positive partial transpose (P. Horodecki), so PPT is not sufficient in any larger dimension.</li>
+<li>The Horodeckis proved that \(\rho\) is separable if and only if \((\mathrm{id}\otimes\Lambda)(\rho)\ge0\) for every positive map \(\Lambda\); since in \(2\otimes2\) and \(2\otimes3\) every positive map is decomposable (Størmer, Woronowicz), PPT is sufficient there.<sup><a href="#ref-2">[2]</a></sup></li>
+<li>In \(2\otimes4\) and \(3\otimes3\) there exist entangled states with positive partial transpose (P. Horodecki), so PPT is not sufficient in any larger dimension.</li>
 <li>PPT states cannot be distilled into singlets by LOCC, so PPT entangled states are bound entangled.<sup><a href="#ref-3">[3]</a></sup></li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>In higher dimensions PPT states can be entangled.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
 <li><p>Why does the partial transpose, which is not a physical operation, carry so much physical information?</p></li>
 <li><p>What is the volume fraction of PPT entangled states as the dimension grows, and does it matter for typical states?</p></li>
-<li><p>Is there a physical principle that explains why $2\otimes2$ and $2\otimes3$ are special, or is it an accident of positive maps in low dimension?</p></li>
+<li><p>Is there a physical principle that explains why \(2\otimes2\) and \(2\otimes3\) are special, or is it an accident of positive maps in low dimension?</p></li>
 </ol></section>
 <section><h2>Connected problems</h2><ul class="rel">
 <li><a href="../composition-and-correlation/separability-np.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Separability is NP-hard</span><small>Composition &amp; correlation</small></a></li>
@@ -48,8 +48,5 @@
 <li id="ref-3">Horodecki, Horodecki &amp; Horodecki (1998). <i>Mixed-state entanglement and distillation: is there a bound entanglement in nature?</i>. Phys. Rev. Lett. 80, 5239 (1998)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

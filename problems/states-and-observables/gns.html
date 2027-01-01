@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -17,24 +17,24 @@
 <header class="mast wrap">
 <div class="eyebrow">States &amp; observables</div>
 <h1>States as functionals (GNS)</h1>
-<p class="claim">A state on a C*-algebra of observables determines a Hilbert space representation through the GNS construction.<sup><a href="#ref-1">[1]</a></sup></p>
+<p class="claim">A state on a \(C^*\)-algebra of observables determines a Hilbert space representation through the GNS construction.<sup><a href="#ref-1">[1]</a></sup></p>
 <div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">In the algebraic approach, observables form a C*-algebra $\mathfrak A$ and a state is a positive normalised linear functional $\omega$ on it. The problem is how much of the Hilbert space formalism can be recovered from $(\mathfrak A,\omega)$ alone, and whether this makes the algebra, rather than the Hilbert space, the primary structure.</p>
+<p class="lede">In the algebraic approach, observables form a \(C^*\)-algebra \(\mathfrak A\) and a state is a positive normalised linear functional \(\omega\) on it. The problem is how much of the Hilbert space formalism can be recovered from \((\mathfrak A,\omega)\) alone, and whether this makes the algebra, rather than the Hilbert space, the primary structure.</p>
 <p class="note"><span class="lbl">The question behind it</span> States (<a href="../../questions.md">questions.md</a>, section 4)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>For every state $\omega$ on a C*-algebra there is a Hilbert space $\mathcal H_\omega$, a representation $\pi_\omega$ and a cyclic vector $\Omega_\omega$ with $\omega(a)=\langle\Omega_\omega,\pi_\omega(a)\Omega_\omega\rangle$; this triple is unique up to unitary equivalence. The representation is irreducible if and only if $\omega$ is a pure state.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>Gelfand and Naimark proved that every abstract C*-algebra is isometrically *-isomorphic to a norm-closed *-subalgebra of $B(\mathcal H)$ for some Hilbert space, so nothing is lost by passing to algebras.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>For every state \(\omega\) on a \(C^*\)-algebra there is a Hilbert space \(\mathcal H_\omega\), a representation \(\pi_\omega\) and a cyclic vector \(\Omega_\omega\) with \(\omega(a)=\langle\Omega_\omega,\pi_\omega(a)\Omega_\omega\rangle\); this triple is unique up to unitary equivalence. The representation is irreducible if and only if \(\omega\) is a pure state.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Gelfand and Naimark proved that every abstract \(C^*\)-algebra is isometrically *-isomorphic to a norm-closed *-subalgebra of \(B(\mathcal H)\) for some Hilbert space, so nothing is lost by passing to algebras.<sup><a href="#ref-1">[1]</a></sup></li>
 <li>For finitely many canonical degrees of freedom, irreducible regular representations of the Weyl relations are all unitarily equivalent (Stone–von Neumann), so the choice of representation is immaterial. For infinitely many degrees of freedom, as in quantum field theory and the thermodynamic limit, there are many inequivalent representations and different states can live in different ones.<sup><a href="#ref-2">[2]</a></sup></li>
 <li>Stinespring&#x27;s dilation theorem generalises the GNS construction from states to completely positive maps, so the same idea underlies the representation of quantum channels.<sup><a href="#ref-3">[3]</a></sup></li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>It shows Hilbert spaces can be derived from algebras; it does not show algebras are more fundamental.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
 <li><p>When inequivalent representations exist, is the physics in the abstract algebra or in the particular representation picked out by a physically preferred state such as the vacuum?</p></li>
-<li><p>The GNS construction takes the C*-norm and positivity as given; what operational argument fixes those, rather than, say, a Jordan or merely ordered vector space structure?</p></li>
-<li><p>Is the choice between C*-algebras and von Neumann algebras (norm versus weak closure) physical, given that it decides which states, normal or singular, are allowed?</p></li>
+<li><p>The GNS construction takes the \(C^*\)-norm and positivity as given; what operational argument fixes those, rather than, say, a Jordan or merely ordered vector space structure?</p></li>
+<li><p>Is the choice between \(C^*\)-algebras and von Neumann algebras (norm versus weak closure) physical, given that it decides which states, normal or singular, are allowed?</p></li>
 <li><p>If the algebra is primary, what plays the role of the tensor product for subsystems, and does commutation of local algebras suffice to define independence?</p></li>
 </ol></section>
 <section><h2>Connected problems</h2><ul class="rel">
@@ -46,11 +46,8 @@
 <section><h2>Sources</h2><ol class="srcs">
 <li id="ref-1">Gelfand &amp; Naimark (1943). <i>On the imbedding of normed rings into the ring of operators in Hilbert space</i>. Mat. Sb. 12, 197 (1943)</li>
 <li id="ref-2">von Neumann (1931). <i>Die Eindeutigkeit der Schrödingerschen Operatoren</i>. Math. Ann. 104, 570 (1931)</li>
-<li id="ref-3">Stinespring (1955). <i>Positive functions on C*-algebras</i>. Proc. Amer. Math. Soc. 6, 211 (1955)</li>
+<li id="ref-3">Stinespring (1955). <i>Positive functions on \(C^*\)-algebras</i>. Proc. Amer. Math. Soc. 6, 211 (1955)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

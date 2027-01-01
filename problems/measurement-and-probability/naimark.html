@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,17 +22,17 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Given a POVM $\{E_x\}$ on $\mathcal H$, is there a larger Hilbert space $\mathcal K$, an isometry $V:\mathcal H\to\mathcal K$ and a projection-valued measure $\{P_x\}$ on $\mathcal K$ with $E_x=V^\dagger P_x V$? If so, are POVMs merely projective measurements seen through a restriction, or is the larger space a mathematical artefact?</p>
+<p class="lede">Given a POVM \(\{E_x\}\) on \(\mathcal H\), is there a larger Hilbert space \(\mathcal K\), an isometry \(V:\mathcal H\to\mathcal K\) and a projection-valued measure \(\{P_x\}\) on \(\mathcal K\) with \(E_x=V^\dagger P_x V\)? If so, are POVMs merely projective measurements seen through a restriction, or is the larger space a mathematical artefact?</p>
 <p class="note"><span class="lbl">The question behind it</span> Measurement and the Born rule (<a href="../../questions.md">questions.md</a>, section 6)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>Naimark&#x27;s theorem: every POVM, including one on a continuous outcome space, admits such a projection-valued dilation; for finitely many outcomes one can take $\mathcal K=\mathcal H\otimes\mathbb C^n$, realized by a unitary coupling to an ancilla followed by a projective measurement of the ancilla.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Naimark&#x27;s theorem: every POVM, including one on a continuous outcome space, admits such a projection-valued dilation; for finitely many outcomes one can take \(\mathcal K=\mathcal H\otimes\mathbb C^n\), realized by a unitary coupling to an ancilla followed by a projective measurement of the ancilla.<sup><a href="#ref-1">[1]</a></sup></li>
 <li>Naimark dilation is a special case of Stinespring&#x27;s dilation theorem for completely positive maps, which also describes the post-measurement state through a Kraus decomposition.<sup><a href="#ref-2">[2]</a></sup></li>
-<li>POVMs are strictly more general on the system itself: in dimension $d$ a projective measurement has at most $d$ nonzero outcomes, while informationally complete POVMs need at least $d^2$ outcomes, and tasks such as unambiguous discrimination of two non-orthogonal pure states require non-projective measurements.</li>
+<li>POVMs are strictly more general on the system itself: in dimension \(d\) a projective measurement has at most \(d\) nonzero outcomes, while informationally complete POVMs need at least \(d^2\) outcomes, and tasks such as unambiguous discrimination of two non-orthogonal pure states require non-projective measurements.</li>
 <li>The dilation is not unique; the minimal dilation is unique up to unitary equivalence, but the physical ancilla and coupling realizing it are not determined by the POVM.<sup><a href="#ref-1">[1]</a></sup></li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>Whether POVMs or projective measurements are fundamental is a choice the theorem does not make.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
-<li><p>If the larger space $\mathcal K$ always exists mathematically, is it physically real, and what forces nature to supply an ancilla of the needed dimension?</p></li>
+<li><p>If the larger space \(\mathcal K\) always exists mathematically, is it physically real, and what forces nature to supply an ancilla of the needed dimension?</p></li>
 <li><p>Is there an analogue of Naimark dilation in generalized probabilistic theories, and does its failure in some theories single out quantum theory?</p></li>
 <li><p>Should foundational derivations of quantum theory take POVMs or projective measurements as primitive, and does the choice change which postulates are needed?</p></li>
 <li><p>For continuous POVMs such as covariant phase or time-of-arrival measurements, is the dilated projective measurement ever an observable one could build?</p></li>
@@ -46,11 +46,8 @@
 </ul></section>
 <section><h2>Sources</h2><ol class="srcs">
 <li id="ref-1">Naimark (1940). <i>Spectral functions of a symmetric operator</i>. Izv. Akad. Nauk SSSR Ser. Mat. 4, 277 (1940)</li>
-<li id="ref-2">Stinespring (1955). <i>Positive functions on C*-algebras</i>. Proc. Amer. Math. Soc. 6, 211 (1955)</li>
+<li id="ref-2">Stinespring (1955). <i>Positive functions on \(C^*\)-algebras</i>. Proc. Amer. Math. Soc. 6, 211 (1955)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

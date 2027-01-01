@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,19 +22,19 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Given one copy of a system prepared in $\rho$ with prior $p$ or $\sigma$ with prior $1-p$, what is the maximal probability of guessing correctly with any quantum measurement, and which measurement achieves it? With $T(\rho,\sigma)=\tfrac12\|\rho-\sigma\|_1$ the trace distance, the answer identifies $T$ as an operational quantity.</p>
+<p class="lede">Given one copy of a system prepared in \(\rho\) with prior \(p\) or \(\sigma\) with prior \(1-p\), what is the maximal probability of guessing correctly with any quantum measurement, and which measurement achieves it? With \(T(\rho,\sigma)=\tfrac12\|\rho-\sigma\|_1\) the trace distance, the answer identifies \(T\) as an operational quantity.</p>
 <p class="note"><span class="lbl">The question behind it</span> Inner product, norm, and distance (<a href="../../questions.md">questions.md</a>, section 3)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>The optimal success probability is $\tfrac12(1+\|p\rho-(1-p)\sigma\|_1)$, which for equal priors is $\tfrac12(1+T(\rho,\sigma))$; it is attained by the projective measurement onto the positive and nonpositive parts of $p\rho-(1-p)\sigma$.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>Equivalently, $T(\rho,\sigma)$ is the maximum over all measurements of the total variation distance between the resulting outcome distributions, which makes it contractive under every positive trace-preserving map.<sup><a href="#ref-2">[2]</a></sup></li>
-<li>For pure states the trace distance is $\sqrt{1-|\langle\phi|\psi\rangle|^2}$, so single-shot discrimination of pure states depends only on the transition probability.<sup><a href="#ref-2">[2]</a></sup></li>
-<li>For $n$ copies with equal priors the error decays as $e^{-n\xi}$ where $\xi$ is the quantum Chernoff exponent, $-\log\min_{0\le s\le1}\operatorname{tr}(\rho^s\sigma^{1-s})$, which is not a function of the single-copy trace distance.</li>
+<li>The optimal success probability is \(\tfrac12(1+\|p\rho-(1-p)\sigma\|_1)\), which for equal priors is \(\tfrac12(1+T(\rho,\sigma))\); it is attained by the projective measurement onto the positive and nonpositive parts of \(p\rho-(1-p)\sigma\).<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Equivalently, \(T(\rho,\sigma)\) is the maximum over all measurements of the total variation distance between the resulting outcome distributions, which makes it contractive under every positive trace-preserving map.<sup><a href="#ref-2">[2]</a></sup></li>
+<li>For pure states the trace distance is \(\sqrt{1-|\langle\phi|\psi\rangle|^2}\), so single-shot discrimination of pure states depends only on the transition probability.<sup><a href="#ref-2">[2]</a></sup></li>
+<li>For \(n\) copies with equal priors the error decays as \(e^{-n\xi}\) where \(\xi\) is the quantum Chernoff exponent, \(-\log\min_{0\le s\le1}\operatorname{tr}(\rho^s\sigma^{1-s})\), which is not a function of the single-copy trace distance.</li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>It concerns one copy; many-copy discrimination is governed by other quantities.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
 <li><p>Is minimum average error with fixed priors the right figure of merit, or do unambiguous discrimination, minimax, and Neyman–Pearson formulations each pick out different distances with equal claim?</p></li>
 <li><p>Trace distance is contractive under positive maps, not just completely positive ones: what does this say about whether the distinguishability notion knows about the composite-system structure of quantum theory?</p></li>
-<li><p>Among the Schatten $p$-norms, why is only $p=1$ contractive under all channels, and is that the cleanest characterization of why the trace norm and not the Hilbert–Schmidt norm is physical?</p></li>
+<li><p>Among the Schatten \(p\)-norms, why is only \(p=1\) contractive under all channels, and is that the cleanest characterization of why the trace norm and not the Hilbert–Schmidt norm is physical?</p></li>
 <li><p>If the experimenter can hold quantum side information or an entangled reference, the relevant quantity becomes the diamond norm on channels: does that suggest distance should be defined for processes first and states second?</p></li>
 </ol></section>
 <section><h2>Connected problems</h2><ul class="rel">
@@ -46,8 +46,5 @@
 <li id="ref-2">Fuchs &amp; van de Graaf (1999). <i>Cryptographic distinguishability measures for quantum-mechanical states</i>. IEEE Trans. Inf. Theory 45, 1216 (1999)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

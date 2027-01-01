@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,13 +22,13 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Classically, a process is Markovian if future statistics depend only on the present state. For quantum open systems with family of maps $\Lambda_t$, there is no unique analogue: one can ask for divisibility ($\Lambda_t=V_{t,s}\Lambda_s$ with $V_{t,s}$ completely positive), for monotone loss of distinguishability, or for conditions on multi-time statistics under interventions.</p>
+<p class="lede">Classically, a process is Markovian if future statistics depend only on the present state. For quantum open systems with family of maps \(\Lambda_t\), there is no unique analogue: one can ask for divisibility (\(\Lambda_t=V_{t,s}\Lambda_s\) with \(V_{t,s}\) completely positive), for monotone loss of distinguishability, or for conditions on multi-time statistics under interventions.</p>
 <p class="note"><span class="lbl">The question behind it</span> Dynamics and channels (<a href="../../questions.md">questions.md</a>, section 9)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
 <li>Breuer, Laine and Piilo define non-Markovianity as any temporary increase in the trace distance between two evolving states, interpreted as information flowing back from the environment.<sup><a href="#ref-1">[1]</a></sup></li>
 <li>Rivas, Huelga and Plenio define Markovianity as CP-divisibility and quantify its violation, for example via temporary increases of entanglement with an untouched ancilla.<sup><a href="#ref-2">[2]</a></sup></li>
 <li>Because the trace distance is contractive under completely positive trace-preserving maps, CP-divisible dynamics never shows a trace-distance increase; the converse fails, so the two criteria are inequivalent.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-3">[3]</a></sup></li>
-<li>Both criteria refer only to two-time data $\Lambda_t$, while the classical definition concerns joint multi-time statistics. Definitions based on multi-time processes with interventions have been proposed to close this gap, but there is no consensus single definition.</li>
+<li>Both criteria refer only to two-time data \(\Lambda_t\), while the classical definition concerns joint multi-time statistics. Definitions based on multi-time processes with interventions have been proposed to close this gap, but there is no consensus single definition.</li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>No agreed single definition.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
@@ -46,8 +46,5 @@
 <li id="ref-3">Fuchs &amp; van de Graaf (1999). <i>Cryptographic distinguishability measures for quantum-mechanical states</i>. IEEE Trans. Inf. Theory 45, 1216 (1999)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -17,15 +17,15 @@
 <header class="mast wrap">
 <div class="eyebrow">States &amp; observables</div>
 <h1>Jordan algebra classification</h1>
-<p class="claim">Finite-dimensional formally real Jordan algebras are sums of self-adjoint matrices over R, C or H, spin factors, and one exceptional algebra.<sup><a href="#ref-1">[1]</a></sup></p>
+<p class="claim">Finite-dimensional formally real Jordan algebras are sums of self-adjoint matrices over \(\mathbb R\), \(\mathbb C\) or \(\mathbb H\), spin factors, and one exceptional algebra.<sup><a href="#ref-1">[1]</a></sup></p>
 <div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Observables are self-adjoint, but the product $AB$ of two self-adjoint operators is self-adjoint only if they commute; the symmetrised product $A\circ B=\tfrac12(AB+BA)$ always is. Jordan, von Neumann and Wigner asked which finite-dimensional algebras with a commutative, power-associative product satisfying the formally real condition ($\sum_i a_i^2=0$ implies all $a_i=0$) can serve as algebras of observables.</p>
+<p class="lede">Observables are self-adjoint, but the product \(AB\) of two self-adjoint operators is self-adjoint only if they commute; the symmetrised product \(A\circ B=\tfrac12(AB+BA)\) always is. Jordan, von Neumann and Wigner asked which finite-dimensional algebras with a commutative, power-associative product satisfying the formally real condition (\(\sum_i a_i^2=0\) implies all \(a_i=0\)) can serve as algebras of observables.</p>
 <p class="note"><span class="lbl">The question behind it</span> Observables (<a href="../../questions.md">questions.md</a>, section 5)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>Every finite-dimensional formally real Jordan algebra is a direct sum of simple ones, each of which is the Hermitian $n\times n$ matrices over the reals, complex numbers or quaternions, a spin factor, or the exceptional algebra of $3\times 3$ Hermitian octonionic matrices.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Every finite-dimensional formally real Jordan algebra is a direct sum of simple ones, each of which is the Hermitian \(n\times n\) matrices over the reals, complex numbers or quaternions, a spin factor, or the exceptional algebra of \(3\times 3\) Hermitian octonionic matrices.<sup><a href="#ref-1">[1]</a></sup></li>
 <li>The exceptional algebra cannot be embedded in any associative algebra, so it has no Hilbert space representation; the other cases can be realised by operators on real, complex or quaternionic Hilbert spaces.<sup><a href="#ref-1">[1]</a></sup></li>
 <li>By the Koecher–Vinberg theorem, finite-dimensional formally real Jordan algebras correspond exactly to cones that are homogeneous and self-dual, which lets the classification be reached from convex state-space geometry in generalised probabilistic theories.</li>
 <li>Among the options, complex quantum theory is singled out by additional requirements on composite systems, such as local tomography; real-vector-space theory violates local tomography, and real quantum theory with the standard tensor-product composition has been tested and refuted experimentally.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-3">[3]</a></sup></li>
@@ -33,7 +33,7 @@
 <section id="limits"><h2>What it does not say</h2><p>It narrows the options but does not single out the complex case.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
 <li><p>Why should the observable algebra be formally real; is this a consequence of positivity of probabilities or a separate assumption?</p></li>
-<li><p>The Jordan product encodes only the symmetric part of $AB$; where does the commutator, and with it the link to dynamics, come from in a purely Jordan-algebraic theory?</p></li>
+<li><p>The Jordan product encodes only the symmetric part of \(AB\); where does the commutator, and with it the link to dynamics, come from in a purely Jordan-algebraic theory?</p></li>
 <li><p>Spin factors describe &#x27;qubits&#x27; with Bloch balls of any dimension; which physical principle rules out a Bloch ball of dimension other than three?</p></li>
 <li><p>Is there any consistent way to compose the exceptional algebra with other systems, and if not, is that a principled reason to exclude it?</p></li>
 </ol></section>
@@ -49,8 +49,5 @@
 <li id="ref-3">Renou et al. (2021). <i>Quantum theory based on real numbers can be experimentally falsified</i>. Nature 600, 625 (2021)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

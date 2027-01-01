@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,10 +22,10 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Entanglement distillation asks whether many copies of a state $\rho$ can be converted by local operations and classical communication into near-perfect singlets at a positive rate. A state is bound entangled if it is entangled but its distillable entanglement is zero. The question is whether such states exist and what they are useful for.</p>
+<p class="lede">Entanglement distillation asks whether many copies of a state \(\rho\) can be converted by local operations and classical communication into near-perfect singlets at a positive rate. A state is bound entangled if it is entangled but its distillable entanglement is zero. The question is whether such states exist and what they are useful for.</p>
 <p class="note"><span class="lbl">The question behind it</span> Entanglement and nonlocality (<a href="../../questions.md">questions.md</a>, section 8)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>The Horodeckis showed that entangled states with positive partial transpose cannot be distilled, since PPT is preserved under LOCC and tensor powers; this gives bound entangled states in $3\otimes3$ and higher.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>The Horodeckis showed that entangled states with positive partial transpose cannot be distilled, since PPT is preserved under LOCC and tensor powers; this gives bound entangled states in \(3\otimes3\) and higher.<sup><a href="#ref-1">[1]</a></sup></li>
 <li>Bound entanglement still has a positive entanglement cost, so it takes singlets to create these states that can never be recovered, an extreme case of irreversibility.<sup><a href="#ref-2">[2]</a></sup></li>
 <li>Bound entanglement is not useless: it can activate the distillability of other states, and some PPT states yield a secret key at a positive rate.</li>
 <li>Quantum state merging shows that conditional entropy can be negative and has an operational meaning in terms of entanglement, a useful contrast for understanding which entangled states carry usable resources.<sup><a href="#ref-3">[3]</a></sup></li>
@@ -49,8 +49,5 @@
 <li id="ref-3">Horodecki, Oppenheim &amp; Winter (2005). <i>Partial quantum information</i>. Nature 436, 673 (2005)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

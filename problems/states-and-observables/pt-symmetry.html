@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -25,16 +25,16 @@
 <p class="lede">Standard quantum mechanics requires the Hamiltonian to be self-adjoint, which guarantees a real spectrum and unitary evolution. Bender and Boettcher observed that some non-Hermitian Hamiltonians invariant under combined parity and time reversal (PT) also have real spectra. The question is whether self-adjointness is necessary or merely sufficient, and whether such theories are genuinely new or equivalent to ordinary Hermitian quantum mechanics with a different inner product.</p>
 <p class="note"><span class="lbl">The question behind it</span> Observables (<a href="../../questions.md">questions.md</a>, section 5)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>The family $H=p^2 + x^2(ix)^\epsilon$ has an entirely real, positive, discrete spectrum for $\epsilon\ge 0$ (with suitable boundary conditions in the complex plane), while for $\epsilon&lt;0$ PT symmetry is spontaneously broken and complex-conjugate pairs of eigenvalues appear. Reality of the spectrum for $\epsilon \ge 0$ was conjectured numerically and later proved.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>For diagonalisable Hamiltonians with discrete spectrum, Mostafazadeh showed that the spectrum is real or comes in complex-conjugate pairs if and only if $H$ is pseudo-Hermitian, $H^\dagger=\eta H\eta^{-1}$, and that the spectrum is real exactly when $\eta$ can be chosen positive.<sup><a href="#ref-2">[2]</a></sup></li>
-<li>With a positive metric $\eta$, $H$ is self-adjoint with respect to the inner product $\langle\phi,\eta\psi\rangle$ and is similar to the Hermitian operator $\sqrt\eta H\sqrt\eta^{-1}$; in this case the theory is unitarily equivalent to standard quantum mechanics, though the equivalent Hermitian Hamiltonian may be non-local.<sup><a href="#ref-2">[2]</a></sup></li>
+<li>The family \(H=p^2 + x^2(ix)^\epsilon\) has an entirely real, positive, discrete spectrum for \(\epsilon\ge 0\) (with suitable boundary conditions in the complex plane), while for \(\epsilon&lt;0\) PT symmetry is spontaneously broken and complex-conjugate pairs of eigenvalues appear. Reality of the spectrum for \(\epsilon \ge 0\) was conjectured numerically and later proved.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>For diagonalisable Hamiltonians with discrete spectrum, Mostafazadeh showed that the spectrum is real or comes in complex-conjugate pairs if and only if \(H\) is pseudo-Hermitian, \(H^\dagger=\eta H\eta^{-1}\), and that the spectrum is real exactly when \(\eta\) can be chosen positive.<sup><a href="#ref-2">[2]</a></sup></li>
+<li>With a positive metric \(\eta\), \(H\) is self-adjoint with respect to the inner product \(\langle\phi,\eta\psi\rangle\) and is similar to the Hermitian operator \(\sqrt\eta H\sqrt\eta^{-1}\); in this case the theory is unitarily equivalent to standard quantum mechanics, though the equivalent Hermitian Hamiltonian may be non-local.<sup><a href="#ref-2">[2]</a></sup></li>
 <li>Claims that PT-symmetric systems could beat standard bounds, such as faster state discrimination or evolution, have generally been traced to treating them as open subsystems of a larger Hermitian system, where postselection or a change of metric hides the extra resources.</li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>Whether this is new physics or Hermitian QM in disguise is still argued.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
-<li><p>If a positive metric $\eta$ always restores Hermiticity, is PT symmetry a new theory or a choice of coordinates, and what experiment could tell the difference?</p></li>
+<li><p>If a positive metric \(\eta\) always restores Hermiticity, is PT symmetry a new theory or a choice of coordinates, and what experiment could tell the difference?</p></li>
 <li><p>How does one compose PT-symmetric systems: which metric does a tensor product carry, and does locality or no-signalling survive the choice?</p></li>
-<li><p>In infinite dimensions the metric $\eta$ may be unbounded or have an unbounded inverse; is the equivalence to Hermitian theory then still exact?</p></li>
+<li><p>In infinite dimensions the metric \(\eta\) may be unbounded or have an unbounded inverse; is the equivalence to Hermitian theory then still exact?</p></li>
 <li><p>Is the real lesson that observables need not be self-adjoint, or that the inner product of Hilbert space is not given a priori but is fixed by the dynamics?</p></li>
 </ol></section>
 <section><h2>Connected problems</h2><ul class="rel">
@@ -45,8 +45,5 @@
 <li id="ref-2">Mostafazadeh (2002). <i>Pseudo-Hermiticity versus PT symmetry</i>. J. Math. Phys. 43, 205 (2002)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

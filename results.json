@@ -1,26 +1,26 @@
 {
  "local-tomography": {
-  "overview": "Local tomography asks whether the state of a composite system AB is uniquely fixed by the joint statistics of local measurements on A and B. Equivalently, writing $K$ for the number of real parameters of an unnormalized state, does $K_{AB} = K_A K_B$ hold? The question is which scalar field (real, complex, quaternionic) makes standard Hilbert-space quantum theory satisfy this.",
+  "overview": "Local tomography asks whether the state of a composite system AB is uniquely fixed by the joint statistics of local measurements on \\(A\\) and \\(B\\). Equivalently, writing \\(K\\) for the number of real parameters of an unnormalized state, does \\(K_{AB} = K_A K_B\\) hold? The question is which scalar field (real, complex, quaternionic) makes standard Hilbert-space quantum theory satisfy this.",
   "results": [
    {
-    "text": "For complex quantum theory a d-level system has $K = d^2$, and $K_{AB} = K_A K_B$ holds exactly: product observables span all Hermitian operators on the tensor product, so local statistics fix the joint state.",
+    "text": "For complex quantum theory a \\(d\\)-level system has \\(K = d^2\\), and \\(K_{AB} = K_A K_B\\) holds exactly: product observables span all Hermitian operators on the tensor product, so local statistics fix the joint state.",
     "papers": []
    },
    {
-    "text": "In real quantum theory $K = d(d+1)/2$, and $K_{AB} > K_A K_B$. Some composite states differ only in correlations that local product measurements cannot see; the theory is bilocally but not locally tomographic.",
+    "text": "In real quantum theory \\(K = d(d+1)/2\\), and \\(K_{AB} > K_A K_B\\). Some composite states differ only in correlations that local product measurements cannot see; the theory is bilocally but not locally tomographic.",
     "papers": [
      "hw12"
     ]
    },
    {
-    "text": "In quaternionic quantum theory $K = d(2d-1)$ for a single system, and no standard composition rule gives $K_{AB} = K_A K_B$, so the counting fails in the other direction or composites are not well defined.",
+    "text": "In quaternionic quantum theory \\(K = d(2d-1)\\) for a single system, and no standard composition rule gives \\(K_{AB} = K_A K_B\\), so the counting fails in the other direction or composites are not well defined.",
     "papers": [
      "hw12",
      "adler95"
     ]
    },
    {
-    "text": "In axiomatic reconstructions, local tomography (or the equivalent product rule for $K$) is one of the assumptions that singles out complex quantum theory from the other options.",
+    "text": "In axiomatic reconstructions, local tomography (or the equivalent product rule for \\(K\\)) is one of the assumptions that singles out complex quantum theory from the other options.",
     "papers": [
      "hardy01",
      "mm11",
@@ -34,7 +34,7 @@
   "overview": "Can real-amplitude quantum theory be told apart from complex quantum theory by experiment alone? Here real QT means states and operators on real Hilbert spaces with composites built by the real tensor product. In a standard Bell scenario with one source it reproduces every complex prediction, so the question is whether a richer causal structure separates them.",
   "results": [
    {
-    "text": "Renou et al. consider an entanglement-swapping network with two independent sources and three parties. They derive a Bell-type quantity whose complex-quantum maximum is $6\\sqrt{2} \\approx 8.49$, while real QT with independent sources and tensor-product composition is bounded by about 7.66.",
+    "text": "Renou et al. consider an entanglement-swapping network with two independent sources and three parties. They derive a Bell-type quantity whose complex-quantum maximum is \\(6\\sqrt{2} \\approx 8.49\\), while real QT with independent sources and tensor-product composition is bounded by about 7.66.",
     "papers": [
      "renou21"
     ]
@@ -58,20 +58,20 @@
   ]
  },
  "real-single": {
-  "overview": "Can a real Hilbert space reproduce all predictions of complex quantum theory for a single system? The construction views $\\mathbb{C}^d$ as $\\mathbb{R}^{2d}$ with an operator $J$ satisfying $J^2 = -1$ that represents multiplication by $i$. The question is what $J$ does physically and where the equivalence breaks.",
+  "overview": "Can a real Hilbert space reproduce all predictions of complex quantum theory for a single system? The construction views \\(\\mathbb{C}^d\\) as \\(\\mathbb{R}^{2d}\\) with an operator \\(J\\) satisfying \\(J^2 = -1\\) that represents multiplication by \\(i\\). The question is what \\(J\\) does physically and where the equivalence breaks.",
   "results": [
    {
-    "text": "Stueckelberg showed that quantum theory can be written on a real Hilbert space if there is an operator $J$ with $J^2 = -1$ that commutes with all observables. That recovers complex theory, with $J$ playing the role of $i$.",
+    "text": "Stueckelberg showed that quantum theory can be written on a real Hilbert space if there is an operator \\(J\\) with \\(J^2 = -1\\) that commutes with all observables. That recovers complex theory, with \\(J\\) playing the role of \\(i\\).",
     "papers": [
      "stu60"
     ]
    },
    {
-    "text": "Realification sends a d-dimensional complex system to a 2d-dimensional real one. Unitaries become orthogonal maps commuting with $J$, and Born probabilities are unchanged, so no single-system experiment can tell the two descriptions apart.",
+    "text": "Realification sends a \\(d\\)-dimensional complex system to a 2d-dimensional real one. Unitaries become orthogonal maps commuting with \\(J\\), and Born probabilities are unchanged, so no single-system experiment can tell the two descriptions apart.",
     "papers": []
    },
    {
-    "text": "For composite systems the construction needs one $J$ for the whole system, not one per subsystem, so the simulation is not local. Hardy and Wootters describe real theory as having limited holism: some correlations are invisible to local measurements.",
+    "text": "For composite systems the construction needs one \\(J\\) for the whole system, not one per subsystem, so the simulation is not local. Hardy and Wootters describe real theory as having limited holism: some correlations are invisible to local measurements.",
     "papers": [
      "hw12"
     ]
@@ -85,10 +85,10 @@
   ]
  },
  "quaternions": {
-  "overview": "Can quantum theory be formulated on Hilbert spaces over the quaternions $\\mathbb{H}$, and does it describe composite systems consistently? $\\mathbb{H}$ is an associative division algebra but not commutative, so linear maps, eigenvalues and tensor products need care. The question is whether quaternionic theory is a real alternative or is ruled out structurally.",
+  "overview": "Can quantum theory be formulated on Hilbert spaces over the quaternions \\(\\mathbb{H}\\), and does it describe composite systems consistently? \\(\\mathbb{H}\\) is an associative division algebra but not commutative, so linear maps, eigenvalues and tensor products need care. The question is whether quaternionic theory is a real alternative or is ruled out structurally.",
   "results": [
    {
-    "text": "Solèr's theorem: an infinite-dimensional orthomodular space with an infinite orthonormal sequence is a Hilbert space over $\\mathbb{R}$, $\\mathbb{C}$ or $\\mathbb{H}$. Quaternions are therefore one of only three options allowed by the lattice-theoretic route.",
+    "text": "Solèr's theorem: an infinite-dimensional orthomodular space with an infinite orthonormal sequence is a Hilbert space over \\(\\mathbb{R}\\), \\(\\mathbb{C}\\) or \\(\\mathbb{H}\\). Quaternions are therefore one of only three options allowed by the lattice-theoretic route.",
     "papers": [
      "soler95"
     ]
@@ -100,13 +100,13 @@
     ]
    },
    {
-    "text": "Single-system quaternionic quantum mechanics is well defined and developed in detail by Adler. The trouble is composition: two quaternionic modules have no natural quaternionic tensor product, because $\\mathbb{H} \\otimes_{\\mathbb{R}} \\mathbb{H}$ is the matrix algebra $M_4(\\mathbb{R})$, not a division algebra.",
+    "text": "Single-system quaternionic quantum mechanics is well defined and developed in detail by Adler. The trouble is composition: two quaternionic modules have no natural quaternionic tensor product, because \\(\\mathbb{H} \\otimes_{\\mathbb{R}} \\mathbb{H}\\) is the matrix algebra \\(M_4(\\mathbb{R})\\), not a division algebra.",
     "papers": [
      "adler95"
     ]
    },
    {
-    "text": "Parameter counting shows that quaternionic systems would violate local tomography: the single-system state space has dimension $d(2d-1)$, which does not multiply under composition.",
+    "text": "Parameter counting shows that quaternionic systems would violate local tomography: the single-system state space has dimension \\(d(2d-1)\\), which does not multiply under composition.",
     "papers": [
      "hw12"
     ]
@@ -120,7 +120,7 @@
   ]
  },
  "finite-field": {
-  "overview": "Which features of quantum theory survive if amplitudes live in a finite field such as $\\mathbb{Z}_p$? Finite fields have no ordering and no positive-definite inner product, so there is no Born rule with numerical probabilities. Schumacher and Westmoreland's modal quantum theory keeps only the distinction between possible and impossible outcomes.",
+  "overview": "Which features of quantum theory survive if amplitudes live in a finite field such as \\(\\mathbb{Z}_p\\)? Finite fields have no ordering and no positive-definite inner product, so there is no Born rule with numerical probabilities. Schumacher and Westmoreland's modal quantum theory keeps only the distinction between possible and impossible outcomes.",
   "results": [
    {
     "text": "In modal quantum theory, states are nonzero vectors in a finite-dimensional vector space over a finite field, up to scalar. Dynamics are invertible linear maps, and measurement outcomes are labelled only as possible or impossible.",
@@ -219,10 +219,10 @@
   ]
  },
  "global-phase": {
-  "overview": "Two vectors $\\psi$ and $e^{i\\theta}\\psi$ give the same probabilities $|\\langle \\phi|\\psi\\rangle|^2$ for every outcome, so pure states are usually identified with rays, points of projective Hilbert space. The question is whether global phase is unobservable in principle, or only relative to how the system is embedded and compared.",
+  "overview": "Two vectors \\(\\psi\\) and \\(e^{i\\theta}\\psi\\) give the same probabilities \\(|\\langle \\phi|\\psi\\rangle|^2\\) for every outcome, so pure states are usually identified with rays, points of projective Hilbert space. The question is whether global phase is unobservable in principle, or only relative to how the system is embedded and compared.",
   "results": [
    {
-    "text": "Born probabilities and expectation values $\\langle \\psi|A|\\psi\\rangle$ do not change under $\\psi \\mapsto e^{i\\theta}\\psi$, so the space of pure states is the projective space $\\mathbb{CP}^{d-1}$.",
+    "text": "Born probabilities and expectation values \\(\\langle \\psi|A|\\psi\\rangle\\) do not change under \\(\\psi \\mapsto e^{i\\theta}\\psi\\), so the space of pure states is the projective space \\(\\mathbb{CP}^{d-1}\\).",
     "papers": []
    },
    {
@@ -233,7 +233,7 @@
     ]
    },
    {
-    "text": "A phase that is global for a subsystem becomes relative once the subsystem is put in superposition with another branch. The sign change of a spin-1/2 under a $2\\pi$ rotation, for example, is visible in interferometry.",
+    "text": "A phase that is global for a subsystem becomes relative once the subsystem is put in superposition with another branch. The sign change of a spin-\\(1/2\\) under a \\(2\\pi\\) rotation, for example, is visible in interferometry.",
     "papers": []
    },
    {
@@ -243,7 +243,7 @@
   ]
  },
  "kahler": {
-  "overview": "Projective Hilbert space $\\mathbb{CP}^{d-1}$ is a Kähler manifold: it has a Riemannian (Fubini–Study) metric, a symplectic form and a compatible complex structure. The question is how much of quantum mechanics can be phrased in this geometry alone, and whether the geometry could serve as the starting point instead of the linear structure.",
+  "overview": "Projective Hilbert space \\(\\mathbb{CP}^{d-1}\\) is a Kähler manifold: it has a Riemannian (Fubini–Study) metric, a symplectic form and a compatible complex structure. The question is how much of quantum mechanics can be phrased in this geometry alone, and whether the geometry could serve as the starting point instead of the linear structure.",
   "results": [
    {
     "text": "Kibble showed that Schrödinger evolution is a Hamiltonian flow on projective space, with the expectation value of the Hamiltonian as the Hamiltonian function. Quantum dynamics thus looks like classical mechanics on a curved phase space.",
@@ -258,7 +258,7 @@
     ]
    },
    {
-    "text": "The Fubini–Study geodesic distance between two pure states is $\\arccos|\\langle \\psi|\\phi\\rangle|$, so transition probabilities are geometric quantities.",
+    "text": "The Fubini–Study geodesic distance between two pure states is \\(\\arccos|\\langle \\psi|\\phi\\rangle|\\), so transition probabilities are geometric quantities.",
     "papers": [
      "as99"
     ]
@@ -273,7 +273,7 @@
   ]
  },
  "dimension-witness": {
-  "overview": "Can the Hilbert-space dimension of an unknown system be certified from observed statistics alone, without trusting the devices that prepare and measure it? A dimension witness is a linear function of the observed probabilities whose maximum over d-dimensional systems is below its maximum over higher-dimensional ones. The question is what can be certified and under which assumptions.",
+  "overview": "Can the Hilbert-space dimension of an unknown system be certified from observed statistics alone, without trusting the devices that prepare and measure it? A dimension witness is a linear function of the observed probabilities whose maximum over \\(d\\)-dimensional systems is below its maximum over higher-dimensional ones. The question is what can be certified and under which assumptions.",
   "results": [
    {
     "text": "Gallego, Brunner, Hadley and Acín introduced device-independent dimension witnesses in the prepare-and-measure scenario. They distinguish classical from quantum systems of the same dimension, as well as different dimensions.",
@@ -282,7 +282,7 @@
     ]
    },
    {
-    "text": "Witnesses give lower bounds only: high-dimensional systems can always reproduce low-dimensional statistics, so an observed value can never prove that the dimension is at most d.",
+    "text": "Witnesses give lower bounds only: high-dimensional systems can always reproduce low-dimensional statistics, so an observed value can never prove that the dimension is at most \\(d\\).",
     "papers": [
      "gallego10"
     ]
@@ -294,7 +294,7 @@
     ]
    },
    {
-    "text": "MIP* = RE implies that the closure of finite-dimensional tensor-product correlations is strictly smaller than the commuting-operator set. There are therefore nonlocal games whose optimal quantum value needs unbounded dimension to approach.",
+    "text": "\\(\\mathrm{MIP}^*=\\mathrm{RE}\\) implies that the closure of finite-dimensional tensor-product correlations is strictly smaller than the commuting-operator set. There are therefore nonlocal games whose optimal quantum value needs unbounded dimension to approach.",
     "papers": [
      "mipre"
     ]
@@ -305,13 +305,13 @@
   "overview": "Quantum information theory is mostly developed in finite dimensions, while physics uses infinite-dimensional spaces (modes of light, particles in space, fields). The question is whether any core statement of quantum information truly needs infinite dimensions, or whether everything reduces to finite cut-offs with controlled error.",
   "results": [
    {
-    "text": "The canonical commutation relation cannot hold in finite dimensions: the trace of a commutator is zero, but the trace of $i\\hbar\\mathbb{1}$ is not. Continuous-variable systems are therefore infinite-dimensional by necessity.",
+    "text": "The canonical commutation relation cannot hold in finite dimensions: the trace of a commutator is zero, but the trace of \\(i\\hbar\\mathbb{1}\\) is not. Continuous-variable systems are therefore infinite-dimensional by necessity.",
     "papers": [
      "wiel49"
     ]
    },
    {
-    "text": "MIP* = RE shows that commuting-operator correlations can be strictly more than limits of finite-dimensional tensor-product correlations. This is a precise sense in which infinite-dimensional, non-tensor-product models matter.",
+    "text": "\\(\\mathrm{MIP}^*=\\mathrm{RE}\\) shows that commuting-operator correlations can be strictly more than limits of finite-dimensional tensor-product correlations. This is a precise sense in which infinite-dimensional, non-tensor-product models matter.",
     "papers": [
      "mipre"
     ]
@@ -329,20 +329,20 @@
   ]
  },
  "ccr-unbounded": {
-  "overview": "Can position and momentum satisfy $[x,p] = i\\hbar\\mathbb{1}$ as bounded operators on a Hilbert space? If not, they must be unbounded and defined only on dense domains, which brings in domain questions, self-adjoint extensions and the gap between symmetric and self-adjoint operators. The question is whether this is physics or an artifact of the formalism.",
+  "overview": "Can position and momentum satisfy \\([x,p] = i\\hbar\\mathbb{1}\\) as bounded operators on a Hilbert space? If not, they must be unbounded and defined only on dense domains, which brings in domain questions, self-adjoint extensions and the gap between symmetric and self-adjoint operators. The question is whether this is physics or an artifact of the formalism.",
   "results": [
    {
-    "text": "Wielandt (and independently Wintner) proved that no bounded operators on a Banach algebra with unit can satisfy $[x,p] = i\\hbar\\mathbb{1}$, so at least one of x and p must be unbounded.",
+    "text": "Wielandt (and independently Wintner) proved that no bounded operators on a Banach algebra with unit can satisfy \\([x,p] = i\\hbar\\mathbb{1}\\), so at least one of \\(x\\) and \\(p\\) must be unbounded.",
     "papers": [
      "wiel49"
     ]
    },
    {
-    "text": "In finite dimensions the canonical commutation relation fails for an even simpler reason: taking the trace of both sides gives 0 on the left and $i\\hbar d$ on the right.",
+    "text": "In finite dimensions the canonical commutation relation fails for an even simpler reason: taking the trace of both sides gives 0 on the left and \\(i\\hbar d\\) on the right.",
     "papers": []
    },
    {
-    "text": "The Weyl form uses the bounded unitaries $e^{iax}$ and $e^{ibp}$ and avoids domain problems. By Stone's theorem, these one-parameter unitary groups correspond to self-adjoint generators.",
+    "text": "The Weyl form uses the bounded unitaries \\(e^{iax}\\) and \\(e^{ibp}\\) and avoids domain problems. By Stone's theorem, these one-parameter unitary groups correspond to self-adjoint generators.",
     "papers": [
      "stone32",
      "vn31"
@@ -359,10 +359,10 @@
   ]
  },
  "stone-vn": {
-  "overview": "Given a system with n canonical degrees of freedom, is the Hilbert-space representation of the canonical commutation relations unique? The Stone–von Neumann theorem answers this for the Weyl form. The question is when uniqueness holds, and what physics enters when it fails.",
+  "overview": "Given a system with \\(n\\) canonical degrees of freedom, is the Hilbert-space representation of the canonical commutation relations unique? The Stone–von Neumann theorem answers this for the Weyl form. The question is when uniqueness holds, and what physics enters when it fails.",
   "results": [
    {
-    "text": "For finitely many degrees of freedom, every irreducible strongly continuous representation of the Weyl relations is unitarily equivalent to the Schrödinger representation on $L^2(\\mathbb{R}^n)$.",
+    "text": "For finitely many degrees of freedom, every irreducible strongly continuous representation of the Weyl relations is unitarily equivalent to the Schrödinger representation on \\(L^2(\\mathbb{R}^n)\\).",
     "papers": [
      "vn31",
      "stone32"
@@ -373,11 +373,11 @@
     "papers": []
    },
    {
-    "text": "Uniqueness also fails if configuration space is not $\\mathbb{R}^n$: for a particle on a circle, inequivalent representations are labelled by an angle that has the physical meaning of an Aharonov–Bohm flux.",
+    "text": "Uniqueness also fails if configuration space is not \\(\\mathbb{R}^n\\): for a particle on a circle, inequivalent representations are labelled by an angle that has the physical meaning of an Aharonov–Bohm flux.",
     "papers": []
    },
    {
-    "text": "The finite-dimensional analogue holds: the discrete Heisenberg–Weyl group has an essentially unique irreducible representation of dimension d for each nontrivial central character.",
+    "text": "The finite-dimensional analogue holds: the discrete Heisenberg–Weyl group has an essentially unique irreducible representation of dimension \\(d\\) for each nontrivial central character.",
     "papers": []
    }
   ]
@@ -400,7 +400,7 @@
     ]
    },
    {
-    "text": "Solèr's theorem forces the scalar field to be $\\mathbb{R}$, $\\mathbb{C}$ or $\\mathbb{H}$ only in infinite dimensions. Finite-dimensional lattice-theoretic frameworks therefore allow more exotic scalars.",
+    "text": "Solèr's theorem forces the scalar field to be \\(\\mathbb{R}\\), \\(\\mathbb{C}\\) or \\(\\mathbb{H}\\) only in infinite dimensions. Finite-dimensional lattice-theoretic frameworks therefore allow more exotic scalars.",
     "papers": [
      "soler95"
     ]
@@ -423,7 +423,7 @@
   "overview": "Given a real or complex vector space with a norm, when is there an inner product whose induced norm is exactly that norm? The question matters because the Hilbert-space formalism presupposes an inner product, whereas a norm or a metric is the weaker structure one might hope to justify operationally.",
   "results": [
    {
-    "text": "A norm is induced by an inner product if and only if it satisfies the parallelogram law $\\|x+y\\|^2+\\|x-y\\|^2=2\\|x\\|^2+2\\|y\\|^2$ for all vectors; the inner product is then recovered uniquely by the polarization identity (real or complex form).",
+    "text": "A norm is induced by an inner product if and only if it satisfies the parallelogram law \\(\\|x+y\\|^2+\\|x-y\\|^2=2\\|x\\|^2+2\\|y\\|^2\\) for all vectors; the inner product is then recovered uniquely by the polarization identity (real or complex form).",
     "papers": [
      "jvn35"
     ]
@@ -435,7 +435,7 @@
     ]
    },
    {
-    "text": "Among the $\\ell^p$ norms on spaces of dimension at least 2, only $p=2$ satisfies the parallelogram law.",
+    "text": "Among the \\(\\ell^p\\) norms on spaces of dimension at least 2, only \\(p=2\\) satisfies the parallelogram law.",
     "papers": []
    },
    {
@@ -445,26 +445,26 @@
   ]
  },
  "lp-isometries": {
-  "overview": "Suppose states are vectors in $\\mathbb{R}^n$ or $\\mathbb{C}^n$ whose physical normalization is an $\\ell^p$ norm, and reversible dynamics are linear maps preserving that norm. For which $p$ does the group of such maps contain more than finitely many elements up to phases, so that continuous reversible evolution is possible?",
+  "overview": "Suppose states are vectors in \\(\\mathbb{R}^n\\) or \\(\\mathbb{C}^n\\) whose physical normalization is an \\(\\ell^p\\) norm, and reversible dynamics are linear maps preserving that norm. For which \\(p\\) does the group of such maps contain more than finitely many elements up to phases, so that continuous reversible evolution is possible?",
   "results": [
    {
-    "text": "For $p\\neq 2$ every linear isometry of finite-dimensional $\\ell^p$ is a generalized permutation matrix (a permutation composed with unimodular, or for real scalars sign, multipliers); for $p=2$ the isometries form the full orthogonal or unitary group.",
+    "text": "For \\(p\\neq 2\\) every linear isometry of finite-dimensional \\(\\ell^p\\) is a generalized permutation matrix (a permutation composed with unimodular, or for real scalars sign, multipliers); for \\(p=2\\) the isometries form the full orthogonal or unitary group.",
     "papers": [
      "aar04"
     ]
    },
    {
-    "text": "This includes $p=1$ on the whole vector space; the extra freedom of classical probability appears only when one restricts to nonnegative vectors, where the maps preserving the 1-norm of probability vectors are the stochastic matrices, which are not reversible in general.",
+    "text": "This includes \\(p=1\\) on the whole vector space; the extra freedom of classical probability appears only when one restricts to nonnegative vectors, where the maps preserving the 1-norm of probability vectors are the stochastic matrices, which are not reversible in general.",
     "papers": [
      "aar04"
     ]
    },
    {
-    "text": "In infinite dimensions, the surjective isometries of $L^p$ spaces with $p\\neq 2$ are weighted composition operators (Banach, Lamperti), so the rigidity persists beyond finite dimension.",
+    "text": "In infinite dimensions, the surjective isometries of \\(L^p\\) spaces with \\(p\\neq 2\\) are weighted composition operators (Banach, Lamperti), so the rigidity persists beyond finite dimension.",
     "papers": []
    },
    {
-    "text": "The argument is used as a heuristic for why quantum theory sits at $p=2$: it is the only $\\ell^p$ choice with a continuous group of norm-preserving linear maps on all vectors.",
+    "text": "The argument is used as a heuristic for why quantum theory sits at \\(p=2\\): it is the only \\(\\ell^p\\) choice with a continuous group of norm-preserving linear maps on all vectors.",
     "papers": [
      "aar04"
     ]
@@ -472,10 +472,10 @@
   ]
  },
  "wigner-thm": {
-  "overview": "Let $\\mathcal{H}$ be a complex Hilbert space and $P(\\mathcal{H})$ its space of rays. Which maps $T:P(\\mathcal{H})\\to P(\\mathcal{H})$ preserve the transition probability $|\\langle\\phi|\\psi\\rangle|^2$, and how are they represented on $\\mathcal{H}$ itself? This is the basis for representing symmetries by operators.",
+  "overview": "Let \\(\\mathcal{H}\\) be a complex Hilbert space and \\(P(\\mathcal{H})\\) its space of rays. Which maps \\(T:P(\\mathcal{H})\\to P(\\mathcal{H})\\) preserve the transition probability \\(|\\langle\\phi|\\psi\\rangle|^2\\), and how are they represented on \\(\\mathcal{H}\\) itself? This is the basis for representing symmetries by operators.",
   "results": [
    {
-    "text": "Every bijection of rays preserving transition probabilities is induced by an operator on $\\mathcal{H}$ that is either unitary or antiunitary, and this operator is unique up to a global phase.",
+    "text": "Every bijection of rays preserving transition probabilities is induced by an operator on \\(\\mathcal{H}\\) that is either unitary or antiunitary, and this operator is unique up to a global phase.",
     "papers": [
      "wig31",
      "barg64"
@@ -502,17 +502,17 @@
   ]
  },
  "inner-physical": {
-  "overview": "Quantum predictions depend on states only through rays, so the inner product $\\langle\\phi|\\psi\\rangle$ is defined only up to phases of the representing vectors. Which functions of the inner product are invariant under these rephasings, are those invariants experimentally accessible, and does that make the complex inner product physical or a derived bookkeeping device?",
+  "overview": "Quantum predictions depend on states only through rays, so the inner product \\(\\langle\\phi|\\psi\\rangle\\) is defined only up to phases of the representing vectors. Which functions of the inner product are invariant under these rephasings, are those invariants experimentally accessible, and does that make the complex inner product physical or a derived bookkeeping device?",
   "results": [
    {
-    "text": "Transition probabilities $|\\langle\\phi|\\psi\\rangle|^2$ determine the symmetry structure only up to unitary versus antiunitary implementation, so they cannot by themselves detect complex conjugation.",
+    "text": "Transition probabilities \\(|\\langle\\phi|\\psi\\rangle|^2\\) determine the symmetry structure only up to unitary versus antiunitary implementation, so they cannot by themselves detect complex conjugation.",
     "papers": [
      "wig31",
      "barg64"
     ]
    },
    {
-    "text": "Products around closed cycles, the Bargmann invariants $\\langle\\psi_1|\\psi_2\\rangle\\langle\\psi_2|\\psi_3\\rangle\\cdots\\langle\\psi_n|\\psi_1\\rangle$, are invariant under rephasing; their phases are flipped by antiunitary maps, so they carry information beyond transition probabilities.",
+    "text": "Products around closed cycles, the Bargmann invariants \\(\\langle\\psi_1|\\psi_2\\rangle\\langle\\psi_2|\\psi_3\\rangle\\cdots\\langle\\psi_n|\\psi_1\\rangle\\), are invariant under rephasing; their phases are flipped by antiunitary maps, so they carry information beyond transition probabilities.",
     "papers": [
      "barg64"
     ]
@@ -525,55 +525,55 @@
     ]
    },
    {
-    "text": "Bargmann invariants of mixed states, $\\operatorname{tr}(\\rho_1\\rho_2\\cdots\\rho_n)$, are measurable by interferometry or by a cyclic-shift generalization of the swap test, and geometric phases have been observed in many systems.",
+    "text": "Bargmann invariants of mixed states, \\(\\operatorname{tr}(\\rho_1\\rho_2\\cdots\\rho_n)\\), are measurable by interferometry or by a cyclic-shift generalization of the swap test, and geometric phases have been observed in many systems.",
     "papers": []
    }
   ]
  },
  "helstrom": {
-  "overview": "Given one copy of a system prepared in $\\rho$ with prior $p$ or $\\sigma$ with prior $1-p$, what is the maximal probability of guessing correctly with any quantum measurement, and which measurement achieves it? With $T(\\rho,\\sigma)=\\tfrac12\\|\\rho-\\sigma\\|_1$ the trace distance, the answer identifies $T$ as an operational quantity.",
+  "overview": "Given one copy of a system prepared in \\(\\rho\\) with prior \\(p\\) or \\(\\sigma\\) with prior \\(1-p\\), what is the maximal probability of guessing correctly with any quantum measurement, and which measurement achieves it? With \\(T(\\rho,\\sigma)=\\tfrac12\\|\\rho-\\sigma\\|_1\\) the trace distance, the answer identifies \\(T\\) as an operational quantity.",
   "results": [
    {
-    "text": "The optimal success probability is $\\tfrac12(1+\\|p\\rho-(1-p)\\sigma\\|_1)$, which for equal priors is $\\tfrac12(1+T(\\rho,\\sigma))$; it is attained by the projective measurement onto the positive and nonpositive parts of $p\\rho-(1-p)\\sigma$.",
+    "text": "The optimal success probability is \\(\\tfrac12(1+\\|p\\rho-(1-p)\\sigma\\|_1)\\), which for equal priors is \\(\\tfrac12(1+T(\\rho,\\sigma))\\); it is attained by the projective measurement onto the positive and nonpositive parts of \\(p\\rho-(1-p)\\sigma\\).",
     "papers": [
      "hel69"
     ]
    },
    {
-    "text": "Equivalently, $T(\\rho,\\sigma)$ is the maximum over all measurements of the total variation distance between the resulting outcome distributions, which makes it contractive under every positive trace-preserving map.",
+    "text": "Equivalently, \\(T(\\rho,\\sigma)\\) is the maximum over all measurements of the total variation distance between the resulting outcome distributions, which makes it contractive under every positive trace-preserving map.",
     "papers": [
      "fvdg99"
     ]
    },
    {
-    "text": "For pure states the trace distance is $\\sqrt{1-|\\langle\\phi|\\psi\\rangle|^2}$, so single-shot discrimination of pure states depends only on the transition probability.",
+    "text": "For pure states the trace distance is \\(\\sqrt{1-|\\langle\\phi|\\psi\\rangle|^2}\\), so single-shot discrimination of pure states depends only on the transition probability.",
     "papers": [
      "fvdg99"
     ]
    },
    {
-    "text": "For $n$ copies with equal priors the error decays as $e^{-n\\xi}$ where $\\xi$ is the quantum Chernoff exponent, $-\\log\\min_{0\\le s\\le1}\\operatorname{tr}(\\rho^s\\sigma^{1-s})$, which is not a function of the single-copy trace distance.",
+    "text": "For \\(n\\) copies with equal priors the error decays as \\(e^{-n\\xi}\\) where \\(\\xi\\) is the quantum Chernoff exponent, \\(-\\log\\min_{0\\le s\\le1}\\operatorname{tr}(\\rho^s\\sigma^{1-s})\\), which is not a function of the single-copy trace distance.",
     "papers": []
    }
   ]
  },
  "uhlmann": {
-  "overview": "For mixed states, the transition probability $|\\langle\\phi|\\psi\\rangle|^2$ must be generalized. Define the fidelity $F(\\rho,\\sigma)=\\left(\\operatorname{tr}\\sqrt{\\sqrt\\rho\\,\\sigma\\sqrt\\rho}\\right)^2$ (some authors use the square root). What is its operational meaning, and which metrics on state space can be built from it?",
+  "overview": "For mixed states, the transition probability \\(|\\langle\\phi|\\psi\\rangle|^2\\) must be generalized. Define the fidelity \\(F(\\rho,\\sigma)=\\left(\\operatorname{tr}\\sqrt{\\sqrt\\rho\\,\\sigma\\sqrt\\rho}\\right)^2\\) (some authors use the square root). What is its operational meaning, and which metrics on state space can be built from it?",
   "results": [
    {
-    "text": "Uhlmann's theorem: $F(\\rho,\\sigma)$ equals the maximum of $|\\langle\\psi_\\rho|\\psi_\\sigma\\rangle|^2$ over all purifications of $\\rho$ and $\\sigma$ in a common larger space, and the maximum can be taken with one purification fixed.",
+    "text": "Uhlmann's theorem: \\(F(\\rho,\\sigma)\\) equals the maximum of \\(|\\langle\\psi_\\rho|\\psi_\\sigma\\rangle|^2\\) over all purifications of \\(\\rho\\) and \\(\\sigma\\) in a common larger space, and the maximum can be taken with one purification fixed.",
     "papers": [
      "uhl76"
     ]
    },
    {
-    "text": "Fidelity is symmetric, lies in $[0,1]$, equals 1 exactly when $\\rho=\\sigma$, does not decrease under channels, and equals the minimum over measurements of the squared Bhattacharyya overlap of outcome distributions; it is a similarity, not a distance, and $1-F$ violates the triangle inequality.",
+    "text": "Fidelity is symmetric, lies in \\([0,1]\\), equals 1 exactly when \\(\\rho=\\sigma\\), does not decrease under channels, and equals the minimum over measurements of the squared Bhattacharyya overlap of outcome distributions; it is a similarity, not a distance, and \\(1-F\\) violates the triangle inequality.",
     "papers": [
      "fvdg99"
     ]
    },
    {
-    "text": "The Bures distance $\\sqrt{2(1-\\sqrt F)}$ and the Bures angle $\\arccos\\sqrt F$ are genuine metrics; on pure states the Bures angle is the Fubini–Study geodesic distance.",
+    "text": "The Bures distance \\(\\sqrt{2(1-\\sqrt F)}\\) and the Bures angle \\(\\arccos\\sqrt F\\) are genuine metrics; on pure states the Bures angle is the Fubini–Study geodesic distance.",
     "papers": [
      "uhl76"
     ]
@@ -587,16 +587,16 @@
   ]
  },
  "fvdg": {
-  "overview": "Trace distance $T$ and fidelity $F$ are both monotone under channels and both reduce to functions of $|\\langle\\phi|\\psi\\rangle|^2$ on pure states. How tightly does each bound the other, and do they agree on which of two pairs of states is closer?",
+  "overview": "Trace distance \\(T\\) and fidelity \\(F\\) are both monotone under channels and both reduce to functions of \\(|\\langle\\phi|\\psi\\rangle|^2\\) on pure states. How tightly does each bound the other, and do they agree on which of two pairs of states is closer?",
   "results": [
    {
-    "text": "With $F$ the squared fidelity, $1-\\sqrt F\\le T(\\rho,\\sigma)\\le\\sqrt{1-F}$ for all density matrices.",
+    "text": "With \\(F\\) the squared fidelity, \\(1-\\sqrt F\\le T(\\rho,\\sigma)\\le\\sqrt{1-F}\\) for all density matrices.",
     "papers": [
      "fvdg99"
     ]
    },
    {
-    "text": "The upper bound is an equality for pure states, and the lower bound is attained by commuting states that agree on part of their support and are orthogonal elsewhere, such as $(\\tfrac12,\\tfrac12,0)$ and $(\\tfrac12,0,\\tfrac12)$, so neither bound can be improved in general.",
+    "text": "The upper bound is an equality for pure states, and the lower bound is attained by commuting states that agree on part of their support and are orthogonal elsewhere, such as \\((\\tfrac12,\\tfrac12,0)\\) and \\((\\tfrac12,0,\\tfrac12)\\), so neither bound can be improved in general.",
     "papers": [
      "fvdg99"
     ]
@@ -609,22 +609,22 @@
     ]
    },
    {
-    "text": "They are not monotonically related: there exist pairs with $T(\\rho_1,\\sigma_1)<T(\\rho_2,\\sigma_2)$ but $F(\\rho_1,\\sigma_1)<F(\\rho_2,\\sigma_2)$, so the two measures can order pairs of states differently.",
+    "text": "They are not monotonically related: there exist pairs with \\(T(\\rho_1,\\sigma_1)<T(\\rho_2,\\sigma_2)\\) but \\(F(\\rho_1,\\sigma_1)<F(\\rho_2,\\sigma_2)\\), so the two measures can order pairs of states differently.",
     "papers": []
    }
   ]
  },
  "petz": {
-  "overview": "A Riemannian metric on the interior of the set of $n\\times n$ density matrices is monotone if the length of tangent vectors does not increase under any completely positive trace-preserving map. Classify all such metrics and ask what, if anything, distinguishes one of them.",
+  "overview": "A Riemannian metric on the interior of the set of \\(n\\times n\\) density matrices is monotone if the length of tangent vectors does not increase under any completely positive trace-preserving map. Classify all such metrics and ask what, if anything, distinguishes one of them.",
   "results": [
    {
-    "text": "Monotone Riemannian metrics are in one-to-one correspondence (up to normalization) with operator monotone functions $f:(0,\\infty)\\to(0,\\infty)$ satisfying $f(t)=tf(1/t)$ and $f(1)=1$; this classification, building on Morozova and Čencov, is Petz's theorem.",
+    "text": "Monotone Riemannian metrics are in one-to-one correspondence (up to normalization) with operator monotone functions \\(f:(0,\\infty)\\to(0,\\infty)\\) satisfying \\(f(t)=tf(1/t)\\) and \\(f(1)=1\\); this classification, building on Morozova and Čencov, is Petz's theorem.",
     "papers": [
      "petz96"
     ]
    },
    {
-    "text": "There is a smallest monotone metric, from $f(t)=(1+t)/2$, which is the Bures or symmetric logarithmic derivative metric, and a largest, from $f(t)=2t/(1+t)$, the right logarithmic derivative metric; others include the Bogoliubov–Kubo–Mori metric (the Hessian of Umegaki relative entropy) and the Wigner–Yanase metric.",
+    "text": "There is a smallest monotone metric, from \\(f(t)=(1+t)/2\\), which is the Bures or symmetric logarithmic derivative metric, and a largest, from \\(f(t)=2t/(1+t)\\), the right logarithmic derivative metric; others include the Bogoliubov–Kubo–Mori metric (the Hessian of Umegaki relative entropy) and the Wigner–Yanase metric.",
     "papers": [
      "petz96"
     ]
@@ -645,16 +645,16 @@
   ]
  },
  "chentsov": {
-  "overview": "On the open probability simplex in $\\mathbb{R}^n$, consider Riemannian metrics, one for each $n$, that are invariant under Markov embeddings (congruent embeddings by stochastic maps) and hence contract under stochastic maps. Which metrics have this property?",
+  "overview": "On the open probability simplex in \\(\\mathbb{R}^n\\), consider Riemannian metrics, one for each \\(n\\), that are invariant under Markov embeddings (congruent embeddings by stochastic maps) and hence contract under stochastic maps. Which metrics have this property?",
   "results": [
    {
-    "text": "Čencov's theorem: up to an overall constant, the Fisher information metric $g(p)(u,v)=\\sum_i u_iv_i/p_i$ is the unique such family of metrics.",
+    "text": "Čencov's theorem: up to an overall constant, the Fisher information metric \\(g(p)(u,v)=\\sum_i u_iv_i/p_i\\) is the unique such family of metrics.",
     "papers": [
      "chen82"
     ]
    },
    {
-    "text": "The Fisher metric is the Hessian of the Kullback–Leibler divergence at coinciding arguments, its geodesic distance is twice the arc-cosine of the Bhattacharyya coefficient (the Fisher–Rao distance, a spherical distance after the map $p\\mapsto\\sqrt p$), and it gives the Cramér–Rao bound on unbiased estimators.",
+    "text": "The Fisher metric is the Hessian of the Kullback–Leibler divergence at coinciding arguments, its geodesic distance is twice the arc-cosine of the Bhattacharyya coefficient (the Fisher–Rao distance, a spherical distance after the map \\(p\\mapsto\\sqrt p\\)), and it gives the Cramér–Rao bound on unbiased estimators.",
     "papers": []
    },
    {
@@ -670,22 +670,22 @@
   ]
  },
  "stein": {
-  "overview": "Given $n$ copies of either $\\rho$ (null hypothesis) or $\\sigma$ (alternative), require the type I error to stay below $\\varepsilon\\in(0,1)$ and minimize the type II error $\\beta_n$. What is the optimal exponential rate $\\lim -\\tfrac1n\\log\\beta_n$, and which quantum relative entropy does it single out?",
+  "overview": "Given \\(n\\) copies of either \\(\\rho\\) (null hypothesis) or \\(\\sigma\\) (alternative), require the type I error to stay below \\(\\varepsilon\\in(0,1)\\) and minimize the type II error \\(\\beta_n\\). What is the optimal exponential rate \\(\\lim -\\tfrac1n\\log\\beta_n\\), and which quantum relative entropy does it single out?",
   "results": [
    {
-    "text": "Quantum Stein's lemma: the optimal rate equals the Umegaki relative entropy $D(\\rho\\|\\sigma)=\\operatorname{tr}\\rho(\\log\\rho-\\log\\sigma)$, independent of $\\varepsilon$. Hiai and Petz proved achievability and a weak converse.",
+    "text": "Quantum Stein's lemma: the optimal rate equals the Umegaki relative entropy \\(D(\\rho\\|\\sigma)=\\operatorname{tr}\\rho(\\log\\rho-\\log\\sigma)\\), independent of \\(\\varepsilon\\). Hiai and Petz proved achievability and a weak converse.",
     "papers": [
      "hp91"
     ]
    },
    {
-    "text": "Ogawa and Nagaoka proved the strong converse: any test with type II rate exceeding $D(\\rho\\|\\sigma)$ has type I error tending to 1.",
+    "text": "Ogawa and Nagaoka proved the strong converse: any test with type II rate exceeding \\(D(\\rho\\|\\sigma)\\) has type I error tending to 1.",
     "papers": [
      "on00"
     ]
    },
    {
-    "text": "Achievability requires collective measurements on the $n$ copies in general; measuring copies individually yields only the measured relative entropy, which is strictly smaller when $\\rho$ and $\\sigma$ do not commute.",
+    "text": "Achievability requires collective measurements on the \\(n\\) copies in general; measuring copies individually yields only the measured relative entropy, which is strictly smaller when \\(\\rho\\) and \\(\\sigma\\) do not commute.",
     "papers": [
      "hp91"
     ]
@@ -726,7 +726,7 @@
     ]
    },
    {
-    "text": "Contractivity does not select a unique answer: classically the Fisher metric is unique, but quantum monotone metrics form an infinite family, and among Schatten $p$-norm distances only $p=1$ is contractive under all channels.",
+    "text": "Contractivity does not select a unique answer: classically the Fisher metric is unique, but quantum monotone metrics form an infinite family, and among Schatten \\(p\\)-norm distances only \\(p=1\\) is contractive under all channels.",
     "papers": [
      "chen82",
      "petz96"
@@ -767,10 +767,10 @@
   ]
  },
  "pbr": {
-  "overview": "In an ontological model each preparation of a pure state $|\\psi\\rangle$ induces a probability distribution $\\mu_\\psi$ over ontic states $\\lambda$, and measurement statistics depend only on $\\lambda$. The model is $\\psi$-epistemic if some pair of distinct pure states have distributions that overlap, so that a single $\\lambda$ is compatible with both. The question is whether quantum predictions, together with the assumption that independently prepared systems have independent ontic states (preparation independence), allow any $\\psi$-epistemic model.",
+  "overview": "In an ontological model each preparation of a pure state \\(|\\psi\\rangle\\) induces a probability distribution \\(\\mu_\\psi\\) over ontic states \\(\\lambda\\), and measurement statistics depend only on \\(\\lambda\\). The model is \\(\\psi\\)-epistemic if some pair of distinct pure states have distributions that overlap, so that a single \\(\\lambda\\) is compatible with both. The question is whether quantum predictions, together with the assumption that independently prepared systems have independent ontic states (preparation independence), allow any \\(\\psi\\)-epistemic model.",
   "results": [
    {
-    "text": "Under preparation independence, any ontological model reproducing quantum statistics must assign non-overlapping distributions to every pair of distinct pure states, so the pure state is a function of the ontic state ($\\psi$-ontic). For $|0\\rangle$ and $|+\\rangle$ the proof uses two copies and an entangled four-outcome measurement; for states closer together more copies are needed.",
+    "text": "Under preparation independence, any ontological model reproducing quantum statistics must assign non-overlapping distributions to every pair of distinct pure states, so the pure state is a function of the ontic state (\\(\\psi\\)-ontic). For \\(|0\\rangle\\) and \\(|+\\rangle\\) the proof uses two copies and an entangled four-outcome measurement; for states closer together more copies are needed.",
     "papers": [
      "pbr12"
     ]
@@ -782,11 +782,11 @@
     ]
    },
    {
-    "text": "Dropping preparation independence reopens the door: $\\psi$-epistemic models reproducing all quantum statistics for pure states have been constructed in every finite dimension. What fails in dimension three or more is maximal $\\psi$-epistemicity, where the overlap would fully account for the quantum indistinguishability of states, ruled out by Kochen–Specker-type arguments.",
+    "text": "Dropping preparation independence reopens the door: \\(\\psi\\)-epistemic models reproducing all quantum statistics for pure states have been constructed in every finite dimension. What fails in dimension three or more is maximal \\(\\psi\\)-epistemicity, where the overlap would fully account for the quantum indistinguishability of states, ruled out by Kochen–Specker-type arguments.",
     "papers": []
    },
    {
-    "text": "Related results reach $\\psi$-ontic conclusions from different premises, for example the claim that no extension of quantum theory improves its predictions given a free-choice assumption.",
+    "text": "Related results reach \\(\\psi\\)-ontic conclusions from different premises, for example the claim that no extension of quantum theory improves its predictions given a free-choice assumption.",
     "papers": [
      "cr11"
     ]
@@ -794,7 +794,7 @@
   ]
  },
  "excess-baggage": {
-  "overview": "An ontological model for a quantum system assigns to each preparation a distribution over a set $\\Lambda$ of ontic states and to each measurement a response function on $\\Lambda$. The question is how large $\\Lambda$ must be to reproduce quantum statistics, even for a single qubit, and therefore whether a hidden-variable account can be more economical than the continuum of quantum states it is meant to explain.",
+  "overview": "An ontological model for a quantum system assigns to each preparation a distribution over a set \\(\\Lambda\\) of ontic states and to each measurement a response function on \\(\\Lambda\\). The question is how large \\(\\Lambda\\) must be to reproduce quantum statistics, even for a single qubit, and therefore whether a hidden-variable account can be more economical than the continuum of quantum states it is meant to explain.",
   "results": [
    {
     "text": "Hardy showed that any ontological model reproducing the quantum predictions for a system of finite Hilbert space dimension, including a qubit, requires infinitely many ontic states: the ontic state space carries more structure than the finite number of perfectly distinguishable states would suggest.",
@@ -815,16 +815,16 @@
   ]
  },
  "what-state": {
-  "overview": "The formalism assigns a density operator $\\rho$ to each preparation, but it does not say what $\\rho$ refers to. The options include a physical property of the system ($\\psi$-ontic realism), incomplete knowledge of an underlying ontic state ($\\psi$-epistemic models), an agent's personal degrees of belief about future experiences (QBism), or an equivalence class of preparation procedures (operationalism). The problem is to determine which of these positions are consistent with quantum predictions and under which explicit assumptions.",
+  "overview": "The formalism assigns a density operator \\(\\rho\\) to each preparation, but it does not say what \\(\\rho\\) refers to. The options include a physical property of the system (\\(\\psi\\)-ontic realism), incomplete knowledge of an underlying ontic state (\\(\\psi\\)-epistemic models), an agent's personal degrees of belief about future experiences (QBism), or an equivalence class of preparation procedures (operationalism). The problem is to determine which of these positions are consistent with quantum predictions and under which explicit assumptions.",
   "results": [
    {
-    "text": "Within ontological models with preparation independence, the PBR theorem forces the pure state to be ontic, so $\\psi$-epistemic readings must give up either preparation independence or the ontological-model framework itself.",
+    "text": "Within ontological models with preparation independence, the PBR theorem forces the pure state to be ontic, so \\(\\psi\\)-epistemic readings must give up either preparation independence or the ontological-model framework itself.",
     "papers": [
      "pbr12"
     ]
    },
    {
-    "text": "Any ontological model, even of a qubit, needs infinitely many ontic states, so a $\\psi$-epistemic model cannot be a finite classical model with ignorance.",
+    "text": "Any ontological model, even of a qubit, needs infinitely many ontic states, so a \\(\\psi\\)-epistemic model cannot be a finite classical model with ignorance.",
     "papers": [
      "hardy04"
     ]
@@ -845,22 +845,22 @@
   ]
  },
  "hjw": {
-  "overview": "A density operator $\\rho$ of rank $r>1$ can be written as $\\sum_i p_i |\\psi_i\\rangle\\langle\\psi_i|$ in infinitely many ways. The problem is to classify all pure-state ensembles $\\{p_i,|\\psi_i\\rangle\\}$ with a given $\\rho$, and to understand whether the choice among them has any physical content once only $\\rho$ determines measurement statistics.",
+  "overview": "A density operator \\(\\rho\\) of rank \\(r>1\\) can be written as \\(\\sum_i p_i |\\psi_i\\rangle\\langle\\psi_i|\\) in infinitely many ways. The problem is to classify all pure-state ensembles \\(\\{p_i,|\\psi_i\\rangle\\}\\) with a given \\(\\rho\\), and to understand whether the choice among them has any physical content once only \\(\\rho\\) determines measurement statistics.",
   "results": [
    {
-    "text": "Two ensembles give the same $\\rho$ if and only if their unnormalised vectors are related by an isometry: $\\sqrt{p_i}|\\psi_i\\rangle = \\sum_j u_{ij}\\sqrt{q_j}|\\phi_j\\rangle$ for some matrix $u$ with orthonormal columns (padding the shorter ensemble with zero vectors makes $u$ unitary). The minimal number of pure states in an ensemble is the rank of $\\rho$, attained by the spectral decomposition.",
+    "text": "Two ensembles give the same \\(\\rho\\) if and only if their unnormalised vectors are related by an isometry: \\(\\sqrt{p_i}|\\psi_i\\rangle = \\sum_j u_{ij}\\sqrt{q_j}|\\phi_j\\rangle\\) for some matrix \\(u\\) with orthonormal columns (padding the shorter ensemble with zero vectors makes \\(u\\) unitary). The minimal number of pure states in an ensemble is the rank of \\(\\rho\\), attained by the spectral decomposition.",
     "papers": [
      "hjw93"
     ]
    },
    {
-    "text": "Given any purification $|\\Psi\\rangle_{AB}$ of $\\rho_A$, every ensemble for $\\rho_A$ can be realised by a suitable measurement on $B$ alone, with outcome $i$ occurring with probability $p_i$ and leaving $A$ in $|\\psi_i\\rangle$. This is the steering phenomenon first noted by Schrödinger.",
+    "text": "Given any purification \\(|\\Psi\\rangle_{AB}\\) of \\(\\rho_A\\), every ensemble for \\(\\rho_A\\) can be realised by a suitable measurement on \\(B\\) alone, with outcome \\(i\\) occurring with probability \\(p_i\\) and leaving \\(A\\) in \\(|\\psi_i\\rangle\\). This is the steering phenomenon first noted by Schrödinger.",
     "papers": [
      "hjw93"
     ]
    },
    {
-    "text": "Because the reduced state of $A$ is the same whichever measurement is made on $B$, the choice of ensemble cannot be detected locally; this is exactly why steering does not allow signalling. Conversely, any nonlinear modification of quantum dynamics that distinguishes ensembles with the same $\\rho$ can be used to signal faster than light.",
+    "text": "Because the reduced state of \\(A\\) is the same whichever measurement is made on \\(B\\), the choice of ensemble cannot be detected locally; this is exactly why steering does not allow signalling. Conversely, any nonlinear modification of quantum dynamics that distinguishes ensembles with the same \\(\\rho\\) can be used to signal faster than light.",
     "papers": [
      "gisin90"
     ]
@@ -868,18 +868,18 @@
   ]
  },
  "purification": {
-  "overview": "Given a density operator $\\rho_A$ on a finite-dimensional space $\\mathcal H_A$, a purification is a unit vector $|\\Psi\\rangle \\in \\mathcal H_A\\otimes\\mathcal H_R$ with $\\operatorname{tr}_R |\\Psi\\rangle\\langle\\Psi| = \\rho_A$. The questions are when such a vector exists, how unique it is, and whether it suggests that mixed states are always the shadow of a pure state on a larger, possibly unobserved, system.",
+  "overview": "Given a density operator \\(\\rho_A\\) on a finite-dimensional space \\(\\mathcal H_A\\), a purification is a unit vector \\(|\\Psi\\rangle \\in \\mathcal H_A\\otimes\\mathcal H_R\\) with \\(\\operatorname{tr}_R |\\Psi\\rangle\\langle\\Psi| = \\rho_A\\). The questions are when such a vector exists, how unique it is, and whether it suggests that mixed states are always the shadow of a pure state on a larger, possibly unobserved, system.",
   "results": [
    {
-    "text": "A purification exists whenever $\\dim\\mathcal H_R \\ge \\operatorname{rank}\\rho_A$, constructed from the spectral decomposition of $\\rho_A$ and the Schmidt decomposition.",
+    "text": "A purification exists whenever \\(\\dim\\mathcal H_R \\ge \\operatorname{rank}\\rho_A\\), constructed from the spectral decomposition of \\(\\rho_A\\) and the Schmidt decomposition.",
     "papers": []
    },
    {
-    "text": "Any two purifications of $\\rho_A$ on the same reference space are related by a unitary acting on $R$ alone; for different reference spaces they are related by a partial isometry on $R$.",
+    "text": "Any two purifications of \\(\\rho_A\\) on the same reference space are related by a unitary acting on \\(R\\) alone; for different reference spaces they are related by a partial isometry on \\(R\\).",
     "papers": []
    },
    {
-    "text": "Uhlmann's theorem expresses the fidelity of two states as the maximal overlap of their purifications, $F(\\rho,\\sigma)=\\max |\\langle\\Psi_\\rho|\\Psi_\\sigma\\rangle|$, linking distinguishability of mixed states to pure-state geometry.",
+    "text": "Uhlmann's theorem expresses the fidelity of two states as the maximal overlap of their purifications, \\(F(\\rho,\\sigma)=\\max |\\langle\\Psi_\\rho|\\Psi_\\sigma\\rangle|\\), linking distinguishability of mixed states to pure-state geometry.",
     "papers": [
      "uhl76"
     ]
@@ -921,14 +921,14 @@
   ]
  },
  "singular-states": {
-  "overview": "For a separable infinite-dimensional Hilbert space $\\mathcal H$, a state on $B(\\mathcal H)$ is a positive linear functional $\\omega$ with $\\omega(I)=1$. Normal states are those of the form $\\omega(A)=\\operatorname{tr}(\\rho A)$ for a density operator $\\rho$; singular states are states with no normal part. The problem is whether singular states have any operational meaning, or whether restricting to normal states is a physically justified but unstated assumption.",
+  "overview": "For a separable infinite-dimensional Hilbert space \\(\\mathcal H\\), a state on \\(B(\\mathcal H)\\) is a positive linear functional \\(\\omega\\) with \\(\\omega(I)=1\\). Normal states are those of the form \\(\\omega(A)=\\operatorname{tr}(\\rho A)\\) for a density operator \\(\\rho\\); singular states are states with no normal part. The problem is whether singular states have any operational meaning, or whether restricting to normal states is a physically justified but unstated assumption.",
   "results": [
    {
-    "text": "Every state on $B(\\mathcal H)$ decomposes uniquely as a convex combination of a normal and a singular state, and a singular state vanishes on every compact operator, in particular on every finite-rank projection. So a singular state assigns probability zero to every finite-dimensional subspace while still giving total probability one.",
+    "text": "Every state on \\(B(\\mathcal H)\\) decomposes uniquely as a convex combination of a normal and a singular state, and a singular state vanishes on every compact operator, in particular on every finite-rank projection. So a singular state assigns probability zero to every finite-dimensional subspace while still giving total probability one.",
     "papers": []
    },
    {
-    "text": "Normal states correspond to countably additive probability measures on the projection lattice; this is the infinite-dimensional content of Gleason's theorem (for $\\dim\\mathcal H\\ge 3$). Singular states correspond to finitely but not countably additive measures.",
+    "text": "Normal states correspond to countably additive probability measures on the projection lattice; this is the infinite-dimensional content of Gleason's theorem (for \\(\\dim\\mathcal H\\ge 3\\)). Singular states correspond to finitely but not countably additive measures.",
     "papers": [
      "gleason57"
     ]
@@ -944,16 +944,16 @@
   ]
  },
  "gns": {
-  "overview": "In the algebraic approach, observables form a C*-algebra $\\mathfrak A$ and a state is a positive normalised linear functional $\\omega$ on it. The problem is how much of the Hilbert space formalism can be recovered from $(\\mathfrak A,\\omega)$ alone, and whether this makes the algebra, rather than the Hilbert space, the primary structure.",
+  "overview": "In the algebraic approach, observables form a \\(C^*\\)-algebra \\(\\mathfrak A\\) and a state is a positive normalised linear functional \\(\\omega\\) on it. The problem is how much of the Hilbert space formalism can be recovered from \\((\\mathfrak A,\\omega)\\) alone, and whether this makes the algebra, rather than the Hilbert space, the primary structure.",
   "results": [
    {
-    "text": "For every state $\\omega$ on a C*-algebra there is a Hilbert space $\\mathcal H_\\omega$, a representation $\\pi_\\omega$ and a cyclic vector $\\Omega_\\omega$ with $\\omega(a)=\\langle\\Omega_\\omega,\\pi_\\omega(a)\\Omega_\\omega\\rangle$; this triple is unique up to unitary equivalence. The representation is irreducible if and only if $\\omega$ is a pure state.",
+    "text": "For every state \\(\\omega\\) on a \\(C^*\\)-algebra there is a Hilbert space \\(\\mathcal H_\\omega\\), a representation \\(\\pi_\\omega\\) and a cyclic vector \\(\\Omega_\\omega\\) with \\(\\omega(a)=\\langle\\Omega_\\omega,\\pi_\\omega(a)\\Omega_\\omega\\rangle\\); this triple is unique up to unitary equivalence. The representation is irreducible if and only if \\(\\omega\\) is a pure state.",
     "papers": [
      "gns43"
     ]
    },
    {
-    "text": "Gelfand and Naimark proved that every abstract C*-algebra is isometrically *-isomorphic to a norm-closed *-subalgebra of $B(\\mathcal H)$ for some Hilbert space, so nothing is lost by passing to algebras.",
+    "text": "Gelfand and Naimark proved that every abstract \\(C^*\\)-algebra is isometrically *-isomorphic to a norm-closed *-subalgebra of \\(B(\\mathcal H)\\) for some Hilbert space, so nothing is lost by passing to algebras.",
     "papers": [
      "gns43"
     ]
@@ -973,10 +973,10 @@
   ]
  },
  "jordan": {
-  "overview": "Observables are self-adjoint, but the product $AB$ of two self-adjoint operators is self-adjoint only if they commute; the symmetrised product $A\\circ B=\\tfrac12(AB+BA)$ always is. Jordan, von Neumann and Wigner asked which finite-dimensional algebras with a commutative, power-associative product satisfying the formally real condition ($\\sum_i a_i^2=0$ implies all $a_i=0$) can serve as algebras of observables.",
+  "overview": "Observables are self-adjoint, but the product \\(AB\\) of two self-adjoint operators is self-adjoint only if they commute; the symmetrised product \\(A\\circ B=\\tfrac12(AB+BA)\\) always is. Jordan, von Neumann and Wigner asked which finite-dimensional algebras with a commutative, power-associative product satisfying the formally real condition (\\(\\sum_i a_i^2=0\\) implies all \\(a_i=0\\)) can serve as algebras of observables.",
   "results": [
    {
-    "text": "Every finite-dimensional formally real Jordan algebra is a direct sum of simple ones, each of which is the Hermitian $n\\times n$ matrices over the reals, complex numbers or quaternions, a spin factor, or the exceptional algebra of $3\\times 3$ Hermitian octonionic matrices.",
+    "text": "Every finite-dimensional formally real Jordan algebra is a direct sum of simple ones, each of which is the Hermitian \\(n\\times n\\) matrices over the reals, complex numbers or quaternions, a spin factor, or the exceptional algebra of \\(3\\times 3\\) Hermitian octonionic matrices.",
     "papers": [
      "jnw34"
     ]
@@ -1004,19 +1004,19 @@
   "overview": "Standard quantum mechanics requires the Hamiltonian to be self-adjoint, which guarantees a real spectrum and unitary evolution. Bender and Boettcher observed that some non-Hermitian Hamiltonians invariant under combined parity and time reversal (PT) also have real spectra. The question is whether self-adjointness is necessary or merely sufficient, and whether such theories are genuinely new or equivalent to ordinary Hermitian quantum mechanics with a different inner product.",
   "results": [
    {
-    "text": "The family $H=p^2 + x^2(ix)^\\epsilon$ has an entirely real, positive, discrete spectrum for $\\epsilon\\ge 0$ (with suitable boundary conditions in the complex plane), while for $\\epsilon<0$ PT symmetry is spontaneously broken and complex-conjugate pairs of eigenvalues appear. Reality of the spectrum for $\\epsilon \\ge 0$ was conjectured numerically and later proved.",
+    "text": "The family \\(H=p^2 + x^2(ix)^\\epsilon\\) has an entirely real, positive, discrete spectrum for \\(\\epsilon\\ge 0\\) (with suitable boundary conditions in the complex plane), while for \\(\\epsilon<0\\) PT symmetry is spontaneously broken and complex-conjugate pairs of eigenvalues appear. Reality of the spectrum for \\(\\epsilon \\ge 0\\) was conjectured numerically and later proved.",
     "papers": [
      "bb98"
     ]
    },
    {
-    "text": "For diagonalisable Hamiltonians with discrete spectrum, Mostafazadeh showed that the spectrum is real or comes in complex-conjugate pairs if and only if $H$ is pseudo-Hermitian, $H^\\dagger=\\eta H\\eta^{-1}$, and that the spectrum is real exactly when $\\eta$ can be chosen positive.",
+    "text": "For diagonalisable Hamiltonians with discrete spectrum, Mostafazadeh showed that the spectrum is real or comes in complex-conjugate pairs if and only if \\(H\\) is pseudo-Hermitian, \\(H^\\dagger=\\eta H\\eta^{-1}\\), and that the spectrum is real exactly when \\(\\eta\\) can be chosen positive.",
     "papers": [
      "most02"
     ]
    },
    {
-    "text": "With a positive metric $\\eta$, $H$ is self-adjoint with respect to the inner product $\\langle\\phi,\\eta\\psi\\rangle$ and is similar to the Hermitian operator $\\sqrt\\eta H\\sqrt\\eta^{-1}$; in this case the theory is unitarily equivalent to standard quantum mechanics, though the equivalent Hermitian Hamiltonian may be non-local.",
+    "text": "With a positive metric \\(\\eta\\), \\(H\\) is self-adjoint with respect to the inner product \\(\\langle\\phi,\\eta\\psi\\rangle\\) and is similar to the Hermitian operator \\(\\sqrt\\eta H\\sqrt\\eta^{-1}\\); in this case the theory is unitarily equivalent to standard quantum mechanics, though the equivalent Hermitian Hamiltonian may be non-local.",
     "papers": [
      "most02"
     ]
@@ -1028,22 +1028,22 @@
   ]
  },
  "kochen-specker": {
-  "overview": "A noncontextual value assignment gives each observable a definite value, with the value of an observable independent of which other compatible observables are measured with it, and respects functional relations among commuting observables. For projections this means assigning 0 or 1 to every projection so that exactly one projection in each orthonormal basis receives 1. The question is whether such an assignment exists for the projections of a Hilbert space of dimension $d$.",
+  "overview": "A noncontextual value assignment gives each observable a definite value, with the value of an observable independent of which other compatible observables are measured with it, and respects functional relations among commuting observables. For projections this means assigning 0 or 1 to every projection so that exactly one projection in each orthonormal basis receives 1. The question is whether such an assignment exists for the projections of a Hilbert space of dimension \\(d\\).",
   "results": [
    {
-    "text": "For $d\\ge 3$ no noncontextual value assignment exists; Kochen and Specker proved this with a finite set of 117 directions in $\\mathbb R^3$, which embeds in every higher dimension.",
+    "text": "For \\(d\\ge 3\\) no noncontextual value assignment exists; Kochen and Specker proved this with a finite set of 117 directions in \\(\\mathbb R^3\\), which embeds in every higher dimension.",
     "papers": [
      "ks67"
     ]
    },
    {
-    "text": "In $d=2$ noncontextual hidden-variable models do exist, since no two distinct bases share an element; Kochen and Specker gave one explicitly.",
+    "text": "In \\(d=2\\) noncontextual hidden-variable models do exist, since no two distinct bases share an element; Kochen and Specker gave one explicitly.",
     "papers": [
      "ks67"
     ]
    },
    {
-    "text": "Gleason's theorem implies the result for $d\\ge3$ by a continuity argument, since the only measures on projections are of the form $\\operatorname{tr}(\\rho P)$, which never take only the values 0 and 1. Much smaller proofs are known, for example 18 vectors in $d=4$.",
+    "text": "Gleason's theorem implies the result for \\(d\\ge3\\) by a continuity argument, since the only measures on projections are of the form \\(\\operatorname{tr}(\\rho P)\\), which never take only the values 0 and 1. Much smaller proofs are known, for example 18 vectors in \\(d=4\\).",
     "papers": [
      "gleason57"
     ]
@@ -1057,16 +1057,16 @@
   ]
  },
  "bell": {
-  "overview": "A local hidden-variable model for two separated parties assigns shared variables $\\lambda$ with distribution independent of the measurement settings, and outcome probabilities that factorise: $p(a,b|x,y)=\\int d\\lambda\\, p(\\lambda)\\,p(a|x,\\lambda)\\,p(b|y,\\lambda)$. The question is whether quantum correlations between entangled systems admit such a model.",
+  "overview": "A local hidden-variable model for two separated parties assigns shared variables \\(\\lambda\\) with distribution independent of the measurement settings, and outcome probabilities that factorise: \\(p(a,b|x,y)=\\int d\\lambda\\, p(\\lambda)\\,p(a|x,\\lambda)\\,p(b|y,\\lambda)\\). The question is whether quantum correlations between entangled systems admit such a model.",
   "results": [
    {
-    "text": "Bell showed that local hidden-variable models obey inequalities that quantum mechanics violates; in the CHSH form the local bound is 2 while quantum theory reaches $2\\sqrt2$.",
+    "text": "Bell showed that local hidden-variable models obey inequalities that quantum mechanics violates; in the CHSH form the local bound is 2 while quantum theory reaches \\(2\\sqrt2\\).",
     "papers": [
      "bell64"
     ]
    },
    {
-    "text": "Tsirelson proved that $2\\sqrt2$ is the maximal quantum value of CHSH, while the no-signalling principle alone allows the value 4 attained by Popescu–Rohrlich boxes, so quantum theory sits strictly between local and no-signalling correlations.",
+    "text": "Tsirelson proved that \\(2\\sqrt2\\) is the maximal quantum value of CHSH, while the no-signalling principle alone allows the value 4 attained by Popescu–Rohrlich boxes, so quantum theory sits strictly between local and no-signalling correlations.",
     "papers": [
      "tsir80",
      "pr94"
@@ -1143,48 +1143,48 @@
   ]
  },
  "gleason": {
-  "overview": "Let $\\mathcal H$ be a separable real or complex Hilbert space and $\\mu$ a function from closed subspaces (equivalently orthogonal projections) to $[0,1]$ with $\\mu(I)=1$ and $\\mu(\\sum_i P_i)=\\sum_i \\mu(P_i)$ for every countable family of mutually orthogonal projections. Must $\\mu$ be of the form $\\mu(P)=\\operatorname{tr}(\\rho P)$ for a unique density operator $\\rho$? The hidden assumption is non-contextuality: the probability of $P$ does not depend on which orthogonal decomposition it is measured as part of.",
+  "overview": "Let \\(\\mathcal H\\) be a separable real or complex Hilbert space and \\(\\mu\\) a function from closed subspaces (equivalently orthogonal projections) to \\([0,1]\\) with \\(\\mu(I)=1\\) and \\(\\mu(\\sum_i P_i)=\\sum_i \\mu(P_i)\\) for every countable family of mutually orthogonal projections. Must \\(\\mu\\) be of the form \\(\\mu(P)=\\operatorname{tr}(\\rho P)\\) for a unique density operator \\(\\rho\\)? The hidden assumption is non-contextuality: the probability of \\(P\\) does not depend on which orthogonal decomposition it is measured as part of.",
   "results": [
    {
-    "text": "For $\\dim\\mathcal H\\ge 3$ every such measure is $\\operatorname{tr}(\\rho P)$ for a unique positive trace-one operator $\\rho$, so the Born rule and the density-operator state space follow from additivity on orthogonal projections alone.",
+    "text": "For \\(\\dim\\mathcal H\\ge 3\\) every such measure is \\(\\operatorname{tr}(\\rho P)\\) for a unique positive trace-one operator \\(\\rho\\), so the Born rule and the density-operator state space follow from additivity on orthogonal projections alone.",
     "papers": [
      "gleason57"
     ]
    },
    {
-    "text": "In dimension two the theorem fails: any function $f$ on the Bloch sphere with $f(\\mathbf n)+f(-\\mathbf n)=1$ is a valid measure, and most such functions are not of trace form, because each projection belongs to only one orthogonal resolution of the identity and no constraints link different bases.",
+    "text": "In dimension two the theorem fails: any function \\(f\\) on the Bloch sphere with \\(f(\\mathbf n)+f(-\\mathbf n)=1\\) is a valid measure, and most such functions are not of trace form, because each projection belongs to only one orthogonal resolution of the identity and no constraints link different bases.",
     "papers": []
    },
    {
-    "text": "Because Gleason measures are continuous, there is no measure taking only the values 0 and 1 when $\\dim\\mathcal H\\ge 3$; this yields the Kochen–Specker theorem as a corollary, which Kochen and Specker then proved with an explicit finite set of vectors.",
+    "text": "Because Gleason measures are continuous, there is no measure taking only the values 0 and 1 when \\(\\dim\\mathcal H\\ge 3\\); this yields the Kochen–Specker theorem as a corollary, which Kochen and Specker then proved with an explicit finite set of vectors.",
     "papers": [
      "gleason57",
      "ks67"
     ]
    },
    {
-    "text": "The theorem extends beyond type I factors: finitely additive probability measures on the projections of a von Neumann algebra with no type $I_2$ direct summand extend to states (Christensen, Yeadon), and in infinite dimensions countable additivity is what selects normal, density-operator states.",
+    "text": "The theorem extends beyond type I factors: finitely additive probability measures on the projections of a von Neumann algebra with no type \\(I_2\\) direct summand extend to states (Christensen, Yeadon), and in infinite dimensions countable additivity is what selects normal, density-operator states.",
     "papers": []
    }
   ]
  },
  "busch": {
-  "overview": "Take as events the effects $E$ on $\\mathcal H$, operators with $0\\le E\\le I$, which are the elements of POVMs. Suppose $v$ assigns to each effect a number in $[0,1]$ with $v(I)=1$ and $v(\\sum_i E_i)=\\sum_i v(E_i)$ whenever $\\sum_i E_i\\le I$. Must $v(E)=\\operatorname{tr}(\\rho E)$, and does this hold in every dimension including two?",
+  "overview": "Take as events the effects \\(E\\) on \\(\\mathcal H\\), operators with \\(0\\le E\\le I\\), which are the elements of POVMs. Suppose \\(v\\) assigns to each effect a number in \\([0,1]\\) with \\(v(I)=1\\) and \\(v(\\sum_i E_i)=\\sum_i v(E_i)\\) whenever \\(\\sum_i E_i\\le I\\). Must \\(v(E)=\\operatorname{tr}(\\rho E)\\), and does this hold in every dimension including two?",
   "results": [
    {
-    "text": "Every such generalized probability measure on the effects of a separable Hilbert space has the form $\\operatorname{tr}(\\rho E)$ for a unique density operator $\\rho$, in any dimension, including $\\dim\\mathcal H=2$.",
+    "text": "Every such generalized probability measure on the effects of a separable Hilbert space has the form \\(\\operatorname{tr}(\\rho E)\\) for a unique density operator \\(\\rho\\), in any dimension, including \\(\\dim\\mathcal H=2\\).",
     "papers": [
      "busch03"
     ]
    },
    {
-    "text": "The proof is short: additivity forces $v(qE)=q\\,v(E)$ for rational $q$, positivity gives monotonicity and hence real homogeneity, and $v$ extends to a positive linear functional on self-adjoint operators, which in finite dimensions is $\\operatorname{tr}(\\rho\\,\\cdot)$. The heavy geometric step of Gleason's proof is avoided.",
+    "text": "The proof is short: additivity forces \\(v(qE)=q\\,v(E)\\) for rational \\(q\\), positivity gives monotonicity and hence real homogeneity, and \\(v\\) extends to a positive linear functional on self-adjoint operators, which in finite dimensions is \\(\\operatorname{tr}(\\rho\\,\\cdot)\\). The heavy geometric step of Gleason's proof is avoided.",
     "papers": [
      "busch03"
     ]
    },
    {
-    "text": "The result assumes that all effects are physically available as outcomes and that $v(E)$ depends only on $E$ and not on the POVM containing it. Non-contextuality for effects is a stronger assumption than for projections, because an effect sits in far more measurement contexts, so linearity is in effect assumed rather than derived.",
+    "text": "The result assumes that all effects are physically available as outcomes and that \\(v(E)\\) depends only on \\(E\\) and not on the POVM containing it. Non-contextuality for effects is a stronger assumption than for projections, because an effect sits in far more measurement contexts, so linearity is in effect assumed rather than derived.",
     "papers": [
      "busch03",
      "gleason57"
@@ -1199,7 +1199,7 @@
   ]
  },
  "decision-born": {
-  "overview": "In Everettian quantum mechanics every outcome of a measurement occurs on some decohered branch, so 'the probability of an outcome' needs a new meaning. Deutsch and Wallace ask how a rational agent who knows the branching structure should weigh outcomes when choosing between quantum bets, and argue that axioms of rationality force weights equal to $|\\langle i|\\psi\\rangle|^2$. The question is whether those axioms are independently motivated or smuggle in the Born rule.",
+  "overview": "In Everettian quantum mechanics every outcome of a measurement occurs on some decohered branch, so 'the probability of an outcome' needs a new meaning. Deutsch and Wallace ask how a rational agent who knows the branching structure should weigh outcomes when choosing between quantum bets, and argue that axioms of rationality force weights equal to \\(|\\langle i|\\psi\\rangle|^2\\). The question is whether those axioms are independently motivated or smuggle in the Born rule.",
   "results": [
    {
     "text": "Deutsch showed that, under decision-theoretic axioms and the assumption that physically equivalent games have equal value, a rational agent values a quantum game as the Born-weighted average of its payoffs; the key step is symmetry for equal-amplitude superpositions, extended to unequal amplitudes by fine-graining.",
@@ -1229,16 +1229,16 @@
   ]
  },
  "envariance": {
-  "overview": "Consider a system $S$ entangled with an environment $E$ in the Schmidt form $\\sum_k a_k|s_k\\rangle|e_k\\rangle$. A transformation on $S$ is envariant if it can be undone by a transformation on $E$ alone. Zurek argues that envariance fixes the probabilities of the outcomes $s_k$ to be $|a_k|^2$; the question is which assumptions about probability and locality this argument needs.",
+  "overview": "Consider a system \\(S\\) entangled with an environment \\(E\\) in the Schmidt form \\(\\sum_k a_k|s_k\\rangle|e_k\\rangle\\). A transformation on \\(S\\) is envariant if it can be undone by a transformation on \\(E\\) alone. Zurek argues that envariance fixes the probabilities of the outcomes \\(s_k\\) to be \\(|a_k|^2\\); the question is which assumptions about probability and locality this argument needs.",
   "results": [
    {
-    "text": "For equal Schmidt coefficients, swapping $|s_j\\rangle$ and $|s_k\\rangle$ is envariant, so if probabilities depend only on what is locally accessible in $S$ the outcomes must be equiprobable. Unequal rational coefficients are handled by fine-graining the environment into equal-amplitude pieces, and irrational ones by continuity.",
+    "text": "For equal Schmidt coefficients, swapping \\(|s_j\\rangle\\) and \\(|s_k\\rangle\\) is envariant, so if probabilities depend only on what is locally accessible in \\(S\\) the outcomes must be equiprobable. Unequal rational coefficients are handled by fine-graining the environment into equal-amplitude pieces, and irrational ones by continuity.",
     "papers": [
      "zurek05"
     ]
    },
    {
-    "text": "Critics argue the derivation assumes that probabilities of outcomes of $S$ depend only on the reduced state, or only on the Schmidt coefficients, which is close to assuming the Born rule; also that the phases and the fine-graining step need justification.",
+    "text": "Critics argue the derivation assumes that probabilities of outcomes of \\(S\\) depend only on the reduced state, or only on the Schmidt coefficients, which is close to assuming the Born rule; also that the phases and the fine-graining step need justification.",
     "papers": [
      "zurek05"
     ]
@@ -1250,7 +1250,7 @@
     ]
    },
    {
-    "text": "Like Gleason's theorem and the Busch theorem, the argument uses an independence or non-contextuality assumption, but it applies to bipartite pure states and does not require the dimension of $S$ to be at least three.",
+    "text": "Like Gleason's theorem and the Busch theorem, the argument uses an independence or non-contextuality assumption, but it applies to bipartite pure states and does not require the dimension of \\(S\\) to be at least three.",
     "papers": [
      "gleason57",
      "busch03"
@@ -1259,16 +1259,16 @@
   ]
  },
  "third-order": {
-  "overview": "Sorkin defines a hierarchy of interference terms: for paths $A,B,C$, the second-order term $I_{AB}=P_{AB}-P_A-P_B$ and the third-order term $I_{ABC}=P_{ABC}-P_{AB}-P_{BC}-P_{AC}+P_A+P_B+P_C$, where $P_X$ is the detection probability with only the slits in $X$ open. Classical probability has $I_{AB}=0$; does quantum theory stop at second order, and how well is that tested?",
+  "overview": "Sorkin defines a hierarchy of interference terms: for paths \\(A,B,C\\), the second-order term \\(I_{AB}=P_{AB}-P_A-P_B\\) and the third-order term \\(I_{ABC}=P_{ABC}-P_{AB}-P_{BC}-P_{AC}+P_A+P_B+P_C\\), where \\(P_X\\) is the detection probability with only the slits in \\(X\\) open. Classical probability has \\(I_{AB}=0\\); does quantum theory stop at second order, and how well is that tested?",
   "results": [
    {
-    "text": "If probabilities are the squared modulus of a sum of path amplitudes, $I_{AB}$ can be nonzero but $I_{ABC}$ and all higher terms vanish identically; quantum theory is a measure theory of order two in Sorkin's hierarchy.",
+    "text": "If probabilities are the squared modulus of a sum of path amplitudes, \\(I_{AB}\\) can be nonzero but \\(I_{ABC}\\) and all higher terms vanish identically; quantum theory is a measure theory of order two in Sorkin's hierarchy.",
     "papers": [
      "sorkin94"
     ]
    },
    {
-    "text": "A rule $|\\psi|^p$ with $p\\ne 2$ would generally produce nonzero third-order terms, so triple-slit experiments test the exponent in the Born rule rather than its interpretation.",
+    "text": "A rule \\(|\\psi|^p\\) with \\(p\\ne 2\\) would generally produce nonzero third-order terms, so triple-slit experiments test the exponent in the Born rule rather than its interpretation.",
     "papers": [
      "sorkin94"
     ]
@@ -1280,13 +1280,13 @@
     ]
    },
    {
-    "text": "Even exact quantum theory predicts a small nonzero apparent $I_{ABC}$ in real slit experiments, because the 'only slits in $X$ open' approximation neglects looped, nonclassical paths; precision tests must subtract this effect before attributing a signal to new physics.",
+    "text": "Even exact quantum theory predicts a small nonzero apparent \\(I_{ABC}\\) in real slit experiments, because the 'only slits in \\(X\\) open' approximation neglects looped, nonclassical paths; precision tests must subtract this effect before attributing a signal to new physics.",
     "papers": []
    }
   ]
  },
  "born-exact": {
-  "overview": "Is the rule $p(i)=\\operatorname{tr}(\\rho E_i)$ exact, or an approximation to some deeper rule? A precise version asks for the space of alternative rules (other exponents, nonlinear or state-dependent rules, generalized probabilistic theories near quantum theory) and for experiments that bound the distance from quantum predictions.",
+  "overview": "Is the rule \\(p(i)=\\operatorname{tr}(\\rho E_i)\\) exact, or an approximation to some deeper rule? A precise version asks for the space of alternative rules (other exponents, nonlinear or state-dependent rules, generalized probabilistic theories near quantum theory) and for experiments that bound the distance from quantum predictions.",
   "results": [
    {
     "text": "Gleason and Busch show that, given non-contextuality and additivity, no alternative is possible; any deviation must therefore violate one of those assumptions, not merely tweak an exponent.",
@@ -1296,7 +1296,7 @@
     ]
    },
    {
-    "text": "Replacing the 2-norm with a $p$-norm for $p\\ne 2$ leaves only trivial norm-preserving linear maps (generalized permutations and phases), so the Born exponent is tied to the existence of rich unitary dynamics.",
+    "text": "Replacing the 2-norm with a \\(p\\)-norm for \\(p\\ne 2\\) leaves only trivial norm-preserving linear maps (generalized permutations and phases), so the Born exponent is tied to the existence of rich unitary dynamics.",
     "papers": [
      "aar04"
     ]
@@ -1324,10 +1324,10 @@
   ]
  },
  "naimark": {
-  "overview": "Given a POVM $\\{E_x\\}$ on $\\mathcal H$, is there a larger Hilbert space $\\mathcal K$, an isometry $V:\\mathcal H\\to\\mathcal K$ and a projection-valued measure $\\{P_x\\}$ on $\\mathcal K$ with $E_x=V^\\dagger P_x V$? If so, are POVMs merely projective measurements seen through a restriction, or is the larger space a mathematical artefact?",
+  "overview": "Given a POVM \\(\\{E_x\\}\\) on \\(\\mathcal H\\), is there a larger Hilbert space \\(\\mathcal K\\), an isometry \\(V:\\mathcal H\\to\\mathcal K\\) and a projection-valued measure \\(\\{P_x\\}\\) on \\(\\mathcal K\\) with \\(E_x=V^\\dagger P_x V\\)? If so, are POVMs merely projective measurements seen through a restriction, or is the larger space a mathematical artefact?",
   "results": [
    {
-    "text": "Naimark's theorem: every POVM, including one on a continuous outcome space, admits such a projection-valued dilation; for finitely many outcomes one can take $\\mathcal K=\\mathcal H\\otimes\\mathbb C^n$, realized by a unitary coupling to an ancilla followed by a projective measurement of the ancilla.",
+    "text": "Naimark's theorem: every POVM, including one on a continuous outcome space, admits such a projection-valued dilation; for finitely many outcomes one can take \\(\\mathcal K=\\mathcal H\\otimes\\mathbb C^n\\), realized by a unitary coupling to an ancilla followed by a projective measurement of the ancilla.",
     "papers": [
      "naimark40"
     ]
@@ -1339,7 +1339,7 @@
     ]
    },
    {
-    "text": "POVMs are strictly more general on the system itself: in dimension $d$ a projective measurement has at most $d$ nonzero outcomes, while informationally complete POVMs need at least $d^2$ outcomes, and tasks such as unambiguous discrimination of two non-orthogonal pure states require non-projective measurements.",
+    "text": "POVMs are strictly more general on the system itself: in dimension \\(d\\) a projective measurement has at most \\(d\\) nonzero outcomes, while informationally complete POVMs need at least \\(d^2\\) outcomes, and tasks such as unambiguous discrimination of two non-orthogonal pure states require non-projective measurements.",
     "papers": []
    },
    {
@@ -1382,7 +1382,7 @@
   ]
  },
  "luders": {
-  "overview": "For a sharp observable $A=\\sum_a aP_a$ with outcome $a$, the Lüders rule updates $\\rho\\mapsto P_a\\rho P_a/\\operatorname{tr}(\\rho P_a)$. Is this a law of physics, a rule for updating knowledge, or one convention among many? Which conditions on a measurement single it out, and what replaces it for POVMs?",
+  "overview": "For a sharp observable \\(A=\\sum_a aP_a\\) with outcome \\(a\\), the Lüders rule updates \\(\\rho\\mapsto P_a\\rho P_a/\\operatorname{tr}(\\rho P_a)\\). Is this a law of physics, a rule for updating knowledge, or one convention among many? Which conditions on a measurement single it out, and what replaces it for POVMs?",
   "results": [
    {
     "text": "Lüders replaced von Neumann's rule for degenerate eigenvalues, which required choosing a basis of the eigenspace, by projection onto the whole eigenspace; for nondegenerate observables the two coincide.",
@@ -1391,13 +1391,13 @@
     ]
    },
    {
-    "text": "For a discrete sharp observable, the Lüders instrument is characterized as the unique ideal measurement: one that leaves the state unchanged whenever the outcome is certain. It is also repeatable and does not disturb observables that commute with $A$.",
+    "text": "For a discrete sharp observable, the Lüders instrument is characterized as the unique ideal measurement: one that leaves the state unchanged whenever the outcome is certain. It is also repeatable and does not disturb observables that commute with \\(A\\).",
     "papers": [
      "luders51"
     ]
    },
    {
-    "text": "For a POVM the update is not fixed by the effects: any instrument implementing $\\{E_x\\}$ has the form $\\rho\\mapsto\\sum_k K_{x,k}\\rho K_{x,k}^\\dagger$ with $\\sum_k K_{x,k}^\\dagger K_{x,k}=E_x$, so the generalized Lüders map $\\sqrt{E_x}\\rho\\sqrt{E_x}$ is one choice among many, and it is generally not repeatable.",
+    "text": "For a POVM the update is not fixed by the effects: any instrument implementing \\(\\{E_x\\}\\) has the form \\(\\rho\\mapsto\\sum_k K_{x,k}\\rho K_{x,k}^\\dagger\\) with \\(\\sum_k K_{x,k}^\\dagger K_{x,k}=E_x\\), so the generalized Lüders map \\(\\sqrt{E_x}\\rho\\sqrt{E_x}\\) is one choice among many, and it is generally not repeatable.",
     "papers": [
      "stine55",
      "ozawa84"
@@ -1434,7 +1434,7 @@
     ]
    },
    {
-    "text": "Every instrument determines a unique POVM by $E_x=\\mathcal I_x^\\dagger(I)$, but one POVM admits many instruments, so the statistics alone never fix the state change.",
+    "text": "Every instrument determines a unique POVM by \\(E_x=\\mathcal I_x^\\dagger(I)\\), but one POVM admits many instruments, so the statistics alone never fix the state change.",
     "papers": [
      "ozawa84"
     ]
@@ -1458,7 +1458,7 @@
     ]
    },
    {
-    "text": "The GRW model adds spontaneous localizations to the dynamics, with a rate of about $10^{-16}$ per second per particle and localization width about $10^{-7}$ m, so collapse is negligible for single particles and rapid for macroscopic bodies.",
+    "text": "The GRW model adds spontaneous localizations to the dynamics, with a rate of about \\(10^{-16}\\) per second per particle and localization width about \\(10^{-7}\\) \\(m\\), so collapse is negligible for single particles and rapid for macroscopic bodies.",
     "papers": [
      "grw86"
     ]
@@ -1480,7 +1480,7 @@
   ]
  },
  "diosi-penrose": {
-  "overview": "Diósi and Penrose propose that a superposition of different mass distributions collapses at a rate set by the gravitational self-energy of the difference, $\\tau\\sim\\hbar/\\Delta E_G$. To be well defined, the model needs a regularization length $R_0$ for the mass density. Penrose's version ties $R_0$ to the size of the nuclear mass distribution, leaving no free parameter. Is that version compatible with experiment?",
+  "overview": "Diósi and Penrose propose that a superposition of different mass distributions collapses at a rate set by the gravitational self-energy of the difference, \\(\\tau\\sim\\hbar/\\Delta E_G\\). To be well defined, the model needs a regularization length \\(R_0\\) for the mass density. Penrose's version ties \\(R_0\\) to the size of the nuclear mass distribution, leaving no free parameter. Is that version compatible with experiment?",
   "results": [
    {
     "text": "The collapse noise of the Markovian DP model makes charged particles radiate. Because the noise is spontaneous, this radiation shows up as an excess X-ray and gamma-ray background that a sensitive underground detector can bound.",
@@ -1489,13 +1489,13 @@
     ]
    },
    {
-    "text": "Donadi and coworkers used a germanium detector at the Gran Sasso underground laboratory and found no excess. This gives a lower bound on $R_0$ of about $0.5\\times10^{-10}$ m, far above the nuclear scale, which excludes the parameter-free version.",
+    "text": "Donadi and coworkers used a germanium detector at the Gran Sasso underground laboratory and found no excess. This gives a lower bound on \\(R_0\\) of about \\(0.5\\times10^{-10}\\) \\(m\\), far above the nuclear scale, which excludes the parameter-free version.",
     "papers": [
      "donadi21"
     ]
    },
    {
-    "text": "Versions with a larger $R_0$, or with dissipative or non-Markovian (colored) noise that reduces the emitted radiation, are not excluded by this test and remain under experimental study.",
+    "text": "Versions with a larger \\(R_0\\), or with dissipative or non-Markovian (colored) noise that reduces the emitted radiation, are not excluded by this test and remain under experimental study.",
     "papers": [
      "donadi21"
     ]
@@ -1569,16 +1569,16 @@
   ]
  },
  "quantum-logic": {
-  "overview": "Birkhoff and von Neumann proposed that the experimental propositions of a quantum system are the closed subspaces of $\\mathcal H$, with meet as intersection, join as closed linear span and negation as orthogonal complement. What algebraic structure is this lattice, how does it differ from a Boolean algebra, and does that make quantum theory a revision of logic or just a different structure of propositions?",
+  "overview": "Birkhoff and von Neumann proposed that the experimental propositions of a quantum system are the closed subspaces of \\(\\mathcal H\\), with meet as intersection, join as closed linear span and negation as orthogonal complement. What algebraic structure is this lattice, how does it differ from a Boolean algebra, and does that make quantum theory a revision of logic or just a different structure of propositions?",
   "results": [
    {
-    "text": "The lattice of closed subspaces is an orthocomplemented lattice that is orthomodular: if $a\\le b$ then $b=a\\vee(b\\wedge a^\\perp)$. It is not distributive in dimension two or more: for three distinct lines $p,q,r$ in a plane, $p\\wedge(q\\vee r)=p$ while $(p\\wedge q)\\vee(p\\wedge r)=0$.",
+    "text": "The lattice of closed subspaces is an orthocomplemented lattice that is orthomodular: if \\(a\\le b\\) then \\(b=a\\vee(b\\wedge a^\\perp)\\). It is not distributive in dimension two or more: for three distinct lines \\(p,q,r\\) in a plane, \\(p\\wedge(q\\vee r)=p\\) while \\((p\\wedge q)\\vee(p\\wedge r)=0\\).",
     "papers": [
      "bvn36"
     ]
    },
    {
-    "text": "The lattice is modular in finite dimensions but not in infinite dimensions; Birkhoff and von Neumann suggested modularity as the right axiom, which led von Neumann to continuous geometries and type $II_1$ factors.",
+    "text": "The lattice is modular in finite dimensions but not in infinite dimensions; Birkhoff and von Neumann suggested modularity as the right axiom, which led von Neumann to continuous geometries and type \\(II_1\\) factors.",
     "papers": [
      "bvn36"
     ]
@@ -1590,7 +1590,7 @@
     ]
    },
    {
-    "text": "There is no lattice homomorphism from the subspace lattice to the two-element Boolean algebra when $\\dim\\mathcal H\\ge 3$, which is the logical content of the Kochen–Specker theorem.",
+    "text": "There is no lattice homomorphism from the subspace lattice to the two-element Boolean algebra when \\(\\dim\\mathcal H\\ge 3\\), which is the logical content of the Kochen–Specker theorem.",
     "papers": [
      "ks67",
      "gleason57"
@@ -1599,7 +1599,7 @@
   ]
  },
  "probability-interp": {
-  "overview": "Quantum theory outputs probabilities $\\operatorname{tr}(\\rho E)$. Are these limiting relative frequencies in ensembles, degrees of belief of an agent, or physical propensities of single systems? Each reading must explain single-case probabilities, the meaning of a probability-one prediction, and how the quantum state relates to what is probabilistic.",
+  "overview": "Quantum theory outputs probabilities \\(\\operatorname{tr}(\\rho E)\\). Are these limiting relative frequencies in ensembles, degrees of belief of an agent, or physical propensities of single systems? Each reading must explain single-case probabilities, the meaning of a probability-one prediction, and how the quantum state relates to what is probabilistic.",
   "results": [
    {
     "text": "Caves, Fuchs and Schack argue that quantum probabilities, including the certainties assigned by pure states, are Bayesian degrees of belief, constrained by coherence rather than determined by facts; this is the starting point of QBism.",
@@ -1608,7 +1608,7 @@
     ]
    },
    {
-    "text": "Frequency readings face the standard problem that finite frequencies only approximate probabilities and infinite ensembles are idealizations; in quantum theory, the frequency operator on $n$ copies has the Born value as an eigenvalue in the limit $n\\to\\infty$, which some take as a derivation and others as circular.",
+    "text": "Frequency readings face the standard problem that finite frequencies only approximate probabilities and infinite ensembles are idealizations; in quantum theory, the frequency operator on \\(n\\) copies has the Born value as an eigenvalue in the limit \\(n\\to\\infty\\), which some take as a derivation and others as circular.",
     "papers": []
    },
    {
@@ -1626,10 +1626,10 @@
   ]
  },
  "tensor-derived": {
-  "overview": "Quantum theory postulates that two systems with Hilbert spaces $\\mathcal H_A$ and $\\mathcal H_B$ combine into $\\mathcal H_A \\otimes \\mathcal H_B$. In the generalized probabilistic theory (GPT) framework one asks whether this rule can instead be derived from operational requirements on how states and effects of the parts determine those of the whole, such as local tomography (joint states are fixed by statistics of local measurements), no-signalling, and associativity of composition.",
+  "overview": "Quantum theory postulates that two systems with Hilbert spaces \\(\\mathcal H_A\\) and \\(\\mathcal H_B\\) combine into \\(\\mathcal H_A \\otimes \\mathcal H_B\\). In the generalized probabilistic theory (GPT) framework one asks whether this rule can instead be derived from operational requirements on how states and effects of the parts determine those of the whole, such as local tomography (joint states are fixed by statistics of local measurements), no-signalling, and associativity of composition.",
   "results": [
    {
-    "text": "In Hardy's reconstruction the number of parameters $K$ needed to specify a state satisfies $K_{AB}=K_AK_B$ and the number of distinguishable states satisfies $N_{AB}=N_AN_B$; these composition axioms, together with the others, single out complex quantum theory with its tensor-product rule.",
+    "text": "In Hardy's reconstruction the number of parameters \\(K\\) needed to specify a state satisfies \\(K_{AB}=K_AK_B\\) and the number of distinguishable states satisfies \\(N_{AB}=N_AN_B\\); these composition axioms, together with the others, single out complex quantum theory with its tensor-product rule.",
     "papers": [
      "hardy01"
     ]
@@ -1642,7 +1642,7 @@
     ]
    },
    {
-    "text": "Local tomography fails in real-amplitude quantum theory: composite real systems have more parameters than the product of the local ones, so the counting $K_{AB}=K_AK_B$ is precisely what separates complex from real quantum theory.",
+    "text": "Local tomography fails in real-amplitude quantum theory: composite real systems have more parameters than the product of the local ones, so the counting \\(K_{AB}=K_AK_B\\) is precisely what separates complex from real quantum theory.",
     "papers": [
      "hw12",
      "stu60"
@@ -1664,7 +1664,7 @@
   ]
  },
  "mip-re": {
-  "overview": "Two ways of modelling spatially separated parties give two sets of correlations $p(ab|xy)$: the tensor-product set $C_q$ (measurements on $\\mathcal H_A\\otimes\\mathcal H_B$, possibly infinite-dimensional, with closure $C_{qa}$) and the commuting-operator set $C_{qc}$ (commuting projective measurements on a single Hilbert space). Tsirelson's problem asks whether $C_{qa}=C_{qc}$; it is known to be equivalent to Connes' embedding conjecture in operator algebras. MIP* = RE claims to resolve it by a complexity-theoretic route.",
+  "overview": "Two ways of modelling spatially separated parties give two sets of correlations \\(p(ab|xy)\\): the tensor-product set \\(C_q\\) (measurements on \\(\\mathcal H_A\\otimes\\mathcal H_B\\), possibly infinite-dimensional, with closure \\(C_{qa}\\)) and the commuting-operator set \\(C_{qc}\\) (commuting projective measurements on a single Hilbert space). Tsirelson's problem asks whether \\(C_{qa}=C_{qc}\\); it is known to be equivalent to Connes' embedding conjecture in operator algebras. \\(\\mathrm{MIP}^*=\\mathrm{RE}\\) claims to resolve it by a complexity-theoretic route.",
   "results": [
    {
     "text": "Ji, Natarajan, Vidick, Wright and Yuen prove that multiprover interactive proofs with entangled provers in the tensor-product model can verify every recursively enumerable language, in particular the halting problem.",
@@ -1673,7 +1673,7 @@
     ]
    },
    {
-    "text": "Because commuting-operator values of nonlocal games can be bounded from above by a convergent semidefinite hierarchy, while tensor-product values can be approximated from below, equality of the two would make the halting problem decidable; hence there is a game whose two values differ and $C_{qa}\\neq C_{qc}$.",
+    "text": "Because commuting-operator values of nonlocal games can be bounded from above by a convergent semidefinite hierarchy, while tensor-product values can be approximated from below, equality of the two would make the halting problem decidable; hence there is a game whose two values differ and \\(C_{qa}\\neq C_{qc}\\).",
     "papers": [
      "mipre"
     ]
@@ -1685,16 +1685,16 @@
     ]
    },
    {
-    "text": "Earlier, Slofstra showed that the set of tensor-product correlations with finite-dimensional or infinite-dimensional tensor factors is not closed, so $C_q\\neq C_{qa}$; MIP* = RE goes further and separates the closure from the commuting-operator set.",
+    "text": "Earlier, Slofstra showed that the set of tensor-product correlations with finite-dimensional or infinite-dimensional tensor factors is not closed, so \\(C_q\\neq C_{qa}\\); \\(\\mathrm{MIP}^*=\\mathrm{RE}\\) goes further and separates the closure from the commuting-operator set.",
     "papers": []
    }
   ]
  },
  "tsirelson-finite": {
-  "overview": "Given commuting projective measurements $\\{A^x_a\\}$ and $\\{B^y_b\\}$ on a single Hilbert space $\\mathcal H$ and a state, can the resulting correlations always be reproduced with $\\mathcal H=\\mathcal H_A\\otimes\\mathcal H_B$ and measurements of the form $A^x_a\\otimes I$, $I\\otimes B^y_b$? This node concerns the case where $\\mathcal H$ is finite-dimensional.",
+  "overview": "Given commuting projective measurements \\(\\{A^x_a\\}\\) and \\(\\{B^y_b\\}\\) on a single Hilbert space \\(\\mathcal H\\) and a state, can the resulting correlations always be reproduced with \\(\\mathcal H=\\mathcal H_A\\otimes\\mathcal H_B\\) and measurements of the form \\(A^x_a\\otimes I\\), \\(I\\otimes B^y_b\\)? This node concerns the case where \\(\\mathcal H\\) is finite-dimensional.",
   "results": [
    {
-    "text": "If $\\mathcal H$ is finite-dimensional, the algebra generated by Alice's operators is a finite-dimensional von Neumann algebra, so $\\mathcal H\\cong\\bigoplus_i \\mathcal H_{A,i}\\otimes\\mathcal H_{B,i}$ with Alice acting on the first factors and Bob's commutant on the second; the correlations are then a convex mixture of tensor-product correlations, which can be realised in a single tensor product.",
+    "text": "If \\(\\mathcal H\\) is finite-dimensional, the algebra generated by Alice's operators is a finite-dimensional von Neumann algebra, so \\(\\mathcal H\\cong\\bigoplus_i \\mathcal H_{A,i}\\otimes\\mathcal H_{B,i}\\) with Alice acting on the first factors and Bob's commutant on the second; the correlations are then a convex mixture of tensor-product correlations, which can be realised in a single tensor product.",
     "papers": []
    },
    {
@@ -1706,7 +1706,7 @@
     "papers": []
    },
    {
-    "text": "In infinite dimensions the commuting-operator and tensor-product sets differ, as follows from MIP* = RE.",
+    "text": "In infinite dimensions the commuting-operator and tensor-product sets differ, as follows from \\(\\mathrm{MIP}^*=\\mathrm{RE}\\).",
     "papers": [
      "mipre"
     ]
@@ -1714,16 +1714,16 @@
   ]
  },
  "virtual-subsystems": {
-  "overview": "Given a Hilbert space $\\mathcal H$ of composite dimension, there are infinitely many unitarily related ways to write $\\mathcal H\\cong\\mathcal H_A\\otimes\\mathcal H_B$. Which one counts as the physical split? Zanardi's proposal is that a tensor-product structure is induced by a choice of subalgebras of observables $\\mathcal A_A,\\mathcal A_B$ that commute, are independent, and together generate the full operator algebra, typically those singled out by accessible interactions and measurements.",
+  "overview": "Given a Hilbert space \\(\\mathcal H\\) of composite dimension, there are infinitely many unitarily related ways to write \\(\\mathcal H\\cong\\mathcal H_A\\otimes\\mathcal H_B\\). Which one counts as the physical split? Zanardi's proposal is that a tensor-product structure is induced by a choice of subalgebras of observables \\(\\mathcal A_A,\\mathcal A_B\\) that commute, are independent, and together generate the full operator algebra, typically those singled out by accessible interactions and measurements.",
   "results": [
    {
-    "text": "A family of commuting, mutually independent subalgebras that jointly generate the whole operator algebra induces a tensor-product structure on $\\mathcal H$ in which each subalgebra acts on one factor; different algebra choices give different subsystems.",
+    "text": "A family of commuting, mutually independent subalgebras that jointly generate the whole operator algebra induces a tensor-product structure on \\(\\mathcal H\\) in which each subalgebra acts on one factor; different algebra choices give different subsystems.",
     "papers": [
      "zanardi01"
     ]
    },
    {
-    "text": "Entanglement is relative to the tensor-product structure: for a fixed pure state on $\\mathcal H$ of composite dimension, there is a factorization in which it is a product state and others in which it is maximally entangled.",
+    "text": "Entanglement is relative to the tensor-product structure: for a fixed pure state on \\(\\mathcal H\\) of composite dimension, there is a factorization in which it is a product state and others in which it is maximally entangled.",
     "papers": [
      "zanardi01"
     ]
@@ -1767,7 +1767,7 @@
   ]
  },
  "identical-particles": {
-  "overview": "For $N$ identical bosons or fermions the state lives in the symmetric or antisymmetric subspace of $\\mathcal H^{\\otimes N}$, so particle labels are not observable and the naive bipartition into particle 1 and particle 2 is not physical. The question is what entanglement means here: correlations between labelled particles, between modes, or something defined algebraically, and which notion is a usable resource.",
+  "overview": "For \\(N\\) identical bosons or fermions the state lives in the symmetric or antisymmetric subspace of \\(\\mathcal H^{\\otimes N}\\), so particle labels are not observable and the naive bipartition into particle 1 and particle 2 is not physical. The question is what entanglement means here: correlations between labelled particles, between modes, or something defined algebraically, and which notion is a usable resource.",
   "results": [
    {
     "text": "Mode entanglement treats occupation numbers of chosen single-particle modes as subsystems; it depends on the choice of mode basis, so a single particle spread over two modes counts as entangled in one basis and not in another.",
@@ -1788,10 +1788,10 @@
   ]
  },
  "exponential": {
-  "overview": "A pure state of $n$ qubits is specified by $2^n$ complex amplitudes, while $n$ classical bits take $n$ values. Is this exponential description a feature of physical reality (the world tracks that many parameters) or of our representation (a compact calculus for predicting probabilities)? The question bears on psi-ontology, on the source of quantum computational speedups, and on what nature must store.",
+  "overview": "A pure state of \\(n\\) qubits is specified by \\(2^n\\) complex amplitudes, while \\(n\\) classical bits take \\(n\\) values. Is this exponential description a feature of physical reality (the world tracks that many parameters) or of our representation (a compact calculus for predicting probabilities)? The question bears on psi-ontology, on the source of quantum computational speedups, and on what nature must store.",
   "results": [
    {
-    "text": "Holevo's bound limits the classical information accessible from $n$ qubits to $n$ bits, so the exponential parameter count cannot be read out directly.",
+    "text": "Holevo's bound limits the classical information accessible from \\(n\\) qubits to \\(n\\) bits, so the exponential parameter count cannot be read out directly.",
     "papers": [
      "holevo73"
     ]
@@ -1811,7 +1811,7 @@
     ]
    },
    {
-    "text": "Bernstein and Vazirani show $\\mathsf{BQP}\\subseteq\\mathsf{PSPACE}$, so the exponential state space can be simulated in polynomial space, though apparently not polynomial time.",
+    "text": "Bernstein and Vazirani show \\(\\mathsf{BQP}\\subseteq\\mathsf{PSPACE}\\), so the exponential state space can be simulated in polynomial space, though apparently not polynomial time.",
     "papers": [
      "bv97"
     ]
@@ -1825,20 +1825,20 @@
   ]
  },
  "werner": {
-  "overview": "A two-qubit Werner state $\\rho_p=p\\,|\\psi^-\\rangle\\langle\\psi^-|+(1-p)I/4$ is entangled exactly when $p>1/3$. The question is whether entanglement implies Bell nonlocality: for which $p$ can all measurement statistics on $\\rho_p$ be reproduced by a local hidden-variable model, first for projective measurements and then for general POVMs?",
+  "overview": "A two-qubit Werner state \\(\\rho_p=p\\,|\\psi^-\\rangle\\langle\\psi^-|+(1-p)I/4\\) is entangled exactly when \\(p>1/3\\). The question is whether entanglement implies Bell nonlocality: for which \\(p\\) can all measurement statistics on \\(\\rho_p\\) be reproduced by a local hidden-variable model, first for projective measurements and then for general POVMs?",
   "results": [
    {
-    "text": "Werner constructed a local hidden-variable model for all projective measurements on $d\\otimes d$ Werner states in a range where they are entangled; for two qubits it covers $p\\le 1/2$, so states with $1/3<p\\le 1/2$ are entangled yet local for projective measurements.",
+    "text": "Werner constructed a local hidden-variable model for all projective measurements on \\(d\\otimes d\\) Werner states in a range where they are entangled; for two qubits it covers \\(p\\le 1/2\\), so states with \\(1/3<p\\le 1/2\\) are entangled yet local for projective measurements.",
     "papers": [
      "werner89"
     ]
    },
    {
-    "text": "The two-qubit Werner state violates the CHSH inequality if and only if $p>1/\\sqrt2$, so there is a range where no known Bell inequality is violated and no local model is known either.",
+    "text": "The two-qubit Werner state violates the CHSH inequality if and only if \\(p>1/\\sqrt2\\), so there is a range where no known Bell inequality is violated and no local model is known either.",
     "papers": []
    },
    {
-    "text": "Local models for all POVMs were later constructed for a smaller range (Barrett, $p\\le 5/12$ for two qubits). The exact threshold for projective measurements has been bounded numerically to a narrow interval near $0.69$.",
+    "text": "Local models for all POVMs were later constructed for a smaller range (Barrett, \\(p\\le 5/12\\) for two qubits). The exact threshold for projective measurements has been bounded numerically to a narrow interval near \\(0.69\\).",
     "papers": []
    },
    {
@@ -1848,7 +1848,7 @@
   ]
  },
  "separability-np": {
-  "overview": "Given the density matrix of a bipartite state on $\\mathbb C^{d_A}\\otimes\\mathbb C^{d_B}$, decide whether it lies in the convex hull of product states. The precise problem is a weak membership problem: decide separability up to a stated precision $\\varepsilon$, with complexity measured in the dimensions and $\\log(1/\\varepsilon)$.",
+  "overview": "Given the density matrix of a bipartite state on \\(\\mathbb C^{d_A}\\otimes\\mathbb C^{d_B}\\), decide whether it lies in the convex hull of product states. The precise problem is a weak membership problem: decide separability up to a stated precision \\(\\varepsilon\\), with complexity measured in the dimensions and \\(\\log(1/\\varepsilon)\\).",
   "results": [
    {
     "text": "Gurvits proved that the weak membership problem for separable states is NP-hard when the precision is exponentially small in the dimension.",
@@ -1861,7 +1861,7 @@
     "papers": []
    },
    {
-    "text": "In $2\\otimes2$ and $2\\otimes3$ the problem is easy: the positive-partial-transpose test is necessary and sufficient.",
+    "text": "In \\(2\\otimes2\\) and \\(2\\otimes3\\) the problem is easy: the positive-partial-transpose test is necessary and sufficient.",
     "papers": [
      "peres96",
      "hhh96"
@@ -1874,7 +1874,7 @@
   ]
  },
  "ppt": {
-  "overview": "Let $\\rho^{T_B}$ denote the partial transpose of a bipartite state. If $\\rho$ is separable then $\\rho^{T_B}\\ge0$. The question is when this necessary condition is also sufficient, and how it relates to the general characterisation of separability by positive maps.",
+  "overview": "Let \\(\\rho^{T_B}\\) denote the partial transpose of a bipartite state. If \\(\\rho\\) is separable then \\(\\rho^{T_B}\\ge0\\). The question is when this necessary condition is also sufficient, and how it relates to the general characterisation of separability by positive maps.",
   "results": [
    {
     "text": "Peres observed that every separable state has a positive partial transpose, giving a simple necessary condition for separability.",
@@ -1883,13 +1883,13 @@
     ]
    },
    {
-    "text": "The Horodeckis proved that $\\rho$ is separable if and only if $(\\mathrm{id}\\otimes\\Lambda)(\\rho)\\ge0$ for every positive map $\\Lambda$; since in $2\\otimes2$ and $2\\otimes3$ every positive map is decomposable (Størmer, Woronowicz), PPT is sufficient there.",
+    "text": "The Horodeckis proved that \\(\\rho\\) is separable if and only if \\((\\mathrm{id}\\otimes\\Lambda)(\\rho)\\ge0\\) for every positive map \\(\\Lambda\\); since in \\(2\\otimes2\\) and \\(2\\otimes3\\) every positive map is decomposable (Størmer, Woronowicz), PPT is sufficient there.",
     "papers": [
      "hhh96"
     ]
    },
    {
-    "text": "In $2\\otimes4$ and $3\\otimes3$ there exist entangled states with positive partial transpose (P. Horodecki), so PPT is not sufficient in any larger dimension.",
+    "text": "In \\(2\\otimes4\\) and \\(3\\otimes3\\) there exist entangled states with positive partial transpose (P. Horodecki), so PPT is not sufficient in any larger dimension.",
     "papers": []
    },
    {
@@ -1901,10 +1901,10 @@
   ]
  },
  "bound-entanglement": {
-  "overview": "Entanglement distillation asks whether many copies of a state $\\rho$ can be converted by local operations and classical communication into near-perfect singlets at a positive rate. A state is bound entangled if it is entangled but its distillable entanglement is zero. The question is whether such states exist and what they are useful for.",
+  "overview": "Entanglement distillation asks whether many copies of a state \\(\\rho\\) can be converted by local operations and classical communication into near-perfect singlets at a positive rate. A state is bound entangled if it is entangled but its distillable entanglement is zero. The question is whether such states exist and what they are useful for.",
   "results": [
    {
-    "text": "The Horodeckis showed that entangled states with positive partial transpose cannot be distilled, since PPT is preserved under LOCC and tensor powers; this gives bound entangled states in $3\\otimes3$ and higher.",
+    "text": "The Horodeckis showed that entangled states with positive partial transpose cannot be distilled, since PPT is preserved under LOCC and tensor powers; this gives bound entangled states in \\(3\\otimes3\\) and higher.",
     "papers": [
      "hhh98"
     ]
@@ -1928,7 +1928,7 @@
   ]
  },
  "npt-bound": {
-  "overview": "Every PPT state is undistillable. The converse question is whether every state with a negative partial transpose (NPT) is distillable. It reduces to Werner states: an undistillable NPT state exists if and only if some NPT Werner state in $d\\otimes d$, $d\\ge3$, is undistillable.",
+  "overview": "Every PPT state is undistillable. The converse question is whether every state with a negative partial transpose (NPT) is distillable. It reduces to Werner states: an undistillable NPT state exists if and only if some NPT Werner state in \\(d\\otimes d\\), \\(d\\ge3\\), is undistillable.",
   "results": [
    {
     "text": "The question was raised by the Horodeckis alongside the discovery of PPT bound entanglement.",
@@ -1937,11 +1937,11 @@
     ]
    },
    {
-    "text": "In $2\\otimes N$ every NPT state is distillable, so any NPT bound entanglement must occur in dimensions at least $3\\otimes3$.",
+    "text": "In \\(2\\otimes N\\) every NPT state is distillable, so any NPT bound entanglement must occur in dimensions at least \\(3\\otimes3\\).",
     "papers": []
    },
    {
-    "text": "Candidate NPT Werner states have been proved $n$-copy undistillable for each fixed $n$ in shrinking parameter ranges, but not for all $n$ at once (DiVincenzo and coauthors; Dür and coauthors).",
+    "text": "Candidate NPT Werner states have been proved \\(n\\)-copy undistillable for each fixed \\(n\\) in shrinking parameter ranges, but not for all \\(n\\) at once (DiVincenzo and coauthors; Dür and coauthors).",
     "papers": []
    },
    {
@@ -1951,20 +1951,20 @@
   ]
  },
  "tsirelson-bound": {
-  "overview": "In the CHSH scenario two parties each choose one of two $\\pm1$-valued measurements; with $S=\\langle A_0B_0\\rangle+\\langle A_0B_1\\rangle+\\langle A_1B_0\\rangle-\\langle A_1B_1\\rangle$, local hidden-variable models give $|S|\\le2$ and no-signalling allows up to 4. Tsirelson asked for the maximum over quantum strategies.",
+  "overview": "In the CHSH scenario two parties each choose one of two \\(\\pm1\\)-valued measurements; with \\(S=\\langle A_0B_0\\rangle+\\langle A_0B_1\\rangle+\\langle A_1B_0\\rangle-\\langle A_1B_1\\rangle\\), local hidden-variable models give \\(|S|\\le2\\) and no-signalling allows up to 4. Tsirelson asked for the maximum over quantum strategies.",
   "results": [
    {
-    "text": "Tsirelson proved that quantum correlations satisfy $|S|\\le2\\sqrt2$, attained by a maximally entangled two-qubit state with suitably chosen measurements.",
+    "text": "Tsirelson proved that quantum correlations satisfy \\(|S|\\le2\\sqrt2\\), attained by a maximally entangled two-qubit state with suitably chosen measurements.",
     "papers": [
      "tsir80"
     ]
    },
    {
-    "text": "A short proof uses the operator identity $C^2=4I-[A_0,A_1]\\otimes[B_0,B_1]$ for the CHSH operator $C$, giving $\\|C\\|\\le2\\sqrt2$; the bound holds in both tensor-product and commuting-operator models.",
+    "text": "A short proof uses the operator identity \\(C^2=4I-[A_0,A_1]\\otimes[B_0,B_1]\\) for the CHSH operator \\(C\\), giving \\(\\|C\\|\\le2\\sqrt2\\); the bound holds in both tensor-product and commuting-operator models.",
     "papers": []
    },
    {
-    "text": "Maximal violation self-tests the state and measurements: any strategy achieving $2\\sqrt2$ is equivalent, up to local isometries, to the singlet with anticommuting Pauli observables.",
+    "text": "Maximal violation self-tests the state and measurements: any strategy achieving \\(2\\sqrt2\\) is equivalent, up to local isometries, to the singlet with anticommuting Pauli observables.",
     "papers": []
    },
    {
@@ -1977,10 +1977,10 @@
   ]
  },
  "pr-box": {
-  "overview": "Popescu and Rohrlich asked whether relativistic causality, in the form of no-signalling, explains the Tsirelson bound. The PR box is the bipartite correlation $p(ab|xy)=1/2$ if $a\\oplus b=xy$ and $0$ otherwise, with binary inputs and outputs.",
+  "overview": "Popescu and Rohrlich asked whether relativistic causality, in the form of no-signalling, explains the Tsirelson bound. The PR box is the bipartite correlation \\(p(ab|xy)=1/2\\) if \\(a\\oplus b=xy\\) and \\(0\\) otherwise, with binary inputs and outputs.",
   "results": [
    {
-    "text": "The PR box is no-signalling, yet achieves the algebraic maximum $S=4$ of CHSH, so no-signalling alone does not imply the Tsirelson bound.",
+    "text": "The PR box is no-signalling, yet achieves the algebraic maximum \\(S=4\\) of CHSH, so no-signalling alone does not imply the Tsirelson bound.",
     "papers": [
      "pr94"
     ]
@@ -2008,7 +2008,7 @@
   ]
  },
  "info-causality": {
-  "overview": "Information causality states that if Alice sends Bob $m$ classical bits, then Bob's total information about Alice's $N$ independent bits cannot exceed $m$, whatever no-signalling resources they share. The question is whether this principle explains the quantum bound on correlations.",
+  "overview": "Information causality states that if Alice sends Bob \\(m\\) classical bits, then Bob's total information about Alice's \\(N\\) independent bits cannot exceed \\(m\\), whatever no-signalling resources they share. The question is whether this principle explains the quantum bound on correlations.",
   "results": [
    {
     "text": "Quantum and classical correlations satisfy information causality, while any no-signalling correlations exceeding the Tsirelson bound on the isotropic CHSH slice violate it; in particular PR boxes violate it maximally.",
@@ -2044,7 +2044,7 @@
     ]
    },
    {
-    "text": "Since this level already gives the Tsirelson bound $2\\sqrt2$ for CHSH, macroscopic locality excludes PR boxes and recovers the Tsirelson bound for CHSH.",
+    "text": "Since this level already gives the Tsirelson bound \\(2\\sqrt2\\) for CHSH, macroscopic locality excludes PR boxes and recovers the Tsirelson bound for CHSH.",
     "papers": [
      "nw10"
     ]
@@ -2058,7 +2058,7 @@
   ]
  },
  "comm-complexity": {
-  "overview": "In communication complexity two parties holding inputs $x$ and $y$ must compute $f(x,y)$ with as little communication as possible. Non-trivial communication complexity is the requirement that some functions need more than a constant number of bits, even with shared non-local resources. The question is which correlations violate this requirement.",
+  "overview": "In communication complexity two parties holding inputs \\(x\\) and \\(y\\) must compute \\(f(x,y)\\) with as little communication as possible. Non-trivial communication complexity is the requirement that some functions need more than a constant number of bits, even with shared non-local resources. The question is which correlations violate this requirement.",
   "results": [
    {
     "text": "Van Dam showed that with shared PR boxes every Boolean function can be computed with one bit of communication, making communication complexity trivial.",
@@ -2067,7 +2067,7 @@
     ]
    },
    {
-    "text": "Brassard and coauthors extended this to noisy PR boxes: correlations winning CHSH with probability above $(3+\\sqrt6)/6\\approx0.908$ make communication complexity probabilistically trivial; the quantum maximum is $\\cos^2(\\pi/8)\\approx0.854$, so a gap remains.",
+    "text": "Brassard and coauthors extended this to noisy PR boxes: correlations winning CHSH with probability above \\((3+\\sqrt6)/6\\approx0.908\\) make communication complexity probabilistically trivial; the quantum maximum is \\(\\cos^2(\\pi/8)\\approx0.854\\), so a gap remains.",
     "papers": []
    },
    {
@@ -2104,7 +2104,7 @@
   ]
  },
  "why-tsirelson": {
-  "overview": "Quantum correlations form a convex set strictly between the local polytope and the no-signalling polytope. Is there a physical or information-theoretic principle that yields exactly this set, and in particular explains why CHSH stops at $2\\sqrt2$ rather than 4?",
+  "overview": "Quantum correlations form a convex set strictly between the local polytope and the no-signalling polytope. Is there a physical or information-theoretic principle that yields exactly this set, and in particular explains why CHSH stops at \\(2\\sqrt2\\) rather than 4?",
   "results": [
    {
     "text": "Individual principles such as information causality, macroscopic locality and non-trivial communication complexity each exclude PR boxes and parts of the super-quantum region.",
@@ -2137,10 +2137,10 @@
   ]
  },
  "pure-entanglement": {
-  "overview": "For pure bipartite states, how many maximally entangled pairs can be extracted from $n$ copies of $|\\psi\\rangle_{AB}$ by LOCC (concentration), and how many are needed to create them (dilution), as $n\\to\\infty$? The question is whether a single number governs both.",
+  "overview": "For pure bipartite states, how many maximally entangled pairs can be extracted from \\(n\\) copies of \\(|\\psi\\rangle_{AB}\\) by LOCC (concentration), and how many are needed to create them (dilution), as \\(n\\to\\infty\\)? The question is whether a single number governs both.",
   "results": [
    {
-    "text": "Bennett, Bernstein, Popescu and Schumacher showed that concentration and dilution both proceed at the rate given by the entanglement entropy $S(\\rho_A)$, so pure-state entanglement is asymptotically reversible.",
+    "text": "Bennett, Bernstein, Popescu and Schumacher showed that concentration and dilution both proceed at the rate given by the entanglement entropy \\(S(\\rho_A)\\), so pure-state entanglement is asymptotically reversible.",
     "papers": [
      "bbps96"
     ]
@@ -2150,7 +2150,7 @@
     "papers": []
    },
    {
-    "text": "For single copies, Nielsen showed that LOCC conversion of $|\\psi\\rangle$ into $|\\phi\\rangle$ is possible exactly when the Schmidt coefficients of $|\\psi\\rangle$ are majorized by those of $|\\phi\\rangle$; this order is partial and catalysis can change it.",
+    "text": "For single copies, Nielsen showed that LOCC conversion of \\(|\\psi\\rangle\\) into \\(|\\phi\\rangle\\) is possible exactly when the Schmidt coefficients of \\(|\\psi\\rangle\\) are majorized by those of \\(|\\phi\\rangle\\); this order is partial and catalysis can change it.",
     "papers": []
    },
    {
@@ -2162,10 +2162,10 @@
   ]
  },
  "irreversibility": {
-  "overview": "For mixed bipartite states define the entanglement cost $E_C$, the rate of singlets needed to create the state by LOCC, and the distillable entanglement $E_D$, the rate of singlets extractable from it. The question is whether $E_C=E_D$ in general, as for pure states, or whether entanglement manipulation is irreversible.",
+  "overview": "For mixed bipartite states define the entanglement cost \\(E_C\\), the rate of singlets needed to create the state by LOCC, and the distillable entanglement \\(E_D\\), the rate of singlets extractable from it. The question is whether \\(E_C=E_D\\) in general, as for pure states, or whether entanglement manipulation is irreversible.",
   "results": [
    {
-    "text": "Vidal and Cirac showed that some states, including bound entangled ones, have $E_D=0$ but $E_C>0$, so mixed-state entanglement manipulation under LOCC is irreversible.",
+    "text": "Vidal and Cirac showed that some states, including bound entangled ones, have \\(E_D=0\\) but \\(E_C>0\\), so mixed-state entanglement manipulation under LOCC is irreversible.",
     "papers": [
      "vc01"
     ]
@@ -2187,16 +2187,16 @@
   ]
  },
  "stone": {
-  "overview": "Given a family $U(t)$, $t\\in\\mathbb{R}$, of unitaries on a Hilbert space with $U(s+t)=U(s)U(t)$ and $U(0)=I$, when does it have a generator, and what kind of operator is it? Stone's theorem answers this under strong continuity, i.e. $t\\mapsto U(t)\\psi$ continuous for every vector $\\psi$, and identifies the generator as a possibly unbounded self-adjoint operator defined on a dense domain.",
+  "overview": "Given a family \\(U(t)\\), \\(t\\in\\mathbb{R}\\), of unitaries on a Hilbert space with \\(U(s+t)=U(s)U(t)\\) and \\(U(0)=I\\), when does it have a generator, and what kind of operator is it? Stone's theorem answers this under strong continuity, i.e. \\(t\\mapsto U(t)\\psi\\) continuous for every vector \\(\\psi\\), and identifies the generator as a possibly unbounded self-adjoint operator defined on a dense domain.",
   "results": [
    {
-    "text": "Every strongly continuous one-parameter unitary group has the form $U(t)=e^{-itH}$ for a unique self-adjoint $H$, and conversely every self-adjoint $H$ generates such a group via the spectral theorem. The domain of $H$ is exactly the set of vectors on which $U(t)\\psi$ is differentiable at $t=0$.",
+    "text": "Every strongly continuous one-parameter unitary group has the form \\(U(t)=e^{-itH}\\) for a unique self-adjoint \\(H\\), and conversely every self-adjoint \\(H\\) generates such a group via the spectral theorem. The domain of \\(H\\) is exactly the set of vectors on which \\(U(t)\\psi\\) is differentiable at \\(t=0\\).",
     "papers": [
      "stone32"
     ]
    },
    {
-    "text": "On a separable Hilbert space, weak measurability of $t\\mapsto U(t)$ already implies strong continuity (von Neumann), so the continuity assumption can be weakened to a measurability assumption but not dropped entirely.",
+    "text": "On a separable Hilbert space, weak measurability of \\(t\\mapsto U(t)\\) already implies strong continuity (von Neumann), so the continuity assumption can be weakened to a measurability assumption but not dropped entirely.",
     "papers": []
    },
    {
@@ -2204,13 +2204,13 @@
     "papers": []
    },
    {
-    "text": "The theorem is the $\\mathbb{R}$ case of a general correspondence: strongly continuous unitary representations of a Lie group are determined by self-adjoint representatives of its Lie algebra on a common dense domain, which is why conserved quantities appear as self-adjoint generators of symmetries.",
+    "text": "The theorem is the \\(\\mathbb{R}\\) case of a general correspondence: strongly continuous unitary representations of a Lie group are determined by self-adjoint representatives of its Lie algebra on a common dense domain, which is why conserved quantities appear as self-adjoint generators of symmetries.",
     "papers": []
    }
   ]
  },
  "unitarity": {
-  "overview": "Why should the evolution of a closed quantum system be unitary? The standard argument takes symmetries to be bijections of pure states (rays) that preserve transition probabilities $|\\langle\\phi|\\psi\\rangle|^2$, invokes Wigner's theorem to represent each by a unitary or antiunitary operator, and then uses continuity and the group structure of time translations to exclude the antiunitary case and fix phases.",
+  "overview": "Why should the evolution of a closed quantum system be unitary? The standard argument takes symmetries to be bijections of pure states (rays) that preserve transition probabilities \\(|\\langle\\phi|\\psi\\rangle|^2\\), invokes Wigner's theorem to represent each by a unitary or antiunitary operator, and then uses continuity and the group structure of time translations to exclude the antiunitary case and fix phases.",
   "results": [
    {
     "text": "Wigner's theorem: every bijection of the rays of a complex Hilbert space preserving transition probabilities is induced by an operator that is either unitary or antiunitary, unique up to a phase. Bargmann gave a rigorous proof and clarified the phase choices.",
@@ -2220,7 +2220,7 @@
     ]
    },
    {
-    "text": "For a one-parameter group, $U(t)=U(t/2)^2$ and the square of an antiunitary operator is unitary, so every element is unitary. Continuous projective representations of $\\mathbb{R}$ lift to genuine unitary representations, so the phase ambiguity can be removed and Stone's theorem then supplies a self-adjoint Hamiltonian.",
+    "text": "For a one-parameter group, \\(U(t)=U(t/2)^2\\) and the square of an antiunitary operator is unitary, so every element is unitary. Continuous projective representations of \\(\\mathbb{R}\\) lift to genuine unitary representations, so the phase ambiguity can be removed and Stone's theorem then supplies a self-adjoint Hamiltonian.",
     "papers": [
      "barg64",
      "stone32"
@@ -2243,21 +2243,21 @@
   ]
  },
  "continuous-time": {
-  "overview": "Quantum dynamics is usually parametrised by a real time $t$, with continuity built into Stone's theorem. The question is whether this continuum is a physical feature, a convenient idealisation, or an external classical clock that quantum theory never actually describes, and what changes if time is discrete or itself quantum.",
+  "overview": "Quantum dynamics is usually parametrised by a real time \\(t\\), with continuity built into Stone's theorem. The question is whether this continuum is a physical feature, a convenient idealisation, or an external classical clock that quantum theory never actually describes, and what changes if time is discrete or itself quantum.",
   "results": [
    {
-    "text": "Any single unitary $U$ has a logarithm, so $U=e^{-iH}$ for some self-adjoint $H$; discrete-time unitary dynamics $U^n$ can always be embedded in some continuous one-parameter group, though the interpolating Hamiltonian need not be local or physically natural.",
+    "text": "Any single unitary \\(U\\) has a logarithm, so \\(U=e^{-iH}\\) for some self-adjoint \\(H\\); discrete-time unitary dynamics \\(U^n\\) can always be embedded in some continuous one-parameter group, though the interpolating Hamiltonian need not be local or physically natural.",
     "papers": []
    },
    {
-    "text": "For discrete time steps Wigner's argument no longer excludes antiunitary evolution, since an integer-indexed group can be generated by an antiunitary step; it is continuity, via $U(t)=U(t/2)^2$, that forces unitarity.",
+    "text": "For discrete time steps Wigner's argument no longer excludes antiunitary evolution, since an integer-indexed group can be generated by an antiunitary step; it is continuity, via \\(U(t)=U(t/2)^2\\), that forces unitarity.",
     "papers": [
      "wig31",
      "barg64"
     ]
    },
    {
-    "text": "By contrast with unitaries, not every quantum channel lies on a continuous Markovian semigroup: there are channels that cannot be written as $e^{\\mathcal{L}}$ for any Lindblad generator $\\mathcal{L}$, so continuous-time Markovian dynamics is a genuine restriction on discrete-time open dynamics.",
+    "text": "By contrast with unitaries, not every quantum channel lies on a continuous Markovian semigroup: there are channels that cannot be written as \\(e^{\\mathcal{L}}\\) for any Lindblad generator \\(\\mathcal{L}\\), so continuous-time Markovian dynamics is a genuine restriction on discrete-time open dynamics.",
     "papers": [
      "lind76"
     ]
@@ -2277,16 +2277,16 @@
   ]
  },
  "stinespring": {
-  "overview": "Given a completely positive map $\\Phi$ from a C*-algebra into the bounded operators on a Hilbert space, can it be written as a *-representation followed by compression by an operator? In quantum information this becomes: is every quantum channel a unitary interaction with an environment prepared in a fixed state, followed by discarding the environment?",
+  "overview": "Given a completely positive map \\(\\Phi\\) from a \\(C^*\\)-algebra into the bounded operators on a Hilbert space, can it be written as a *-representation followed by compression by an operator? In quantum information this becomes: is every quantum channel a unitary interaction with an environment prepared in a fixed state, followed by discarding the environment?",
   "results": [
    {
-    "text": "Stinespring's theorem: a map $\\Phi:A\\to B(H)$ on a unital C*-algebra is completely positive if and only if $\\Phi(a)=V^*\\pi(a)V$ for some representation $\\pi$ of $A$ on a Hilbert space $K$ and bounded $V:H\\to K$. For unital $\\Phi$, $V$ is an isometry.",
+    "text": "Stinespring's theorem: a map \\(\\Phi:A\\to B(H)\\) on a unital \\(C^*\\)-algebra is completely positive if and only if \\(\\Phi(a)=V^*\\pi(a)V\\) for some representation \\(\\pi\\) of \\(A\\) on a Hilbert space \\(K\\) and bounded \\(V:H\\to K\\). For unital \\(\\Phi\\), \\(V\\) is an isometry.",
     "papers": [
      "stine55"
     ]
    },
    {
-    "text": "In finite dimensions, a channel from $d_A$- to $d_B$-dimensional systems has an isometric dilation $V:\\mathbb{C}^{d_A}\\to\\mathbb{C}^{d_B}\\otimes\\mathbb{C}^{r}$ with $\\rho\\mapsto\\operatorname{tr}_E(V\\rho V^*)$, where the minimal environment dimension $r$ equals the Kraus rank, which is at most $d_Ad_B$.",
+    "text": "In finite dimensions, a channel from \\(d_A\\)- to \\(d_B\\)-dimensional systems has an isometric dilation \\(V:\\mathbb{C}^{d_A}\\to\\mathbb{C}^{d_B}\\otimes\\mathbb{C}^{r}\\) with \\(\\rho\\mapsto\\operatorname{tr}_E(V\\rho V^*)\\), where the minimal environment dimension \\(r\\) equals the Kraus rank, which is at most \\(d_Ad_B\\).",
     "papers": [
      "stine55",
      "choi75"
@@ -2305,10 +2305,10 @@
   ]
  },
  "choi": {
-  "overview": "How can one decide whether a linear map $\\Phi:M_n\\to M_m$ is completely positive, i.e. $\\mathrm{id}_k\\otimes\\Phi$ is positive for every $k$? Choi's theorem reduces this infinite family of conditions to the positivity of one matrix, $C_\\Phi=\\sum_{ij}E_{ij}\\otimes\\Phi(E_{ij})$, where $E_{ij}$ are the matrix units.",
+  "overview": "How can one decide whether a linear map \\(\\Phi:M_n\\to M_m\\) is completely positive, i.e. \\(\\mathrm{id}_k\\otimes\\Phi\\) is positive for every \\(k\\)? Choi's theorem reduces this infinite family of conditions to the positivity of one matrix, \\(C_\\Phi=\\sum_{ij}E_{ij}\\otimes\\Phi(E_{ij})\\), where \\(E_{ij}\\) are the matrix units.",
   "results": [
    {
-    "text": "$\\Phi$ is completely positive if and only if $C_\\Phi\\ge0$, which is equivalent to $\\mathrm{id}_n\\otimes\\Phi$ being positive; checking ancilla dimension $k=n$ suffices. Diagonalising $C_\\Phi$ gives a Kraus decomposition $\\Phi(X)=\\sum_i K_iXK_i^*$ with at most $nm$ operators.",
+    "text": "\\(\\Phi\\) is completely positive if and only if \\(C_\\Phi\\ge0\\), which is equivalent to \\(\\mathrm{id}_n\\otimes\\Phi\\) being positive; checking ancilla dimension \\(k=n\\) suffices. Diagonalising \\(C_\\Phi\\) gives a Kraus decomposition \\(\\Phi(X)=\\sum_i K_iXK_i^*\\) with at most \\(nm\\) operators.",
     "papers": [
      "choi75"
     ]
@@ -2321,14 +2321,14 @@
     ]
    },
    {
-    "text": "A state on $\\mathbb{C}^n\\otimes\\mathbb{C}^m$ is separable if and only if it stays positive under $\\mathrm{id}\\otimes\\Phi$ for every positive map $\\Phi$, so the full structure of positive but not completely positive maps is equivalent to the separability problem, which is NP-hard in general.",
+    "text": "A state on \\(\\mathbb{C}^n\\otimes\\mathbb{C}^m\\) is separable if and only if it stays positive under \\(\\mathrm{id}\\otimes\\Phi\\) for every positive map \\(\\Phi\\), so the full structure of positive but not completely positive maps is equivalent to the separability problem, which is NP-hard in general.",
     "papers": [
      "hhh96",
      "gurvits03"
     ]
    },
    {
-    "text": "The correspondence $\\Phi\\mapsto C_\\Phi$ is a linear bijection between maps and bipartite operators; trace preservation corresponds to $\\operatorname{tr}_2C_\\Phi=I$, so channels correspond to positive operators with a fixed partial trace.",
+    "text": "The correspondence \\(\\Phi\\mapsto C_\\Phi\\) is a linear bijection between maps and bipartite operators; trace preservation corresponds to \\(\\operatorname{tr}_2C_\\Phi=I\\), so channels correspond to positive operators with a fixed partial trace.",
     "papers": [
      "choi75"
     ]
@@ -2336,7 +2336,7 @@
   ]
  },
  "cp-correlations": {
-  "overview": "The derivation of completely positive reduced dynamics assumes a product initial state $\\rho_S\\otimes\\omega_E$ with a fixed environment state. If system and environment are initially correlated, is the map $\\rho_S(0)\\mapsto\\rho_S(t)$ even well defined, linear and completely positive, and on what set of initial states?",
+  "overview": "The derivation of completely positive reduced dynamics assumes a product initial state \\(\\rho_S\\otimes\\omega_E\\) with a fixed environment state. If system and environment are initially correlated, is the map \\(\\rho_S(0)\\mapsto\\rho_S(t)\\) even well defined, linear and completely positive, and on what set of initial states?",
   "results": [
    {
     "text": "Pechukas showed that if one demands a reduced dynamical map that is linear, defined on all system states, and consistent with a fixed assignment of joint initial states, then for a qubit complete positivity essentially forces product initial states; allowing correlations requires giving up either positivity on all states or the domain of definition.",
@@ -2361,16 +2361,16 @@
   ]
  },
  "gksl": {
-  "overview": "Which generators $\\mathcal{L}$ produce a quantum dynamical semigroup $e^{t\\mathcal{L}}$, $t\\ge0$, of completely positive trace-preserving maps? The answer gives the Markovian master equation, with Markovianity encoded in the semigroup property $\\Lambda_{t+s}=\\Lambda_t\\Lambda_s$.",
+  "overview": "Which generators \\(\\mathcal{L}\\) produce a quantum dynamical semigroup \\(e^{t\\mathcal{L}}\\), \\(t\\ge0\\), of completely positive trace-preserving maps? The answer gives the Markovian master equation, with Markovianity encoded in the semigroup property \\(\\Lambda_{t+s}=\\Lambda_t\\Lambda_s\\).",
   "results": [
    {
-    "text": "Lindblad proved that a norm-continuous semigroup of completely positive maps on $B(H)$ has generator of the form $\\mathcal{L}(\\rho)=-i[H,\\rho]+\\sum_k\\big(L_k\\rho L_k^*-\\tfrac12\\{L_k^*L_k,\\rho\\}\\big)$ with bounded $H$ and $L_k$. Gorini, Kossakowski and Sudarshan obtained the same form independently for finite dimensions.",
+    "text": "Lindblad proved that a norm-continuous semigroup of completely positive maps on \\(B(H)\\) has generator of the form \\(\\mathcal{L}(\\rho)=-i[H,\\rho]+\\sum_k\\big(L_k\\rho L_k^*-\\tfrac12\\{L_k^*L_k,\\rho\\}\\big)\\) with bounded \\(H\\) and \\(L_k\\). Gorini, Kossakowski and Sudarshan obtained the same form independently for finite dimensions.",
     "papers": [
      "lind76"
     ]
    },
    {
-    "text": "The decomposition into $H$ and $L_k$ is not unique: unitary mixing of the $L_k$ and shifting the $L_k$ by multiples of the identity with a compensating change in $H$ leave $\\mathcal{L}$ invariant.",
+    "text": "The decomposition into \\(H\\) and \\(L_k\\) is not unique: unitary mixing of the \\(L_k\\) and shifting the \\(L_k\\) by multiples of the identity with a compensating change in \\(H\\) leave \\(\\mathcal{L}\\) invariant.",
     "papers": [
      "lind76"
     ]
@@ -2386,7 +2386,7 @@
   ]
  },
  "non-markov": {
-  "overview": "Classically, a process is Markovian if future statistics depend only on the present state. For quantum open systems with family of maps $\\Lambda_t$, there is no unique analogue: one can ask for divisibility ($\\Lambda_t=V_{t,s}\\Lambda_s$ with $V_{t,s}$ completely positive), for monotone loss of distinguishability, or for conditions on multi-time statistics under interventions.",
+  "overview": "Classically, a process is Markovian if future statistics depend only on the present state. For quantum open systems with family of maps \\(\\Lambda_t\\), there is no unique analogue: one can ask for divisibility (\\(\\Lambda_t=V_{t,s}\\Lambda_s\\) with \\(V_{t,s}\\) completely positive), for monotone loss of distinguishability, or for conditions on multi-time statistics under interventions.",
   "results": [
    {
     "text": "Breuer, Laine and Piilo define non-Markovianity as any temporary increase in the trace distance between two evolving states, interpreted as information flowing back from the environment.",
@@ -2409,7 +2409,7 @@
     ]
    },
    {
-    "text": "Both criteria refer only to two-time data $\\Lambda_t$, while the classical definition concerns joint multi-time statistics. Definitions based on multi-time processes with interventions have been proposed to close this gap, but there is no consensus single definition.",
+    "text": "Both criteria refer only to two-time data \\(\\Lambda_t\\), while the classical definition concerns joint multi-time statistics. Definitions based on multi-time processes with interventions have been proposed to close this gap, but there is no consensus single definition.",
     "papers": []
    }
   ]
@@ -2418,7 +2418,7 @@
   "overview": "Every mixed state has a purification and every channel a Stinespring dilation, so any open-system description can be embedded in a pure state evolving unitarily on a larger space. The 'Church of the Larger Hilbert Space' asserts that this is how the world actually is; the question is whether that claim has physical content beyond the mathematical existence of the embedding.",
   "results": [
    {
-    "text": "Every density operator $\\rho$ on $H$ has a purification $|\\psi\\rangle\\in H\\otimes K$ with $\\dim K\\ge\\operatorname{rank}\\rho$, and purifications are unique up to an isometry on $K$. Different ensembles realising $\\rho$ correspond to different measurements on the purifying system.",
+    "text": "Every density operator \\(\\rho\\) on \\(H\\) has a purification \\(|\\psi\\rangle\\in H\\otimes K\\) with \\(\\dim K\\ge\\operatorname{rank}\\rho\\), and purifications are unique up to an isometry on \\(K\\). Different ensembles realising \\(\\rho\\) correspond to different measurements on the purifying system.",
     "papers": [
      "hjw93"
     ]
@@ -2446,16 +2446,16 @@
   ]
  },
  "time-operator": {
-  "overview": "Position and momentum are conjugate self-adjoint operators; is there an analogous self-adjoint time operator $T$ with $[T,H]=i$, or at least $e^{-iHs}Te^{iHs}=T+s$, when the Hamiltonian $H$ is bounded below? Pauli's objection says no; the question is what precise statement is ruled out and what is left.",
+  "overview": "Position and momentum are conjugate self-adjoint operators; is there an analogous self-adjoint time operator \\(T\\) with \\([T,H]=i\\), or at least \\(e^{-iHs}Te^{iHs}=T+s\\), when the Hamiltonian \\(H\\) is bounded below? Pauli's objection says no; the question is what precise statement is ruled out and what is left.",
   "results": [
    {
-    "text": "Pauli's argument: if $T$ were self-adjoint and conjugate to $H$, then $e^{i\\epsilon T}$ would shift the spectrum of $H$ by $\\epsilon$ for every real $\\epsilon$, so the spectrum would be all of $\\mathbb{R}$, contradicting a ground state. The original argument ignores domain issues.",
+    "text": "Pauli's argument: if \\(T\\) were self-adjoint and conjugate to \\(H\\), then \\(e^{i\\epsilon T}\\) would shift the spectrum of \\(H\\) by \\(\\epsilon\\) for every real \\(\\epsilon\\), so the spectrum would be all of \\(\\mathbb{R}\\), contradicting a ground state. The original argument ignores domain issues.",
     "papers": [
      "pauli33"
     ]
    },
    {
-    "text": "A rigorous version uses the Weyl form of the commutation relations: by the Stone–von Neumann uniqueness theorem, any pair satisfying them is unitarily equivalent to copies of the Schrödinger pair, in which both operators have spectrum $\\mathbb{R}$; so no semibounded $H$ admits a Weyl-conjugate self-adjoint $T$.",
+    "text": "A rigorous version uses the Weyl form of the commutation relations: by the Stone–von Neumann uniqueness theorem, any pair satisfying them is unitarily equivalent to copies of the Schrödinger pair, in which both operators have spectrum \\(\\mathbb{R}\\); so no semibounded \\(H\\) admits a Weyl-conjugate self-adjoint \\(T\\).",
     "papers": [
      "vn31",
      "stone32"
@@ -2499,20 +2499,20 @@
   ]
  },
  "no-cloning": {
-  "overview": "Is there a physical process that takes an unknown pure state $|\\psi\\rangle$ and a blank state to $|\\psi\\rangle|\\psi\\rangle$ for all $|\\psi\\rangle$ in a set? The theorem says no for any set containing two distinct non-orthogonal states, under the assumption that the process is linear (or unitary on a larger space).",
+  "overview": "Is there a physical process that takes an unknown pure state \\(|\\psi\\rangle\\) and a blank state to \\(|\\psi\\rangle|\\psi\\rangle\\) for all \\(|\\psi\\rangle\\) in a set? The theorem says no for any set containing two distinct non-orthogonal states, under the assumption that the process is linear (or unitary on a larger space).",
   "results": [
    {
-    "text": "No linear map sends $|\\psi\\rangle|0\\rangle$ to $|\\psi\\rangle|\\psi\\rangle$ for all $|\\psi\\rangle$, because linearity applied to a superposition yields an entangled state rather than a product of copies.",
+    "text": "No linear map sends \\(|\\psi\\rangle|0\\rangle\\) to \\(|\\psi\\rangle|\\psi\\rangle\\) for all \\(|\\psi\\rangle\\), because linearity applied to a superposition yields an entangled state rather than a product of copies.",
     "papers": [
      "wz82"
     ]
    },
    {
-    "text": "Unitarity gives a sharper version: if $U|\\psi\\rangle|0\\rangle=|\\psi\\rangle|\\psi\\rangle$ and $U|\\phi\\rangle|0\\rangle=|\\phi\\rangle|\\phi\\rangle$, then $\\langle\\psi|\\phi\\rangle=\\langle\\psi|\\phi\\rangle^2$, so two states can be cloned together only if they are identical or orthogonal.",
+    "text": "Unitarity gives a sharper version: if \\(U|\\psi\\rangle|0\\rangle=|\\psi\\rangle|\\psi\\rangle\\) and \\(U|\\phi\\rangle|0\\rangle=|\\phi\\rangle|\\phi\\rangle\\), then \\(\\langle\\psi|\\phi\\rangle=\\langle\\psi|\\phi\\rangle^2\\), so two states can be cloned together only if they are identical or orthogonal.",
     "papers": []
    },
    {
-    "text": "Approximate cloning is possible: the optimal universal symmetric $1\\to2$ qubit cloner achieves single-copy fidelity $5/6$.",
+    "text": "Approximate cloning is possible: the optimal universal symmetric \\(1\\to2\\) qubit cloner achieves single-copy fidelity \\(5/6\\).",
     "papers": []
    },
    {
@@ -2525,10 +2525,10 @@
   ]
  },
  "no-broadcasting": {
-  "overview": "Broadcasting generalises cloning to mixed states: a map $\\rho\\mapsto\\sigma_{AB}$ broadcasts $\\rho$ if both marginals of $\\sigma_{AB}$ equal $\\rho$, without requiring a product state. The question is which sets of mixed states admit a single channel that broadcasts each of them.",
+  "overview": "Broadcasting generalises cloning to mixed states: a map \\(\\rho\\mapsto\\sigma_{AB}\\) broadcasts \\(\\rho\\) if both marginals of \\(\\sigma_{AB}\\) equal \\(\\rho\\), without requiring a product state. The question is which sets of mixed states admit a single channel that broadcasts each of them.",
   "results": [
    {
-    "text": "Two density operators $\\rho_0,\\rho_1$ can be broadcast by a single channel if and only if they commute.",
+    "text": "Two density operators \\(\\rho_0,\\rho_1\\) can be broadcast by a single channel if and only if they commute.",
     "papers": [
      "bcfjs96"
     ]
@@ -2553,10 +2553,10 @@
   ]
  },
  "no-deleting": {
-  "overview": "Given two copies of an unknown state $|\\psi\\rangle|\\psi\\rangle$ and an ancilla $|A\\rangle$, is there a unitary that outputs $|\\psi\\rangle|0\\rangle|A_\\psi\\rangle$ for all $|\\psi\\rangle$, i.e. deletes one copy against the other? Pati and Braunstein show this is impossible in the sense that the information cannot be destroyed, only moved.",
+  "overview": "Given two copies of an unknown state \\(|\\psi\\rangle|\\psi\\rangle\\) and an ancilla \\(|A\\rangle\\), is there a unitary that outputs \\(|\\psi\\rangle|0\\rangle|A_\\psi\\rangle\\) for all \\(|\\psi\\rangle\\), i.e. deletes one copy against the other? Pati and Braunstein show this is impossible in the sense that the information cannot be destroyed, only moved.",
   "results": [
    {
-    "text": "For any unitary that achieves $|\\psi\\rangle|\\psi\\rangle|A\\rangle\\mapsto|\\psi\\rangle|0\\rangle|A_\\psi\\rangle$ for all $|\\psi\\rangle$, the ancilla state $|A_\\psi\\rangle$ must contain $|\\psi\\rangle$ up to a fixed isometry, so the second copy is swapped into the ancilla rather than deleted.",
+    "text": "For any unitary that achieves \\(|\\psi\\rangle|\\psi\\rangle|A\\rangle\\mapsto|\\psi\\rangle|0\\rangle|A_\\psi\\rangle\\) for all \\(|\\psi\\rangle\\), the ancilla state \\(|A_\\psi\\rangle\\) must contain \\(|\\psi\\rangle\\) up to a fixed isometry, so the second copy is swapped into the ancilla rather than deleted.",
     "papers": [
      "pb00"
     ]
@@ -2569,7 +2569,7 @@
     ]
    },
    {
-    "text": "No-deleting does not conflict with Landauer erasure: a single system can be reset to $|0\\rangle$ by an irreversible channel that dumps its state into an environment, at a thermodynamic cost.",
+    "text": "No-deleting does not conflict with Landauer erasure: a single system can be reset to \\(|0\\rangle\\) by an irreversible channel that dumps its state into an environment, at a thermodynamic cost.",
     "papers": [
      "land61"
     ]
@@ -2577,16 +2577,16 @@
   ]
  },
  "holevo": {
-  "overview": "Alice encodes a classical message $x$ with probability $p_x$ into a quantum state $\\rho_x$; Bob performs any measurement. How much classical information, measured by mutual information $I(X:Y)$, can he extract? The Holevo bound limits this accessible information by $\\chi=S(\\sum_xp_x\\rho_x)-\\sum_xp_xS(\\rho_x)$.",
+  "overview": "Alice encodes a classical message \\(x\\) with probability \\(p_x\\) into a quantum state \\(\\rho_x\\); Bob performs any measurement. How much classical information, measured by mutual information \\(I(X:Y)\\), can he extract? The Holevo bound limits this accessible information by \\(\\chi=S(\\sum_xp_x\\rho_x)-\\sum_xp_xS(\\rho_x)\\).",
   "results": [
    {
-    "text": "For any ensemble and any measurement, $I(X:Y)\\le\\chi$. Since $\\chi\\le\\log_2 d$, $n$ qubits sent without prior entanglement carry at most $n$ bits of accessible information.",
+    "text": "For any ensemble and any measurement, \\(I(X:Y)\\le\\chi\\). Since \\(\\chi\\le\\log_2 d\\), \\(n\\) qubits sent without prior entanglement carry at most \\(n\\) bits of accessible information.",
     "papers": [
      "holevo73"
     ]
    },
    {
-    "text": "The bound is generally not attained by any single-copy measurement for non-commuting $\\rho_x$, so accessible information can be strictly less than $\\chi$; but with block coding over many uses, $\\chi$ is achievable as a rate (Holevo, Schumacher and Westmoreland).",
+    "text": "The bound is generally not attained by any single-copy measurement for non-commuting \\(\\rho_x\\), so accessible information can be strictly less than \\(\\chi\\); but with block coding over many uses, \\(\\chi\\) is achievable as a rate (Holevo, Schumacher and Westmoreland).",
     "papers": [
      "holevo73",
      "schu95"
@@ -2605,31 +2605,31 @@
   ]
  },
  "schumacher": {
-  "overview": "A source emits states $\\rho_x$ with probability $p_x$ independently and identically. At what rate, in qubits per symbol, can sequences of $n$ outputs be encoded and decoded with average fidelity tending to one as $n\\to\\infty$? Schumacher's theorem identifies this optimal rate with the von Neumann entropy $S(\\rho)$ of the average state $\\rho=\\sum_xp_x\\rho_x$ for pure-state ensembles.",
+  "overview": "A source emits states \\(\\rho_x\\) with probability \\(p_x\\) independently and identically. At what rate, in qubits per symbol, can sequences of \\(n\\) outputs be encoded and decoded with average fidelity tending to one as \\(n\\to\\infty\\)? Schumacher's theorem identifies this optimal rate with the von Neumann entropy \\(S(\\rho)\\) of the average state \\(\\rho=\\sum_xp_x\\rho_x\\) for pure-state ensembles.",
   "results": [
    {
-    "text": "For an i.i.d. source of pure states with average state $\\rho$, compression at any rate $R>S(\\rho)$ is achievable via the typical subspace, and any rate $R<S(\\rho)$ leads to fidelity bounded away from one.",
+    "text": "For an i.i.d. source of pure states with average state \\(\\rho\\), compression at any rate \\(R>S(\\rho)\\) is achievable via the typical subspace, and any rate \\(R<S(\\rho)\\) leads to fidelity bounded away from one.",
     "papers": [
      "schu95"
     ]
    },
    {
-    "text": "The result is asymptotic. For a single use, or finitely many, the optimal compression length is governed by smooth min- and max-entropies, which converge to $S(\\rho)$ per copy only in the i.i.d. limit.",
+    "text": "The result is asymptotic. For a single use, or finitely many, the optimal compression length is governed by smooth min- and max-entropies, which converge to \\(S(\\rho)\\) per copy only in the i.i.d. limit.",
     "papers": [
      "renner05"
     ]
    },
    {
-    "text": "For mixed-state ensembles the optimal rate can be strictly smaller than $S(\\rho)$ and depends on whether the encoder knows the classical label (visible coding) or only the state (blind coding).",
+    "text": "For mixed-state ensembles the optimal rate can be strictly smaller than \\(S(\\rho)\\) and depends on whether the encoder knows the classical label (visible coding) or only the state (blind coding).",
     "papers": []
    }
   ]
  },
  "ssa": {
-  "overview": "For any tripartite state $\\rho_{ABC}$, is $S(ABC)+S(B)\\le S(AB)+S(BC)$, where $S$ is the von Neumann entropy? Classically this follows from non-negativity of conditional mutual information; quantumly conditional states do not exist in the same sense, and the proof needs operator convexity.",
+  "overview": "For any tripartite state \\(\\rho_{ABC}\\), is \\(S(ABC)+S(B)\\le S(AB)+S(BC)\\), where \\(S\\) is the von Neumann entropy? Classically this follows from non-negativity of conditional mutual information; quantumly conditional states do not exist in the same sense, and the proof needs operator convexity.",
   "results": [
    {
-    "text": "Lieb and Ruskai proved strong subadditivity in 1973, using Lieb's concavity theorem for the map $(A,B)\\mapsto\\operatorname{tr}(K^*A^tKB^{1-t})$.",
+    "text": "Lieb and Ruskai proved strong subadditivity in 1973, using Lieb's concavity theorem for the map \\((A,B)\\mapsto\\operatorname{tr}(K^*A^tKB^{1-t})\\).",
     "papers": [
      "lr73"
     ]
@@ -2642,7 +2642,7 @@
     ]
    },
    {
-    "text": "Equality holds exactly for quantum Markov chains, states whose structure decomposes $B$ into a direct sum of tensor products correlated separately with $A$ and $C$, a characterisation due to Hayden, Jozsa, Petz and Winter.",
+    "text": "Equality holds exactly for quantum Markov chains, states whose structure decomposes \\(B\\) into a direct sum of tensor products correlated separately with \\(A\\) and \\(C\\), a characterisation due to Hayden, Jozsa, Petz and Winter.",
     "papers": []
    },
    {
@@ -2652,22 +2652,22 @@
   ]
  },
  "negative-conditional": {
-  "overview": "Classically $H(A|B)\\ge0$. The quantum conditional entropy $S(A|B)=S(AB)-S(B)$ can be negative, down to $-\\log d_A$ for maximally entangled states. What does a negative value mean operationally?",
+  "overview": "Classically \\(H(A|B)\\ge0\\). The quantum conditional entropy \\(S(A|B)=S(AB)-S(B)\\) can be negative, down to \\(-\\log d_A\\) for maximally entangled states. What does a negative value mean operationally?",
   "results": [
    {
-    "text": "In state merging, Alice and Bob share copies of $\\rho_{AB}$ purified by a referee; the optimal entanglement cost for Alice to transfer her part to Bob, using LOCC, is $S(A|B)$ ebits per copy. When $S(A|B)<0$ they end with $-S(A|B)$ ebits of extra entanglement.",
+    "text": "In state merging, Alice and Bob share copies of \\(\\rho_{AB}\\) purified by a referee; the optimal entanglement cost for Alice to transfer her part to Bob, using LOCC, is \\(S(A|B)\\) ebits per copy. When \\(S(A|B)<0\\) they end with \\(-S(A|B)\\) ebits of extra entanglement.",
     "papers": [
      "how05"
     ]
    },
    {
-    "text": "Negative conditional entropy implies entanglement: separable states satisfy $S(A|B)\\ge0$, although many entangled states also have $S(A|B)\\ge0$.",
+    "text": "Negative conditional entropy implies entanglement: separable states satisfy \\(S(A|B)\\ge0\\), although many entangled states also have \\(S(A|B)\\ge0\\).",
     "papers": [
      "how05"
     ]
    },
    {
-    "text": "The coherent information $-S(A|B)$ is an achievable rate for one-way entanglement distillation (the hashing bound).",
+    "text": "The coherent information \\(-S(A|B)\\) is an achievable rate for one-way entanglement distillation (the hashing bound).",
     "papers": []
    },
    {
@@ -2688,13 +2688,13 @@
     ]
    },
    {
-    "text": "The quantum asymptotic equipartition property states that $\\frac1nH_{\\min}^\\varepsilon(A^n|B^n)$ and $\\frac1nH_{\\max}^\\varepsilon(A^n|B^n)$ converge to $S(A|B)$ for i.i.d. states, recovering von Neumann entropies as a limit.",
+    "text": "The quantum asymptotic equipartition property states that \\(\\frac1nH_{\\min}^\\varepsilon(A^n|B^n)\\) and \\(\\frac1nH_{\\max}^\\varepsilon(A^n|B^n)\\) converge to \\(S(A|B)\\) for i.i.d. states, recovering von Neumann entropies as a limit.",
     "papers": [
      "renner05"
     ]
    },
    {
-    "text": "In hypothesis testing, the optimal type-II error exponent for i.i.d. states is the relative entropy $D(\\rho\\|\\sigma)$ (quantum Stein's lemma), with a strong converse; one-shot versions use the hypothesis-testing relative entropy.",
+    "text": "In hypothesis testing, the optimal type-II error exponent for i.i.d. states is the relative entropy \\(D(\\rho\\|\\sigma)\\) (quantum Stein's lemma), with a strong converse; one-shot versions use the hypothesis-testing relative entropy.",
     "papers": [
      "hp91",
      "on00"
@@ -2707,16 +2707,16 @@
   ]
  },
  "landauer": {
-  "overview": "Landauer's principle states that logically irreversible operations, such as resetting a bit of unknown value to 0, require dissipating at least $kT\\ln2$ of heat into an environment at temperature $T$. The questions are what exactly is assumed, how it is proved, and what it shows about the physical nature of information.",
+  "overview": "Landauer's principle states that logically irreversible operations, such as resetting a bit of unknown value to 0, require dissipating at least \\(kT\\ln2\\) of heat into an environment at temperature \\(T\\). The questions are what exactly is assumed, how it is proved, and what it shows about the physical nature of information.",
   "results": [
    {
-    "text": "Landauer argued that logically irreversible operations reduce the phase-space volume of the information-bearing degrees of freedom, which must be compensated by entropy increase in the environment, giving the $kT\\ln2$ bound per bit.",
+    "text": "Landauer argued that logically irreversible operations reduce the phase-space volume of the information-bearing degrees of freedom, which must be compensated by entropy increase in the environment, giving the \\(kT\\ln2\\) bound per bit.",
     "papers": [
      "land61"
     ]
    },
    {
-    "text": "Bérut and coauthors erased a bit stored in a colloidal particle in a double-well potential and observed the mean dissipated heat approach $kT\\ln2$ in the slow-erasure limit.",
+    "text": "Bérut and coauthors erased a bit stored in a colloidal particle in a double-well potential and observed the mean dissipated heat approach \\(kT\\ln2\\) in the slow-erasure limit.",
     "papers": [
      "berut12"
     ]
@@ -2825,7 +2825,7 @@
   "overview": "The extended Church–Turing thesis says any physically realistic computer can be simulated efficiently by a probabilistic Turing machine. The quantum version replaces this with a quantum Turing machine or circuits, i.e. BQP. The open question is whether BQP is the right physical model of efficient computation: neither weaker (because large-scale quantum mechanics fails or noise wins) nor stronger (because physics allows more).",
   "results": [
    {
-    "text": "Bernstein and Vazirani defined quantum Turing machines and BQP, constructed an efficient universal quantum Turing machine, showed $\\mathrm{BQP}\\subseteq\\mathrm{P}^{\\#\\mathrm{P}}$, and gave an oracle problem separating quantum from classical probabilistic computation.",
+    "text": "Bernstein and Vazirani defined quantum Turing machines and BQP, constructed an efficient universal quantum Turing machine, showed \\(\\mathrm{BQP}\\subseteq\\mathrm{P}^{\\#\\mathrm{P}}\\), and gave an oracle problem separating quantum from classical probabilistic computation.",
     "papers": [
      "bv97"
     ]
@@ -2848,10 +2848,10 @@
   ]
  },
  "bekenstein": {
-  "overview": "Bekenstein proposed that a system of energy $E$ fitting in a sphere of radius $R$ has entropy at most $2\\pi kER/(\\hbar c)$, motivated by black hole thermodynamics. Does such a bound hold in quantum field theory, what exactly is the entropy and energy, and does it limit the information, in the Holevo sense, that a region can store?",
+  "overview": "Bekenstein proposed that a system of energy \\(E\\) fitting in a sphere of radius \\(R\\) has entropy at most \\(2\\pi kER/(\\hbar c)\\), motivated by black hole thermodynamics. Does such a bound hold in quantum field theory, what exactly is the entropy and energy, and does it limit the information, in the Holevo sense, that a region can store?",
   "results": [
    {
-    "text": "Bekenstein derived the bound $S\\le2\\pi kER/(\\hbar c)$ from the generalised second law of black hole thermodynamics, applied to a system lowered into a black hole.",
+    "text": "Bekenstein derived the bound \\(S\\le2\\pi kER/(\\hbar c)\\) from the generalised second law of black hole thermodynamics, applied to a system lowered into a black hole.",
     "papers": [
      "bek81"
     ]
@@ -2874,10 +2874,10 @@
   ]
  },
  "hardy-axioms": {
-  "overview": "Can finite-dimensional quantum theory be derived from a small set of operationally stated axioms about preparations, transformations and measurements, without postulating Hilbert spaces? Hardy characterises a system by two integers: $N$, the maximal number of perfectly distinguishable states, and $K$, the number of real parameters needed to specify a state (the number of probabilities needed for tomography). The axioms concern probabilities as limiting frequencies, simplicity ($K$ minimal for given $N$), subspaces, composition ($N_{AB}=N_AN_B$, $K_{AB}=K_AK_B$) and continuity of reversible transformations between pure states.",
+  "overview": "Can finite-dimensional quantum theory be derived from a small set of operationally stated axioms about preparations, transformations and measurements, without postulating Hilbert spaces? Hardy characterises a system by two integers: \\(N\\), the maximal number of perfectly distinguishable states, and \\(K\\), the number of real parameters needed to specify a state (the number of probabilities needed for tomography). The axioms concern probabilities as limiting frequencies, simplicity (\\(K\\) minimal for given \\(N\\)), subspaces, composition (\\(N_{AB}=N_AN_B\\), \\(K_{AB}=K_AK_B\\)) and continuity of reversible transformations between pure states.",
   "results": [
    {
-    "text": "The axioms force $K=N^r$ for a positive integer $r$. Classical probability theory corresponds to $r=1$ and quantum theory to $r=2$, and the simplicity axiom then selects $r=2$ once classical theory is excluded.",
+    "text": "The axioms force \\(K=N^r\\) for a positive integer \\(r\\). Classical probability theory corresponds to \\(r=1\\) and quantum theory to \\(r=2\\), and the simplicity axiom then selects \\(r=2\\) once classical theory is excluded.",
     "papers": [
      "hardy01"
     ]
@@ -2889,14 +2889,14 @@
     ]
    },
    {
-    "text": "The product rule $K_{AB}=K_AK_B$ is a form of local tomography: global states are determined by joint statistics of local measurements. Real-vector-space quantum theory violates it, which is why it is excluded by this composition axiom.",
+    "text": "The product rule \\(K_{AB}=K_AK_B\\) is a form of local tomography: global states are determined by joint statistics of local measurements. Real-vector-space quantum theory violates it, which is why it is excluded by this composition axiom.",
     "papers": [
      "hardy01",
      "hw12"
     ]
    },
    {
-    "text": "The simplicity axiom, which picks the smallest allowed $r$, has been widely regarded as the least physical of the five; later reconstructions replace it with principles about composites or information.",
+    "text": "The simplicity axiom, which picks the smallest allowed \\(r\\), has been widely regarded as the least physical of the five; later reconstructions replace it with principles about composites or information.",
     "papers": [
      "mm11",
      "cdp11"
@@ -2969,13 +2969,13 @@
   "overview": "Can quantum theory be recovered from a few statements about information, without assuming its mathematical structure? Dakić and Brukner postulate that an elementary system carries at most one bit of information and that all systems with the same information capacity are equivalent, that the state of a composite system is determined by local measurements (local tomography), and that any two pure states are connected by a continuous reversible transformation.",
   "results": [
    {
-    "text": "The axioms imply that the state space of an elementary system is a Euclidean ball of some dimension $d$, with classical bits corresponding to the degenerate case without continuous reversible dynamics.",
+    "text": "The axioms imply that the state space of an elementary system is a Euclidean ball of some dimension \\(d\\), with classical bits corresponding to the degenerate case without continuous reversible dynamics.",
     "papers": [
      "db09"
     ]
    },
    {
-    "text": "Imposing local tomography on two-bit systems, together with continuous reversible dynamics and the existence of entangled states, singles out $d=3$, which gives the qubit and hence quantum theory.",
+    "text": "Imposing local tomography on two-bit systems, together with continuous reversible dynamics and the existence of entangled states, singles out \\(d=3\\), which gives the qubit and hence quantum theory.",
     "papers": [
      "db09"
     ]
@@ -2993,7 +2993,7 @@
   "overview": "Different reconstructions single out quantum theory with different axiom sets, and each typically has one axiom that separates quantum from classical theory and one that separates it from other non-classical theories. The question is whether there is an invariant answer to which assumption does the work, or whether the answer depends on the framework and on which competitors one is trying to exclude.",
   "results": [
    {
-    "text": "In Hardy's axioms, continuity of reversible transformations separates quantum from classical theory, while simplicity selects $K=N^2$ among non-classical alternatives.",
+    "text": "In Hardy's axioms, continuity of reversible transformations separates quantum from classical theory, while simplicity selects \\(K=N^2\\) among non-classical alternatives.",
     "papers": [
      "hardy01"
     ]
@@ -3070,7 +3070,7 @@
     ]
    },
    {
-    "text": "Boxworld, in which the bipartite state space includes all no-signalling correlations, contains PR boxes that exceed the Tsirelson bound $2\\sqrt{2}$ for the CHSH expression and reach the algebraic maximum of 4.",
+    "text": "Boxworld, in which the bipartite state space includes all no-signalling correlations, contains PR boxes that exceed the Tsirelson bound \\(2\\sqrt{2}\\) for the CHSH expression and reach the algebraic maximum of 4.",
     "papers": [
      "barrett07",
      "pr94",
@@ -3145,7 +3145,7 @@
   "overview": "Quantum logic and lattice-theoretic approaches can recover, via Piron's representation theorem, a description of propositions as closed subspaces of an orthomodular space over some division ring with involution. The remaining question is which division ring and which kind of space: Solèr's theorem gives a condition under which only the classical cases remain.",
   "results": [
    {
-    "text": "If an infinite-dimensional orthomodular space over a division ring with involution contains an infinite orthonormal sequence, then the division ring is $\\mathbb{R}$, $\\mathbb{C}$ or the quaternions $\\mathbb{H}$, and the space is a Hilbert space over it.",
+    "text": "If an infinite-dimensional orthomodular space over a division ring with involution contains an infinite orthonormal sequence, then the division ring is \\(\\mathbb{R}\\), \\(\\mathbb{C}\\) or the quaternions \\(\\mathbb{H}\\), and the space is a Hilbert space over it.",
     "papers": [
      "soler95"
     ]
@@ -3164,7 +3164,7 @@
     ]
    },
    {
-    "text": "The theorem says nothing in finite dimensions, where orthomodular spaces exist over many other fields, so it does not by itself explain why quantum information uses $\\mathbb{C}$.",
+    "text": "The theorem says nothing in finite dimensions, where orthomodular spaces exist over many other fields, so it does not by itself explain why quantum information uses \\(\\mathbb{C}\\).",
     "papers": [
      "soler95"
     ]
@@ -3175,7 +3175,7 @@
   "overview": "How can quantum theory be tested as a framework rather than through particular Hamiltonians or states? The idea is to embed it in a larger family of theories, such as generalized probabilistic theories or theories with higher-order interference, and design experiments whose outcomes bound the parameters measuring deviation from the quantum case, while keeping track of which framework assumptions are not being tested.",
   "results": [
    {
-    "text": "Quantum theory predicts that interference is at most of second order: the Sorkin parameter combining one-, two- and three-path intensities vanishes. A triple-slit experiment with single photons bounded this parameter to about $10^{-2}$ of the expected second-order interference term.",
+    "text": "Quantum theory predicts that interference is at most of second order: the Sorkin parameter combining one-, two- and three-path intensities vanishes. A triple-slit experiment with single photons bounded this parameter to about \\(10^{-2}\\) of the expected second-order interference term.",
     "papers": [
      "sorkin94",
      "sinha10"
@@ -3233,10 +3233,10 @@
   ]
  },
  "no-extension": {
-  "overview": "Colbeck and Renner ask whether any theory that extends quantum theory can give better predictions for measurement outcomes than quantum theory itself. An extension supplies extra information $Z$ alongside the quantum state; it is assumed to be compatible with quantum statistics, and measurement choices are assumed to be free, meaning uncorrelated with any variable not in their causal future in a given causal structure.",
+  "overview": "Colbeck and Renner ask whether any theory that extends quantum theory can give better predictions for measurement outcomes than quantum theory itself. An extension supplies extra information \\(Z\\) alongside the quantum state; it is assumed to be compatible with quantum statistics, and measurement choices are assumed to be free, meaning uncorrelated with any variable not in their causal future in a given causal structure.",
   "results": [
    {
-    "text": "Under the free-choice assumption and the correctness of quantum predictions, any extra information $Z$ is statistically independent of measurement outcomes given the quantum description, so no extension can improve predictions.",
+    "text": "Under the free-choice assumption and the correctness of quantum predictions, any extra information \\(Z\\) is statistically independent of measurement outcomes given the quantum description, so no extension can improve predictions.",
     "papers": [
      "cr11"
     ]
@@ -3267,7 +3267,7 @@
   "overview": "Is there an agreed minimal operational core of quantum theory: a description in terms of preparations, transformations, measurements and outcome probabilities, with no commitment to an interpretation? If so, which mathematical objects belong to it (density operators, effects, channels, composition rules), and which formulations are merely equivalent presentations of it?",
   "results": [
    {
-    "text": "In finite dimensions, a widely used operational formulation takes states to be density operators, measurements to be POVMs with outcome probabilities $\\operatorname{tr}(\\rho E)$, and transformations to be completely positive trace-non-increasing maps.",
+    "text": "In finite dimensions, a widely used operational formulation takes states to be density operators, measurements to be POVMs with outcome probabilities \\(\\operatorname{tr}(\\rho E)\\), and transformations to be completely positive trace-non-increasing maps.",
     "papers": [
      "busch03",
      "choi75"
@@ -3288,7 +3288,7 @@
     ]
    },
    {
-    "text": "Algebraic formulations based on C*-algebras of observables, with Hilbert spaces arising via the GNS construction, and lattice-based quantum logic give alternative cores that emphasise observables or propositions rather than procedures.",
+    "text": "Algebraic formulations based on \\(C^*\\)-algebras of observables, with Hilbert spaces arising via the GNS construction, and lattice-based quantum logic give alternative cores that emphasise observables or propositions rather than procedures.",
     "papers": [
      "gns43",
      "bvn36"

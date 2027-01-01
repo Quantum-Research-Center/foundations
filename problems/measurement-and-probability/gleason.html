@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -17,22 +17,22 @@
 <header class="mast wrap">
 <div class="eyebrow">Measurement &amp; probability</div>
 <h1>Gleason&#x27;s theorem</h1>
-<p class="claim">In dimension three or more, every probability measure on projections has the form tr(ρP).<sup><a href="#ref-1">[1]</a></sup></p>
+<p class="claim">In dimension three or more, every probability measure on projections has the form \(\operatorname{tr}(\rho P)\).<sup><a href="#ref-1">[1]</a></sup></p>
 <div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Let $\mathcal H$ be a separable real or complex Hilbert space and $\mu$ a function from closed subspaces (equivalently orthogonal projections) to $[0,1]$ with $\mu(I)=1$ and $\mu(\sum_i P_i)=\sum_i \mu(P_i)$ for every countable family of mutually orthogonal projections. Must $\mu$ be of the form $\mu(P)=\operatorname{tr}(\rho P)$ for a unique density operator $\rho$? The hidden assumption is non-contextuality: the probability of $P$ does not depend on which orthogonal decomposition it is measured as part of.</p>
+<p class="lede">Let \(\mathcal H\) be a separable real or complex Hilbert space and \(\mu\) a function from closed subspaces (equivalently orthogonal projections) to \([0,1]\) with \(\mu(I)=1\) and \(\mu(\sum_i P_i)=\sum_i \mu(P_i)\) for every countable family of mutually orthogonal projections. Must \(\mu\) be of the form \(\mu(P)=\operatorname{tr}(\rho P)\) for a unique density operator \(\rho\)? The hidden assumption is non-contextuality: the probability of \(P\) does not depend on which orthogonal decomposition it is measured as part of.</p>
 <p class="note"><span class="lbl">The question behind it</span> Measurement and the Born rule (<a href="../../questions.md">questions.md</a>, section 6)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>For $\dim\mathcal H\ge 3$ every such measure is $\operatorname{tr}(\rho P)$ for a unique positive trace-one operator $\rho$, so the Born rule and the density-operator state space follow from additivity on orthogonal projections alone.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>In dimension two the theorem fails: any function $f$ on the Bloch sphere with $f(\mathbf n)+f(-\mathbf n)=1$ is a valid measure, and most such functions are not of trace form, because each projection belongs to only one orthogonal resolution of the identity and no constraints link different bases.</li>
-<li>Because Gleason measures are continuous, there is no measure taking only the values 0 and 1 when $\dim\mathcal H\ge 3$; this yields the Kochen–Specker theorem as a corollary, which Kochen and Specker then proved with an explicit finite set of vectors.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></li>
-<li>The theorem extends beyond type I factors: finitely additive probability measures on the projections of a von Neumann algebra with no type $I_2$ direct summand extend to states (Christensen, Yeadon), and in infinite dimensions countable additivity is what selects normal, density-operator states.</li>
+<li>For \(\dim\mathcal H\ge 3\) every such measure is \(\operatorname{tr}(\rho P)\) for a unique positive trace-one operator \(\rho\), so the Born rule and the density-operator state space follow from additivity on orthogonal projections alone.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>In dimension two the theorem fails: any function \(f\) on the Bloch sphere with \(f(\mathbf n)+f(-\mathbf n)=1\) is a valid measure, and most such functions are not of trace form, because each projection belongs to only one orthogonal resolution of the identity and no constraints link different bases.</li>
+<li>Because Gleason measures are continuous, there is no measure taking only the values 0 and 1 when \(\dim\mathcal H\ge 3\); this yields the Kochen–Specker theorem as a corollary, which Kochen and Specker then proved with an explicit finite set of vectors.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></li>
+<li>The theorem extends beyond type I factors: finitely additive probability measures on the projections of a von Neumann algebra with no type \(I_2\) direct summand extend to states (Christensen, Yeadon), and in infinite dimensions countable additivity is what selects normal, density-operator states.</li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>It fails in dimension two and assumes probabilities are non-contextual.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
-<li><p>Is non-contextuality of $\mu$ a physical assumption about measurement, or is it built in by declaring that a projection is the same event in every basis that contains it?</p></li>
+<li><p>Is non-contextuality of \(\mu\) a physical assumption about measurement, or is it built in by declaring that a projection is the same event in every basis that contains it?</p></li>
 <li><p>Gleason&#x27;s proof needs the whole continuum of projections; what is the smallest set of projections, or the weakest additivity condition, that already forces trace form, and could finite experiments ever distinguish it from a non-Gleason measure?</p></li>
 <li><p>The theorem gives the form of probabilities but not that they are probabilities of anything; what does it tell us about the frequencies actually observed in repeated runs?</p></li>
 <li><p>Gleason holds over real and quaternionic Hilbert spaces too; does that mean the Born rule says nothing about why amplitudes are complex?</p></li>
@@ -54,8 +54,5 @@
 <li id="ref-2">Kochen &amp; Specker (1967). <i>The problem of hidden variables in quantum mechanics</i>. J. Math. Mech. 17, 59 (1967)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,13 +22,13 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Birkhoff and von Neumann proposed that the experimental propositions of a quantum system are the closed subspaces of $\mathcal H$, with meet as intersection, join as closed linear span and negation as orthogonal complement. What algebraic structure is this lattice, how does it differ from a Boolean algebra, and does that make quantum theory a revision of logic or just a different structure of propositions?</p>
+<p class="lede">Birkhoff and von Neumann proposed that the experimental propositions of a quantum system are the closed subspaces of \(\mathcal H\), with meet as intersection, join as closed linear span and negation as orthogonal complement. What algebraic structure is this lattice, how does it differ from a Boolean algebra, and does that make quantum theory a revision of logic or just a different structure of propositions?</p>
 <p class="note"><span class="lbl">The question behind it</span> Probability and logic (<a href="../../questions.md">questions.md</a>, section 11)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>The lattice of closed subspaces is an orthocomplemented lattice that is orthomodular: if $a\le b$ then $b=a\vee(b\wedge a^\perp)$. It is not distributive in dimension two or more: for three distinct lines $p,q,r$ in a plane, $p\wedge(q\vee r)=p$ while $(p\wedge q)\vee(p\wedge r)=0$.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>The lattice is modular in finite dimensions but not in infinite dimensions; Birkhoff and von Neumann suggested modularity as the right axiom, which led von Neumann to continuous geometries and type $II_1$ factors.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>The lattice of closed subspaces is an orthocomplemented lattice that is orthomodular: if \(a\le b\) then \(b=a\vee(b\wedge a^\perp)\). It is not distributive in dimension two or more: for three distinct lines \(p,q,r\) in a plane, \(p\wedge(q\vee r)=p\) while \((p\wedge q)\vee(p\wedge r)=0\).<sup><a href="#ref-1">[1]</a></sup></li>
+<li>The lattice is modular in finite dimensions but not in infinite dimensions; Birkhoff and von Neumann suggested modularity as the right axiom, which led von Neumann to continuous geometries and type \(II_1\) factors.<sup><a href="#ref-1">[1]</a></sup></li>
 <li>Representation theorems recover Hilbert space from lattice axioms: by Piron&#x27;s theorem an irreducible, complete, atomic orthomodular lattice with the covering law and of height at least four is the lattice of closed subspaces of an orthomodular space over a division ring with involution. Solèr&#x27;s theorem then shows that if the space has an infinite orthonormal sequence, the ring is the reals, complexes or quaternions.<sup><a href="#ref-2">[2]</a></sup></li>
-<li>There is no lattice homomorphism from the subspace lattice to the two-element Boolean algebra when $\dim\mathcal H\ge 3$, which is the logical content of the Kochen–Specker theorem.<sup><a href="#ref-3">[3]</a></sup><sup><a href="#ref-4">[4]</a></sup></li>
+<li>There is no lattice homomorphism from the subspace lattice to the two-element Boolean algebra when \(\dim\mathcal H\ge 3\), which is the logical content of the Kochen–Specker theorem.<sup><a href="#ref-3">[3]</a></sup><sup><a href="#ref-4">[4]</a></sup></li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>Whether this is a fact about logic or about propositions is disputed.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
@@ -51,8 +51,5 @@
 <li id="ref-4">Gleason (1957). <i>Measures on the closed subspaces of a Hilbert space</i>. J. Math. Mech. 6, 885 (1957)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

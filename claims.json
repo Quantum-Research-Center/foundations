@@ -392,7 +392,7 @@
   },
   {
    "key": "mipre",
-   "title": "MIP* = RE",
+   "title": "\\(\\mathrm{MIP}^*=\\mathrm{RE}\\)",
    "authors": "Ji, Natarajan, Vidick, Wright & Yuen",
    "year": 2020,
    "venue": "arXiv:2001.04383",
@@ -499,7 +499,7 @@
   },
   {
    "key": "stine55",
-   "title": "Positive functions on C*-algebras",
+   "title": "Positive functions on \\(C^*\\)-algebras",
    "authors": "Stinespring",
    "year": 1955,
    "venue": "Proc. Amer. Math. Soc. 6, 211 (1955)"
@@ -753,7 +753,7 @@
   },
   {
    "id": "real-single",
-   "title": "A complex Hilbert space of dimension d can be represented as a real one of dimension 2d with a fixed complex structure, reproducing every single-system prediction.",
+   "title": "A complex Hilbert space of dimension \\(d\\) can be represented as a real one of dimension 2d with a fixed complex structure, reproducing every single-system prediction.",
    "label": "Real QT mimics single systems",
    "status": "established",
    "category": "numbers",
@@ -860,7 +860,7 @@
   },
   {
    "id": "ccr-unbounded",
-   "title": "The relation [x,p]=iħ cannot hold for bounded operators, so position and momentum must be unbounded.",
+   "title": "The relation \\([x,p]=i\\hbar\\) cannot hold for bounded operators, so position and momentum must be unbounded.",
    "label": "CCR need unbounded operators",
    "status": "established",
    "category": "numbers",
@@ -906,8 +906,8 @@
   },
   {
    "id": "lp-isometries",
-   "title": "For p other than 1 and 2, the only linear maps preserving the ℓp norm are signed permutations, so no rich reversible dynamics exist.",
-   "label": "Only ℓ1 and ℓ2 survive",
+   "title": "For \\(p\\) other than 1 and 2, the only linear maps preserving the \\(\\ell^p\\) norm are signed permutations, so no rich reversible dynamics exist.",
+   "label": "Only \\(\\ell^1\\) and \\(\\ell^2\\) survive",
    "status": "established",
    "category": "geometry",
    "question": 3,
@@ -1060,7 +1060,7 @@
   },
   {
    "id": "what-state",
-   "title": "Whether a state is physical, knowledge, a betting rule or a summary of preparations divides ψ-ontic, ψ-epistemic and QBist views.",
+   "title": "Whether a state is physical, knowledge, a betting rule or a summary of preparations divides \\(\\psi\\)-ontic, \\(\\psi\\)-epistemic and QBist views.",
    "label": "What is a quantum state?",
    "status": "contested",
    "category": "states",
@@ -1117,7 +1117,7 @@
   },
   {
    "id": "gns",
-   "title": "A state on a C*-algebra of observables determines a Hilbert space representation through the GNS construction.",
+   "title": "A state on a \\(C^*\\)-algebra of observables determines a Hilbert space representation through the GNS construction.",
    "label": "States as functionals (GNS)",
    "status": "established",
    "category": "states",
@@ -1129,7 +1129,7 @@
   },
   {
    "id": "jordan",
-   "title": "Finite-dimensional formally real Jordan algebras are sums of self-adjoint matrices over R, C or H, spin factors, and one exceptional algebra.",
+   "title": "Finite-dimensional formally real Jordan algebras are sums of self-adjoint matrices over \\(\\mathbb R\\), \\(\\mathbb C\\) or \\(\\mathbb H\\), spin factors, and one exceptional algebra.",
    "label": "Jordan algebra classification",
    "status": "established",
    "category": "states",
@@ -1204,7 +1204,7 @@
   },
   {
    "id": "gleason",
-   "title": "In dimension three or more, every probability measure on projections has the form tr(ρP).",
+   "title": "In dimension three or more, every probability measure on projections has the form \\(\\operatorname{tr}(\\rho P)\\).",
    "label": "Gleason's theorem",
    "status": "established",
    "category": "measurement",
@@ -1410,7 +1410,7 @@
   {
    "id": "mip-re",
    "title": "Commuting-operator and tensor-product models of correlations differ, refuting the Connes embedding conjecture and answering Tsirelson's problem in the negative.",
-   "label": "MIP* = RE",
+   "label": "\\(\\mathrm{MIP}^*=\\mathrm{RE}\\)",
    "status": "claimed",
    "category": "composition",
    "question": 7,
@@ -1499,7 +1499,7 @@
   },
   {
    "id": "ppt",
-   "title": "A positive partial transpose is necessary for separability, and sufficient only in 2×2 and 2×3 dimensions.",
+   "title": "A positive partial transpose is necessary for separability, and sufficient only in \\(2\\times2\\) and \\(2\\times3\\) dimensions.",
    "label": "PPT criterion",
    "status": "established",
    "category": "composition",
@@ -1536,7 +1536,7 @@
   },
   {
    "id": "tsirelson-bound",
-   "title": "Quantum CHSH correlations reach at most 2√2.",
+   "title": "Quantum CHSH correlations reach at most \\(2\\sqrt{2}\\).",
    "label": "Tsirelson bound",
    "status": "established",
    "category": "composition",
@@ -1609,7 +1609,7 @@
   {
    "id": "why-tsirelson",
    "title": "A physical principle that yields exactly the quantum set of correlations is not known.",
-   "label": "Why 2√2?",
+   "label": "Why \\(2\\sqrt{2}\\)?",
    "status": "open",
    "category": "composition",
    "question": 8,
@@ -1813,7 +1813,7 @@
   },
   {
    "id": "holevo",
-   "title": "n qubits carry at most n classical bits of accessible information.",
+   "title": "\\(n\\) qubits carry at most \\(n\\) classical bits of accessible information.",
    "label": "Holevo bound",
    "status": "established",
    "category": "dynamics",
@@ -2053,7 +2053,7 @@
   },
   {
    "id": "soler",
-   "title": "An infinite-dimensional orthomodular space with an orthonormal sequence is a Hilbert space over R, C or H.",
+   "title": "An infinite-dimensional orthomodular space with an orthonormal sequence is a Hilbert space over \\(\\mathbb R\\), \\(\\mathbb C\\) or \\(\\mathbb H\\).",
    "label": "Solèr's theorem",
    "status": "established",
    "category": "reconstructions",

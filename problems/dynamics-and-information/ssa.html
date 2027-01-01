@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,12 +22,12 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">For any tripartite state $\rho_{ABC}$, is $S(ABC)+S(B)\le S(AB)+S(BC)$, where $S$ is the von Neumann entropy? Classically this follows from non-negativity of conditional mutual information; quantumly conditional states do not exist in the same sense, and the proof needs operator convexity.</p>
+<p class="lede">For any tripartite state \(\rho_{ABC}\), is \(S(ABC)+S(B)\le S(AB)+S(BC)\), where \(S\) is the von Neumann entropy? Classically this follows from non-negativity of conditional mutual information; quantumly conditional states do not exist in the same sense, and the proof needs operator convexity.</p>
 <p class="note"><span class="lbl">The question behind it</span> Information and entropy (<a href="../../questions.md">questions.md</a>, section 10)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>Lieb and Ruskai proved strong subadditivity in 1973, using Lieb&#x27;s concavity theorem for the map $(A,B)\mapsto\operatorname{tr}(K^*A^tKB^{1-t})$.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Lieb and Ruskai proved strong subadditivity in 1973, using Lieb&#x27;s concavity theorem for the map \((A,B)\mapsto\operatorname{tr}(K^*A^tKB^{1-t})\).<sup><a href="#ref-1">[1]</a></sup></li>
 <li>Strong subadditivity is equivalent to monotonicity of quantum relative entropy under partial trace, and hence under all channels by Stinespring dilation; it underlies the data-processing inequality and many capacity converses.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></li>
-<li>Equality holds exactly for quantum Markov chains, states whose structure decomposes $B$ into a direct sum of tensor products correlated separately with $A$ and $C$, a characterisation due to Hayden, Jozsa, Petz and Winter.</li>
+<li>Equality holds exactly for quantum Markov chains, states whose structure decomposes \(B\) into a direct sum of tensor products correlated separately with \(A\) and \(C\), a characterisation due to Hayden, Jozsa, Petz and Winter.</li>
 <li>Whether there are further linear inequalities for the von Neumann entropy of four or more parties, beyond those implied by strong subadditivity and weak monotonicity, is open; constrained new inequalities are known.</li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>The proof is notoriously hard; the structure it reflects is not fully understood.</p></section>
@@ -45,11 +45,8 @@
 </ul></section>
 <section><h2>Sources</h2><ol class="srcs">
 <li id="ref-1">Lieb &amp; Ruskai (1973). <i>Proof of the strong subadditivity of quantum-mechanical entropy</i>. J. Math. Phys. 14, 1938 (1973)</li>
-<li id="ref-2">Stinespring (1955). <i>Positive functions on C*-algebras</i>. Proc. Amer. Math. Soc. 6, 211 (1955)</li>
+<li id="ref-2">Stinespring (1955). <i>Positive functions on \(C^*\)-algebras</i>. Proc. Amer. Math. Soc. 6, 211 (1955)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

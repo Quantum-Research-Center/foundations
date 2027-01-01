@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,10 +22,10 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Let $\mathcal{H}$ be a complex Hilbert space and $P(\mathcal{H})$ its space of rays. Which maps $T:P(\mathcal{H})\to P(\mathcal{H})$ preserve the transition probability $|\langle\phi|\psi\rangle|^2$, and how are they represented on $\mathcal{H}$ itself? This is the basis for representing symmetries by operators.</p>
+<p class="lede">Let \(\mathcal{H}\) be a complex Hilbert space and \(P(\mathcal{H})\) its space of rays. Which maps \(T:P(\mathcal{H})\to P(\mathcal{H})\) preserve the transition probability \(|\langle\phi|\psi\rangle|^2\), and how are they represented on \(\mathcal{H}\) itself? This is the basis for representing symmetries by operators.</p>
 <p class="note"><span class="lbl">The question behind it</span> Inner product, norm, and distance (<a href="../../questions.md">questions.md</a>, section 3)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>Every bijection of rays preserving transition probabilities is induced by an operator on $\mathcal{H}$ that is either unitary or antiunitary, and this operator is unique up to a global phase.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></li>
+<li>Every bijection of rays preserving transition probabilities is induced by an operator on \(\mathcal{H}\) that is either unitary or antiunitary, and this operator is unique up to a global phase.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></li>
 <li>Bargmann gave a rigorous proof and pointed out that Wigner&#x27;s original argument left gaps, notably the consistent choice of phases.<sup><a href="#ref-2">[2]</a></sup></li>
 <li>Surjectivity can be weakened: a map of rays preserving transition probabilities, not assumed onto, is still induced by a linear or antilinear isometry.</li>
 <li>In dimension at least 3, preserving only orthogonality (in both directions, for a bijection) already forces a unitary or antiunitary implementation (Uhlhorn&#x27;s theorem); in dimension 2 this fails.</li>
@@ -33,7 +33,7 @@
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>It needs a bijection on all rays; it says that only the squared modulus of the inner product is needed, not why.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
-<li><p>Since symmetries only need to preserve $|\langle\phi|\psi\rangle|^2$, which further physical requirement (continuity, connection to the identity) is what rules out antiunitary symmetries for continuous time evolution?</p></li>
+<li><p>Since symmetries only need to preserve \(|\langle\phi|\psi\rangle|^2\), which further physical requirement (continuity, connection to the identity) is what rules out antiunitary symmetries for continuous time evolution?</p></li>
 <li><p>Uhlhorn&#x27;s theorem uses only orthogonality: is orthogonality, an operationally simple notion of perfect distinguishability, the more fundamental primitive than the transition probability?</p></li>
 <li><p>Why does Uhlhorn&#x27;s theorem fail for qubits, and does that failure point to anything physically special about dimension 2?</p></li>
 <li><p>What is the analogue of Wigner&#x27;s theorem in real or quaternionic Hilbert spaces, or in a general probabilistic theory, and does the answer distinguish the complex case?</p></li>
@@ -49,8 +49,5 @@
 <li id="ref-2">Bargmann (1964). <i>Note on Wigner&#x27;s theorem on symmetry operations</i>. J. Math. Phys. 5, 862 (1964)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

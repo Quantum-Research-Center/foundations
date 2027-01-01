@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -25,7 +25,7 @@
 <p class="lede">The extended Church–Turing thesis says any physically realistic computer can be simulated efficiently by a probabilistic Turing machine. The quantum version replaces this with a quantum Turing machine or circuits, i.e. BQP. The open question is whether BQP is the right physical model of efficient computation: neither weaker (because large-scale quantum mechanics fails or noise wins) nor stronger (because physics allows more).</p>
 <p class="note"><span class="lbl">The question behind it</span> Computation and complexity (<a href="../../questions.md">questions.md</a>, section 15)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>Bernstein and Vazirani defined quantum Turing machines and BQP, constructed an efficient universal quantum Turing machine, showed $\mathrm{BQP}\subseteq\mathrm{P}^{\#\mathrm{P}}$, and gave an oracle problem separating quantum from classical probabilistic computation.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Bernstein and Vazirani defined quantum Turing machines and BQP, constructed an efficient universal quantum Turing machine, showed \(\mathrm{BQP}\subseteq\mathrm{P}^{\#\mathrm{P}}\), and gave an oracle problem separating quantum from classical probabilistic computation.<sup><a href="#ref-1">[1]</a></sup></li>
 <li>If factoring is not in BPP, Shor&#x27;s polynomial-time quantum factoring algorithm implies the classical extended Church–Turing thesis fails for any physically realisable quantum computer.</li>
 <li>The fault-tolerance threshold theorem shows that BQP is achievable with noisy components if errors are below a threshold and sufficiently weakly correlated, so noise objections must target these assumptions.</li>
 <li>Hypothetical modifications of quantum theory, such as nonlinear dynamics, would generally make it computationally more powerful than BQP, which some take as evidence against such modifications.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-3">[3]</a></sup></li>
@@ -40,7 +40,7 @@
 <section><h2>Connected problems</h2><ul class="rel">
 <li><a href="../numbers-and-spaces/nonlinear-signal.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-3.2,-3.2L3.2,3.2M3.2,-3.2L-3.2,3.2" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg><span>Nonlinear evolution signals</span><small>Numbers &amp; spaces</small></a></li>
 <li><a href="../numbers-and-spaces/linearity-exact.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Is linearity exact?</span><small>Numbers &amp; spaces</small></a></li>
-<li><a href="../inner-product-and-distance/lp-isometries.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Only ℓ1 and ℓ2 survive</span><small>Inner product &amp; distance</small></a></li>
+<li><a href="../inner-product-and-distance/lp-isometries.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Only \(\ell^1\) and \(\ell^2\) survive</span><small>Inner product &amp; distance</small></a></li>
 <li><a href="../composition-and-correlation/exponential.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-4.8L4.8,0L0,4.8L-4.8,0Z" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>Is the exponential space real?</span><small>Composition &amp; correlation</small></a></li>
 <li><a href="../dynamics-and-information/speedup-source.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Source of quantum speedup</span><small>Dynamics &amp; information</small></a></li>
 </ul></section>
@@ -50,8 +50,5 @@
 <li id="ref-3">Weinberg (1989). <i>Testing quantum mechanics</i>. Ann. Phys. 194, 336 (1989)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

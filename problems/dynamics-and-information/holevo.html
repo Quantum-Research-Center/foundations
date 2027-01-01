@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -17,24 +17,24 @@
 <header class="mast wrap">
 <div class="eyebrow">Dynamics &amp; information</div>
 <h1>Holevo bound</h1>
-<p class="claim">n qubits carry at most n classical bits of accessible information.<sup><a href="#ref-1">[1]</a></sup></p>
+<p class="claim">\(n\) qubits carry at most \(n\) classical bits of accessible information.<sup><a href="#ref-1">[1]</a></sup></p>
 <div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Alice encodes a classical message $x$ with probability $p_x$ into a quantum state $\rho_x$; Bob performs any measurement. How much classical information, measured by mutual information $I(X:Y)$, can he extract? The Holevo bound limits this accessible information by $\chi=S(\sum_xp_x\rho_x)-\sum_xp_xS(\rho_x)$.</p>
+<p class="lede">Alice encodes a classical message \(x\) with probability \(p_x\) into a quantum state \(\rho_x\); Bob performs any measurement. How much classical information, measured by mutual information \(I(X:Y)\), can he extract? The Holevo bound limits this accessible information by \(\chi=S(\sum_xp_x\rho_x)-\sum_xp_xS(\rho_x)\).</p>
 <p class="note"><span class="lbl">The question behind it</span> Information and entropy (<a href="../../questions.md">questions.md</a>, section 10)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>For any ensemble and any measurement, $I(X:Y)\le\chi$. Since $\chi\le\log_2 d$, $n$ qubits sent without prior entanglement carry at most $n$ bits of accessible information.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>The bound is generally not attained by any single-copy measurement for non-commuting $\rho_x$, so accessible information can be strictly less than $\chi$; but with block coding over many uses, $\chi$ is achievable as a rate (Holevo, Schumacher and Westmoreland).<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></li>
+<li>For any ensemble and any measurement, \(I(X:Y)\le\chi\). Since \(\chi\le\log_2 d\), \(n\) qubits sent without prior entanglement carry at most \(n\) bits of accessible information.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>The bound is generally not attained by any single-copy measurement for non-commuting \(\rho_x\), so accessible information can be strictly less than \(\chi\); but with block coding over many uses, \(\chi\) is achievable as a rate (Holevo, Schumacher and Westmoreland).<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></li>
 <li>With pre-shared entanglement, superdense coding transmits two classical bits per qubit sent, so the bound depends on the no-prior-entanglement assumption rather than on qubits alone.</li>
 <li>The Holevo quantity is the quantum mutual information between the classical register and the quantum system, and its proof can be derived from monotonicity of relative entropy, which is equivalent to strong subadditivity.<sup><a href="#ref-3">[3]</a></sup></li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>Entanglement-assisted protocols can double that rate.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
-<li><p>Why is $\log d$, rather than the continuum of parameters needed to specify a state, the right measure of what a quantum system carries?</p></li>
+<li><p>Why is \(\log d\), rather than the continuum of parameters needed to specify a state, the right measure of what a quantum system carries?</p></li>
 <li><p>Does the Holevo bound carry over unchanged to generalised probabilistic theories, and what feature of quantum theory does it really express?</p></li>
-<li><p>For channels where the Holevo quantity is not additive, what is the operational meaning of the single-letter $\chi$?</p></li>
+<li><p>For channels where the Holevo quantity is not additive, what is the operational meaning of the single-letter \(\chi\)?</p></li>
 <li><p>How should one count the classical communication capacity of a qubit when entanglement is free but its distribution is not?</p></li>
 </ol></section>
 <section><h2>Connected problems</h2><ul class="rel">
@@ -49,8 +49,5 @@
 <li id="ref-3">Lieb &amp; Ruskai (1973). <i>Proof of the strong subadditivity of quantum-mechanical entropy</i>. J. Math. Phys. 14, 1938 (1973)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

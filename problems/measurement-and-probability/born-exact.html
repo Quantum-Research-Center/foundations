@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,11 +22,11 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Is the rule $p(i)=\operatorname{tr}(\rho E_i)$ exact, or an approximation to some deeper rule? A precise version asks for the space of alternative rules (other exponents, nonlinear or state-dependent rules, generalized probabilistic theories near quantum theory) and for experiments that bound the distance from quantum predictions.</p>
+<p class="lede">Is the rule \(p(i)=\operatorname{tr}(\rho E_i)\) exact, or an approximation to some deeper rule? A precise version asks for the space of alternative rules (other exponents, nonlinear or state-dependent rules, generalized probabilistic theories near quantum theory) and for experiments that bound the distance from quantum predictions.</p>
 <p class="note"><span class="lbl">The question behind it</span> Measurement and the Born rule (<a href="../../questions.md">questions.md</a>, section 6)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
 <li>Gleason and Busch show that, given non-contextuality and additivity, no alternative is possible; any deviation must therefore violate one of those assumptions, not merely tweak an exponent.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-3">[3]</a></sup></li>
-<li>Replacing the 2-norm with a $p$-norm for $p\ne 2$ leaves only trivial norm-preserving linear maps (generalized permutations and phases), so the Born exponent is tied to the existence of rich unitary dynamics.<sup><a href="#ref-4">[4]</a></sup></li>
+<li>Replacing the 2-norm with a \(p\)-norm for \(p\ne 2\) leaves only trivial norm-preserving linear maps (generalized permutations and phases), so the Born exponent is tied to the existence of rich unitary dynamics.<sup><a href="#ref-4">[4]</a></sup></li>
 <li>Sorkin&#x27;s hierarchy gives a model-independent test: any nonzero third-order interference would signal a deviation, and triple-slit experiments bound it at the percent level.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-5">[5]</a></sup></li>
 <li>Prepare-and-measure experiments analysed in the space of generalized probabilistic theories have bounded how far the true state and effect spaces of a photonic qubit can differ from the quantum ones.<sup><a href="#ref-6">[6]</a></sup></li>
 <li>Nonlinear modifications of quantum dynamics, which often accompany modified probability rules, generically allow superluminal signalling when combined with entanglement and standard measurements.<sup><a href="#ref-7">[7]</a></sup><sup><a href="#ref-8">[8]</a></sup></li>
@@ -41,7 +41,7 @@
 <section><h2>Connected problems</h2><ul class="rel">
 <li><a href="../numbers-and-spaces/nonlinear-signal.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-3.2,-3.2L3.2,3.2M3.2,-3.2L-3.2,3.2" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg><span>Nonlinear evolution signals</span><small>Numbers &amp; spaces</small></a></li>
 <li><a href="../numbers-and-spaces/linearity-exact.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Is linearity exact?</span><small>Numbers &amp; spaces</small></a></li>
-<li><a href="../inner-product-and-distance/lp-isometries.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Only ℓ1 and ℓ2 survive</span><small>Inner product &amp; distance</small></a></li>
+<li><a href="../inner-product-and-distance/lp-isometries.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Only \(\ell^1\) and \(\ell^2\) survive</span><small>Inner product &amp; distance</small></a></li>
 <li><a href="../measurement-and-probability/gleason.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Gleason&#x27;s theorem</span><small>Measurement &amp; probability</small></a></li>
 <li><a href="../measurement-and-probability/busch.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Gleason for POVMs</span><small>Measurement &amp; probability</small></a></li>
 <li><a href="../measurement-and-probability/third-order.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>No third-order interference</span><small>Measurement &amp; probability</small></a></li>
@@ -58,8 +58,5 @@
 <li id="ref-8">Gisin (1990). <i>Weinberg&#x27;s non-linear quantum mechanics and supraluminal communications</i>. Phys. Lett. A 143, 1 (1990)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

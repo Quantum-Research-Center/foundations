@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -28,14 +28,14 @@
 <li>Ozawa proved that every completely positive instrument on a separable Hilbert space, including those for continuous observables, is realized by some measurement model; conversely every measurement model defines a completely positive instrument.<sup><a href="#ref-1">[1]</a></sup></li>
 <li>Positive maps that are not completely positive cannot arise this way: complete positivity is exactly the requirement that the map stays positive when the system is entangled with an untouched ancilla. Stinespring&#x27;s and Choi&#x27;s theorems characterize such maps.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-3">[3]</a></sup></li>
 <li>If the system is initially correlated with the probe or environment, the induced map on the system need not be completely positive, so complete positivity rests on an assumption about initial product states.<sup><a href="#ref-4">[4]</a></sup></li>
-<li>Every instrument determines a unique POVM by $E_x=\mathcal I_x^\dagger(I)$, but one POVM admits many instruments, so the statistics alone never fix the state change.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Every instrument determines a unique POVM by \(E_x=\mathcal I_x^\dagger(I)\), but one POVM admits many instruments, so the statistics alone never fix the state change.<sup><a href="#ref-1">[1]</a></sup></li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>It assumes complete positivity rather than deriving it.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
 <li><p>Is the product-state assumption between system and probe at the start of a measurement justified, and what replaces complete positivity when it fails?</p></li>
 <li><p>Can complete positivity of measurement-induced state change be derived from no-signalling or from the requirement that local operations compose with arbitrary ancillas?</p></li>
 <li><p>Ozawa&#x27;s model exists mathematically; is there a physical argument that every such probe and coupling can be engineered, or is this the same question as whether every POVM is realizable?</p></li>
-<li><p>In theories where the system&#x27;s algebra is not $B(\mathcal H)$, such as quantum field theory, does the correspondence between instruments and measurement models survive?</p></li>
+<li><p>In theories where the system&#x27;s algebra is not \(B(\mathcal H)\), such as quantum field theory, does the correspondence between instruments and measurement models survive?</p></li>
 </ol></section>
 <section><h2>Connected problems</h2><ul class="rel">
 <li><a href="../measurement-and-probability/povm-realizable.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Is every POVM realizable?</span><small>Measurement &amp; probability</small></a></li>
@@ -47,13 +47,10 @@
 </ul></section>
 <section><h2>Sources</h2><ol class="srcs">
 <li id="ref-1">Ozawa (1984). <i>Quantum measuring processes of continuous observables</i>. J. Math. Phys. 25, 79 (1984)</li>
-<li id="ref-2">Stinespring (1955). <i>Positive functions on C*-algebras</i>. Proc. Amer. Math. Soc. 6, 211 (1955)</li>
+<li id="ref-2">Stinespring (1955). <i>Positive functions on \(C^*\)-algebras</i>. Proc. Amer. Math. Soc. 6, 211 (1955)</li>
 <li id="ref-3">Choi (1975). <i>Completely positive linear maps on complex matrices</i>. Linear Algebra Appl. 10, 285 (1975)</li>
 <li id="ref-4">Pechukas (1994). <i>Reduced dynamics need not be completely positive</i>. Phys. Rev. Lett. 73, 1060 (1994)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

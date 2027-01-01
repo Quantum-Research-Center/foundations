@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,10 +22,10 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Popescu and Rohrlich asked whether relativistic causality, in the form of no-signalling, explains the Tsirelson bound. The PR box is the bipartite correlation $p(ab|xy)=1/2$ if $a\oplus b=xy$ and $0$ otherwise, with binary inputs and outputs.</p>
+<p class="lede">Popescu and Rohrlich asked whether relativistic causality, in the form of no-signalling, explains the Tsirelson bound. The PR box is the bipartite correlation \(p(ab|xy)=1/2\) if \(a\oplus b=xy\) and \(0\) otherwise, with binary inputs and outputs.</p>
 <p class="note"><span class="lbl">The question behind it</span> Entanglement and nonlocality (<a href="../../questions.md">questions.md</a>, section 8)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>The PR box is no-signalling, yet achieves the algebraic maximum $S=4$ of CHSH, so no-signalling alone does not imply the Tsirelson bound.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>The PR box is no-signalling, yet achieves the algebraic maximum \(S=4\) of CHSH, so no-signalling alone does not imply the Tsirelson bound.<sup><a href="#ref-1">[1]</a></sup></li>
 <li>The no-signalling correlations form a polytope whose non-local extreme points in the two-input two-output scenario are PR boxes up to relabelling; generalized probabilistic theories such as boxworld take them as physical.<sup><a href="#ref-2">[2]</a></sup></li>
 <li>If PR boxes were available, every Boolean function in communication complexity could be computed with one bit of communication.<sup><a href="#ref-3">[3]</a></sup></li>
 <li>Several principles proposed to rule out PR boxes, such as information causality and macroscopic locality, do exclude them, but do not single out the quantum set.<sup><a href="#ref-4">[4]</a></sup><sup><a href="#ref-5">[5]</a></sup><sup><a href="#ref-6">[6]</a></sup></li>
@@ -42,7 +42,7 @@
 <li><a href="../composition-and-correlation/macro-locality.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Macroscopic locality</span><small>Composition &amp; correlation</small></a></li>
 <li><a href="../composition-and-correlation/comm-complexity.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Trivial communication complexity</span><small>Composition &amp; correlation</small></a></li>
 <li><a href="../composition-and-correlation/almost-quantum.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-3.2,-3.2L3.2,3.2M3.2,-3.2L-3.2,3.2" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg><span>Almost-quantum correlations</span><small>Composition &amp; correlation</small></a></li>
-<li><a href="../composition-and-correlation/why-tsirelson.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Why 2√2?</span><small>Composition &amp; correlation</small></a></li>
+<li><a href="../composition-and-correlation/why-tsirelson.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Why \(2\sqrt{2}\)?</span><small>Composition &amp; correlation</small></a></li>
 <li><a href="../reconstructions-and-tests/reversibility.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Is continuous reversibility needed?</span><small>Reconstructions &amp; tests</small></a></li>
 <li><a href="../reconstructions-and-tests/gpt.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Generalized probabilistic theories</span><small>Reconstructions &amp; tests</small></a></li>
 </ul></section>
@@ -55,8 +55,5 @@
 <li id="ref-6">Navascués, Guryanova, Hoban &amp; Acín (2015). <i>Almost quantum correlations</i>. Nat. Commun. 6, 6288 (2015)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

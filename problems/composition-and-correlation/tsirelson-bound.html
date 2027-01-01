@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -17,24 +17,24 @@
 <header class="mast wrap">
 <div class="eyebrow">Composition &amp; correlation</div>
 <h1>Tsirelson bound</h1>
-<p class="claim">Quantum CHSH correlations reach at most 2√2.<sup><a href="#ref-1">[1]</a></sup></p>
+<p class="claim">Quantum CHSH correlations reach at most \(2\sqrt{2}\).<sup><a href="#ref-1">[1]</a></sup></p>
 <div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">In the CHSH scenario two parties each choose one of two $\pm1$-valued measurements; with $S=\langle A_0B_0\rangle+\langle A_0B_1\rangle+\langle A_1B_0\rangle-\langle A_1B_1\rangle$, local hidden-variable models give $|S|\le2$ and no-signalling allows up to 4. Tsirelson asked for the maximum over quantum strategies.</p>
+<p class="lede">In the CHSH scenario two parties each choose one of two \(\pm1\)-valued measurements; with \(S=\langle A_0B_0\rangle+\langle A_0B_1\rangle+\langle A_1B_0\rangle-\langle A_1B_1\rangle\), local hidden-variable models give \(|S|\le2\) and no-signalling allows up to 4. Tsirelson asked for the maximum over quantum strategies.</p>
 <p class="note"><span class="lbl">The question behind it</span> Entanglement and nonlocality (<a href="../../questions.md">questions.md</a>, section 8)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>Tsirelson proved that quantum correlations satisfy $|S|\le2\sqrt2$, attained by a maximally entangled two-qubit state with suitably chosen measurements.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>A short proof uses the operator identity $C^2=4I-[A_0,A_1]\otimes[B_0,B_1]$ for the CHSH operator $C$, giving $\|C\|\le2\sqrt2$; the bound holds in both tensor-product and commuting-operator models.</li>
-<li>Maximal violation self-tests the state and measurements: any strategy achieving $2\sqrt2$ is equivalent, up to local isometries, to the singlet with anticommuting Pauli observables.</li>
+<li>Tsirelson proved that quantum correlations satisfy \(|S|\le2\sqrt2\), attained by a maximally entangled two-qubit state with suitably chosen measurements.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>A short proof uses the operator identity \(C^2=4I-[A_0,A_1]\otimes[B_0,B_1]\) for the CHSH operator \(C\), giving \(\|C\|\le2\sqrt2\); the bound holds in both tensor-product and commuting-operator models.</li>
+<li>Maximal violation self-tests the state and measurements: any strategy achieving \(2\sqrt2\) is equivalent, up to local isometries, to the singlet with anticommuting Pauli observables.</li>
 <li>Loophole-free experiments violate the local bound of 2, consistent with the quantum prediction and not with local hidden variables.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-3">[3]</a></sup></li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>It describes the bound but not why nature stops there.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
 <li><p>Why does the bound equal the value attained by qubits, and why do larger systems not help in this scenario?</p></li>
 <li><p>Is the Tsirelson bound a consequence of the Hilbert-space inner product, of the complex field, or of something weaker shared with the almost-quantum set?</p></li>
-<li><p>How tight are experimental upper bounds on $S$, and could a slight excess over $2\sqrt2$ be detected at all?</p></li>
+<li><p>How tight are experimental upper bounds on \(S\), and could a slight excess over \(2\sqrt2\) be detected at all?</p></li>
 </ol></section>
 <section><h2>Connected problems</h2><ul class="rel">
 <li><a href="../numbers-and-spaces/dimension-witness.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Device-independent dimension</span><small>Numbers &amp; spaces</small></a></li>
@@ -48,8 +48,5 @@
 <li id="ref-3">Bell (1964). <i>On the Einstein Podolsky Rosen paradox</i>. Physics 1, 195 (1964)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

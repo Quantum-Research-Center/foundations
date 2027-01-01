@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,10 +22,10 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Broadcasting generalises cloning to mixed states: a map $\rho\mapsto\sigma_{AB}$ broadcasts $\rho$ if both marginals of $\sigma_{AB}$ equal $\rho$, without requiring a product state. The question is which sets of mixed states admit a single channel that broadcasts each of them.</p>
+<p class="lede">Broadcasting generalises cloning to mixed states: a map \(\rho\mapsto\sigma_{AB}\) broadcasts \(\rho\) if both marginals of \(\sigma_{AB}\) equal \(\rho\), without requiring a product state. The question is which sets of mixed states admit a single channel that broadcasts each of them.</p>
 <p class="note"><span class="lbl">The question behind it</span> Information and entropy (<a href="../../questions.md">questions.md</a>, section 10)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>Two density operators $\rho_0,\rho_1$ can be broadcast by a single channel if and only if they commute.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Two density operators \(\rho_0,\rho_1\) can be broadcast by a single channel if and only if they commute.<sup><a href="#ref-1">[1]</a></sup></li>
 <li>Commuting states can be broadcast by measuring in a common eigenbasis and preparing two copies of the outcome, which is essentially classical copying.<sup><a href="#ref-1">[1]</a></sup></li>
 <li>For pure states broadcasting reduces to cloning, so the theorem contains no-cloning as a special case.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></li>
 <li>Broadcasting restrictions have been extended beyond quantum theory: in generalised probabilistic theories, universal broadcasting is possible only when the theory is classical.</li>
@@ -45,8 +45,5 @@
 <li id="ref-2">Wootters &amp; Zurek (1982). <i>A single quantum cannot be cloned</i>. Nature 299, 802 (1982)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

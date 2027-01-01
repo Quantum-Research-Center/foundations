@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,12 +22,12 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">A source emits states $\rho_x$ with probability $p_x$ independently and identically. At what rate, in qubits per symbol, can sequences of $n$ outputs be encoded and decoded with average fidelity tending to one as $n\to\infty$? Schumacher&#x27;s theorem identifies this optimal rate with the von Neumann entropy $S(\rho)$ of the average state $\rho=\sum_xp_x\rho_x$ for pure-state ensembles.</p>
+<p class="lede">A source emits states \(\rho_x\) with probability \(p_x\) independently and identically. At what rate, in qubits per symbol, can sequences of \(n\) outputs be encoded and decoded with average fidelity tending to one as \(n\to\infty\)? Schumacher&#x27;s theorem identifies this optimal rate with the von Neumann entropy \(S(\rho)\) of the average state \(\rho=\sum_xp_x\rho_x\) for pure-state ensembles.</p>
 <p class="note"><span class="lbl">The question behind it</span> Information and entropy (<a href="../../questions.md">questions.md</a>, section 10)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>For an i.i.d. source of pure states with average state $\rho$, compression at any rate $R&gt;S(\rho)$ is achievable via the typical subspace, and any rate $R&lt;S(\rho)$ leads to fidelity bounded away from one.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>The result is asymptotic. For a single use, or finitely many, the optimal compression length is governed by smooth min- and max-entropies, which converge to $S(\rho)$ per copy only in the i.i.d. limit.<sup><a href="#ref-2">[2]</a></sup></li>
-<li>For mixed-state ensembles the optimal rate can be strictly smaller than $S(\rho)$ and depends on whether the encoder knows the classical label (visible coding) or only the state (blind coding).</li>
+<li>For an i.i.d. source of pure states with average state \(\rho\), compression at any rate \(R&gt;S(\rho)\) is achievable via the typical subspace, and any rate \(R&lt;S(\rho)\) leads to fidelity bounded away from one.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>The result is asymptotic. For a single use, or finitely many, the optimal compression length is governed by smooth min- and max-entropies, which converge to \(S(\rho)\) per copy only in the i.i.d. limit.<sup><a href="#ref-2">[2]</a></sup></li>
+<li>For mixed-state ensembles the optimal rate can be strictly smaller than \(S(\rho)\) and depends on whether the encoder knows the classical label (visible coding) or only the state (blind coding).</li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>Asymptotic; one-shot rates differ.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
@@ -45,8 +45,5 @@
 <li id="ref-2">Renner (2005). <a href="https://arxiv.org/abs/quant-ph/0512258" target="_blank" rel="noopener"><i>Security of quantum key distribution (PhD thesis)</i></a>. ETH Zurich; arXiv:quant-ph/0512258</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

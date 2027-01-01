@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,20 +22,20 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">How can one decide whether a linear map $\Phi:M_n\to M_m$ is completely positive, i.e. $\mathrm{id}_k\otimes\Phi$ is positive for every $k$? Choi&#x27;s theorem reduces this infinite family of conditions to the positivity of one matrix, $C_\Phi=\sum_{ij}E_{ij}\otimes\Phi(E_{ij})$, where $E_{ij}$ are the matrix units.</p>
+<p class="lede">How can one decide whether a linear map \(\Phi:M_n\to M_m\) is completely positive, i.e. \(\mathrm{id}_k\otimes\Phi\) is positive for every \(k\)? Choi&#x27;s theorem reduces this infinite family of conditions to the positivity of one matrix, \(C_\Phi=\sum_{ij}E_{ij}\otimes\Phi(E_{ij})\), where \(E_{ij}\) are the matrix units.</p>
 <p class="note"><span class="lbl">The question behind it</span> Dynamics and channels (<a href="../../questions.md">questions.md</a>, section 9)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>$\Phi$ is completely positive if and only if $C_\Phi\ge0$, which is equivalent to $\mathrm{id}_n\otimes\Phi$ being positive; checking ancilla dimension $k=n$ suffices. Diagonalising $C_\Phi$ gives a Kraus decomposition $\Phi(X)=\sum_i K_iXK_i^*$ with at most $nm$ operators.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>\(\Phi\) is completely positive if and only if \(C_\Phi\ge0\), which is equivalent to \(\mathrm{id}_n\otimes\Phi\) being positive; checking ancilla dimension \(k=n\) suffices. Diagonalising \(C_\Phi\) gives a Kraus decomposition \(\Phi(X)=\sum_i K_iXK_i^*\) with at most \(nm\) operators.<sup><a href="#ref-1">[1]</a></sup></li>
 <li>Positivity alone is strictly weaker: the transpose map is positive but not completely positive, and applying it to one half of an entangled state can produce a non-positive operator. This is the basis of the Peres–Horodecki separability criterion.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-3">[3]</a></sup></li>
-<li>A state on $\mathbb{C}^n\otimes\mathbb{C}^m$ is separable if and only if it stays positive under $\mathrm{id}\otimes\Phi$ for every positive map $\Phi$, so the full structure of positive but not completely positive maps is equivalent to the separability problem, which is NP-hard in general.<sup><a href="#ref-3">[3]</a></sup><sup><a href="#ref-4">[4]</a></sup></li>
-<li>The correspondence $\Phi\mapsto C_\Phi$ is a linear bijection between maps and bipartite operators; trace preservation corresponds to $\operatorname{tr}_2C_\Phi=I$, so channels correspond to positive operators with a fixed partial trace.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>A state on \(\mathbb{C}^n\otimes\mathbb{C}^m\) is separable if and only if it stays positive under \(\mathrm{id}\otimes\Phi\) for every positive map \(\Phi\), so the full structure of positive but not completely positive maps is equivalent to the separability problem, which is NP-hard in general.<sup><a href="#ref-3">[3]</a></sup><sup><a href="#ref-4">[4]</a></sup></li>
+<li>The correspondence \(\Phi\mapsto C_\Phi\) is a linear bijection between maps and bipartite operators; trace preservation corresponds to \(\operatorname{tr}_2C_\Phi=I\), so channels correspond to positive operators with a fixed partial trace.<sup><a href="#ref-1">[1]</a></sup></li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>It characterises CP maps; it does not say why physical maps must be CP.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
 <li><p>Complete positivity is justified by allowing an arbitrary uncorrelated ancilla; if no such ancilla exists in a given situation, what replaces it as the physical constraint?</p></li>
 <li><p>Why should the matrix-unit basis play any role, and what is the basis-independent physical content of the Choi matrix?</p></li>
 <li><p>Is there a physical, rather than mathematical, reason why the ancilla dimension needed to detect non-complete positivity equals the input dimension?</p></li>
-<li><p>In infinite dimensions or for C*-algebras without a trace, what plays the role of the Choi matrix and what fails?</p></li>
+<li><p>In infinite dimensions or for \(C^*\)-algebras without a trace, what plays the role of the Choi matrix and what fails?</p></li>
 </ol></section>
 <section><h2>Connected problems</h2><ul class="rel">
 <li><a href="../measurement-and-probability/instruments.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>CP instruments = models</span><small>Measurement &amp; probability</small></a></li>
@@ -51,8 +51,5 @@
 <li id="ref-4">Gurvits (2003). <i>Classical deterministic complexity of Edmonds&#x27; problem and quantum entanglement</i>. Proc. STOC 2003, 10</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

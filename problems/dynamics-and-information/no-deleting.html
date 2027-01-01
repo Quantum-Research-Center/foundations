@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,12 +22,12 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Given two copies of an unknown state $|\psi\rangle|\psi\rangle$ and an ancilla $|A\rangle$, is there a unitary that outputs $|\psi\rangle|0\rangle|A_\psi\rangle$ for all $|\psi\rangle$, i.e. deletes one copy against the other? Pati and Braunstein show this is impossible in the sense that the information cannot be destroyed, only moved.</p>
+<p class="lede">Given two copies of an unknown state \(|\psi\rangle|\psi\rangle\) and an ancilla \(|A\rangle\), is there a unitary that outputs \(|\psi\rangle|0\rangle|A_\psi\rangle\) for all \(|\psi\rangle\), i.e. deletes one copy against the other? Pati and Braunstein show this is impossible in the sense that the information cannot be destroyed, only moved.</p>
 <p class="note"><span class="lbl">The question behind it</span> Information and entropy (<a href="../../questions.md">questions.md</a>, section 10)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>For any unitary that achieves $|\psi\rangle|\psi\rangle|A\rangle\mapsto|\psi\rangle|0\rangle|A_\psi\rangle$ for all $|\psi\rangle$, the ancilla state $|A_\psi\rangle$ must contain $|\psi\rangle$ up to a fixed isometry, so the second copy is swapped into the ancilla rather than deleted.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>For any unitary that achieves \(|\psi\rangle|\psi\rangle|A\rangle\mapsto|\psi\rangle|0\rangle|A_\psi\rangle\) for all \(|\psi\rangle\), the ancilla state \(|A_\psi\rangle\) must contain \(|\psi\rangle\) up to a fixed isometry, so the second copy is swapped into the ancilla rather than deleted.<sup><a href="#ref-1">[1]</a></sup></li>
 <li>The result is a consequence of linearity and unitarity, and can be viewed as a time-reversed dual of no-cloning.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></li>
-<li>No-deleting does not conflict with Landauer erasure: a single system can be reset to $|0\rangle$ by an irreversible channel that dumps its state into an environment, at a thermodynamic cost.<sup><a href="#ref-3">[3]</a></sup></li>
+<li>No-deleting does not conflict with Landauer erasure: a single system can be reset to \(|0\rangle\) by an irreversible channel that dumps its state into an environment, at a thermodynamic cost.<sup><a href="#ref-3">[3]</a></sup></li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>It is a consequence of linearity and unitarity.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
@@ -46,8 +46,5 @@
 <li id="ref-3">Landauer (1961). <i>Irreversibility and heat generation in the computing process</i>. IBM J. Res. Dev. 5, 183 (1961)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

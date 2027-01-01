@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,11 +22,11 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">For a separable infinite-dimensional Hilbert space $\mathcal H$, a state on $B(\mathcal H)$ is a positive linear functional $\omega$ with $\omega(I)=1$. Normal states are those of the form $\omega(A)=\operatorname{tr}(\rho A)$ for a density operator $\rho$; singular states are states with no normal part. The problem is whether singular states have any operational meaning, or whether restricting to normal states is a physically justified but unstated assumption.</p>
+<p class="lede">For a separable infinite-dimensional Hilbert space \(\mathcal H\), a state on \(B(\mathcal H)\) is a positive linear functional \(\omega\) with \(\omega(I)=1\). Normal states are those of the form \(\omega(A)=\operatorname{tr}(\rho A)\) for a density operator \(\rho\); singular states are states with no normal part. The problem is whether singular states have any operational meaning, or whether restricting to normal states is a physically justified but unstated assumption.</p>
 <p class="note"><span class="lbl">The question behind it</span> States (<a href="../../questions.md">questions.md</a>, section 4)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>Every state on $B(\mathcal H)$ decomposes uniquely as a convex combination of a normal and a singular state, and a singular state vanishes on every compact operator, in particular on every finite-rank projection. So a singular state assigns probability zero to every finite-dimensional subspace while still giving total probability one.</li>
-<li>Normal states correspond to countably additive probability measures on the projection lattice; this is the infinite-dimensional content of Gleason&#x27;s theorem (for $\dim\mathcal H\ge 3$). Singular states correspond to finitely but not countably additive measures.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Every state on \(B(\mathcal H)\) decomposes uniquely as a convex combination of a normal and a singular state, and a singular state vanishes on every compact operator, in particular on every finite-rank projection. So a singular state assigns probability zero to every finite-dimensional subspace while still giving total probability one.</li>
+<li>Normal states correspond to countably additive probability measures on the projection lattice; this is the infinite-dimensional content of Gleason&#x27;s theorem (for \(\dim\mathcal H\ge 3\)). Singular states correspond to finitely but not countably additive measures.<sup><a href="#ref-1">[1]</a></sup></li>
 <li>Singular states exist by the Hahn–Banach theorem or nonprincipal ultrafilters and cannot be written down explicitly; their existence depends on choice-type principles beyond ZF set theory.</li>
 <li>Idealised objects such as exact position or momentum eigenstates have no normal realisation but can be represented as states on suitable algebras, which is one candidate physical role for non-normal states.</li>
 </ul></section>
@@ -44,8 +44,5 @@
 <li id="ref-1">Gleason (1957). <i>Measures on the closed subspaces of a Hilbert space</i>. J. Math. Mech. 6, 885 (1957)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

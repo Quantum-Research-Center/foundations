@@ -55,3 +55,5 @@ footer{padding-block:20px 36px;color:var(--muted);font-size:12px}
 .list a span{color:var(--muted)}
 .list a b{color:var(--ink)}
 .list a:hover b{color:var(--accent)}
+/* A formula wider than a narrow screen scrolls in its own line (the class is set by the site's MathJax configuration) */
+.wide-inline{display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden}

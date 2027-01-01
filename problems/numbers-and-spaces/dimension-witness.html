@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,13 +22,13 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Can the Hilbert-space dimension of an unknown system be certified from observed statistics alone, without trusting the devices that prepare and measure it? A dimension witness is a linear function of the observed probabilities whose maximum over d-dimensional systems is below its maximum over higher-dimensional ones. The question is what can be certified and under which assumptions.</p>
+<p class="lede">Can the Hilbert-space dimension of an unknown system be certified from observed statistics alone, without trusting the devices that prepare and measure it? A dimension witness is a linear function of the observed probabilities whose maximum over \(d\)-dimensional systems is below its maximum over higher-dimensional ones. The question is what can be certified and under which assumptions.</p>
 <p class="note"><span class="lbl">The question behind it</span> Vector spaces and Hilbert spaces (<a href="../../questions.md">questions.md</a>, section 2)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
 <li>Gallego, Brunner, Hadley and Acín introduced device-independent dimension witnesses in the prepare-and-measure scenario. They distinguish classical from quantum systems of the same dimension, as well as different dimensions.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>Witnesses give lower bounds only: high-dimensional systems can always reproduce low-dimensional statistics, so an observed value can never prove that the dimension is at most d.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Witnesses give lower bounds only: high-dimensional systems can always reproduce low-dimensional statistics, so an observed value can never prove that the dimension is at most \(d\).<sup><a href="#ref-1">[1]</a></sup></li>
 <li>In Bell scenarios, the Tsirelson bound and its generalizations relate maximal violations to the structure of the shared state. Some correlations can only be approached, not reached, in finite dimensions.<sup><a href="#ref-2">[2]</a></sup></li>
-<li>MIP* = RE implies that the closure of finite-dimensional tensor-product correlations is strictly smaller than the commuting-operator set. There are therefore nonlocal games whose optimal quantum value needs unbounded dimension to approach.<sup><a href="#ref-3">[3]</a></sup></li>
+<li>\(\mathrm{MIP}^*=\mathrm{RE}\) implies that the closure of finite-dimensional tensor-product correlations is strictly smaller than the commuting-operator set. There are therefore nonlocal games whose optimal quantum value needs unbounded dimension to approach.<sup><a href="#ref-3">[3]</a></sup></li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>Only lower bounds; upper bounds need further assumptions.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
@@ -38,17 +38,14 @@
 <li><p>Could dimension witnesses distinguish real from complex quantum systems of the same dimension?</p></li>
 </ol></section>
 <section><h2>Connected problems</h2><ul class="rel">
-<li><a href="../composition-and-correlation/mip-re.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><rect x="-3.2" y="-3.2" width="6.4" height="6.4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>MIP* = RE</span><small>Composition &amp; correlation</small></a></li>
+<li><a href="../composition-and-correlation/mip-re.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><rect x="-3.2" y="-3.2" width="6.4" height="6.4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>\(\mathrm{MIP}^*=\mathrm{RE}\)</span><small>Composition &amp; correlation</small></a></li>
 <li><a href="../composition-and-correlation/tsirelson-bound.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Tsirelson bound</span><small>Composition &amp; correlation</small></a></li>
 </ul></section>
 <section><h2>Sources</h2><ol class="srcs">
 <li id="ref-1">Gallego, Brunner, Hadley &amp; Acín (2010). <i>Device-independent tests of classical and quantum dimensions</i>. Phys. Rev. Lett. 105, 230501 (2010)</li>
 <li id="ref-2">Cirel&#x27;son (Tsirelson) (1980). <i>Quantum generalizations of Bell&#x27;s inequality</i>. Lett. Math. Phys. 4, 93 (1980)</li>
-<li id="ref-3">Ji, Natarajan, Vidick, Wright &amp; Yuen (2020). <a href="https://arxiv.org/abs/2001.04383" target="_blank" rel="noopener"><i>MIP* = RE</i></a>. arXiv:2001.04383</li>
+<li id="ref-3">Ji, Natarajan, Vidick, Wright &amp; Yuen (2020). <a href="https://arxiv.org/abs/2001.04383" target="_blank" rel="noopener"><i>\(\mathrm{MIP}^*=\mathrm{RE}\)</i></a>. arXiv:2001.04383</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

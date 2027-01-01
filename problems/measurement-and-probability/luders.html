@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,12 +22,12 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">For a sharp observable $A=\sum_a aP_a$ with outcome $a$, the Lüders rule updates $\rho\mapsto P_a\rho P_a/\operatorname{tr}(\rho P_a)$. Is this a law of physics, a rule for updating knowledge, or one convention among many? Which conditions on a measurement single it out, and what replaces it for POVMs?</p>
+<p class="lede">For a sharp observable \(A=\sum_a aP_a\) with outcome \(a\), the Lüders rule updates \(\rho\mapsto P_a\rho P_a/\operatorname{tr}(\rho P_a)\). Is this a law of physics, a rule for updating knowledge, or one convention among many? Which conditions on a measurement single it out, and what replaces it for POVMs?</p>
 <p class="note"><span class="lbl">The question behind it</span> Measurement and the Born rule (<a href="../../questions.md">questions.md</a>, section 6)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
 <li>Lüders replaced von Neumann&#x27;s rule for degenerate eigenvalues, which required choosing a basis of the eigenspace, by projection onto the whole eigenspace; for nondegenerate observables the two coincide.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>For a discrete sharp observable, the Lüders instrument is characterized as the unique ideal measurement: one that leaves the state unchanged whenever the outcome is certain. It is also repeatable and does not disturb observables that commute with $A$.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>For a POVM the update is not fixed by the effects: any instrument implementing $\{E_x\}$ has the form $\rho\mapsto\sum_k K_{x,k}\rho K_{x,k}^\dagger$ with $\sum_k K_{x,k}^\dagger K_{x,k}=E_x$, so the generalized Lüders map $\sqrt{E_x}\rho\sqrt{E_x}$ is one choice among many, and it is generally not repeatable.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-3">[3]</a></sup></li>
+<li>For a discrete sharp observable, the Lüders instrument is characterized as the unique ideal measurement: one that leaves the state unchanged whenever the outcome is certain. It is also repeatable and does not disturb observables that commute with \(A\).<sup><a href="#ref-1">[1]</a></sup></li>
+<li>For a POVM the update is not fixed by the effects: any instrument implementing \(\{E_x\}\) has the form \(\rho\mapsto\sum_k K_{x,k}\rho K_{x,k}^\dagger\) with \(\sum_k K_{x,k}^\dagger K_{x,k}=E_x\), so the generalized Lüders map \(\sqrt{E_x}\rho\sqrt{E_x}\) is one choice among many, and it is generally not repeatable.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-3">[3]</a></sup></li>
 <li>On the Bayesian reading, the Lüders rule plays the role of conditioning on an outcome, so its status as a law or as belief revision depends on the reading of the quantum state.<sup><a href="#ref-4">[4]</a></sup></li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>For general measurements the update is not fixed by the observable alone.</p></section>
@@ -46,13 +46,10 @@
 </ul></section>
 <section><h2>Sources</h2><ol class="srcs">
 <li id="ref-1">Lüders (1951). <i>Über die Zustandsänderung durch den Meßprozeß</i>. Ann. Phys. 8, 322 (1951)</li>
-<li id="ref-2">Stinespring (1955). <i>Positive functions on C*-algebras</i>. Proc. Amer. Math. Soc. 6, 211 (1955)</li>
+<li id="ref-2">Stinespring (1955). <i>Positive functions on \(C^*\)-algebras</i>. Proc. Amer. Math. Soc. 6, 211 (1955)</li>
 <li id="ref-3">Ozawa (1984). <i>Quantum measuring processes of continuous observables</i>. J. Math. Phys. 25, 79 (1984)</li>
 <li id="ref-4">Caves, Fuchs &amp; Schack (2002). <i>Quantum probabilities as Bayesian probabilities</i>. Phys. Rev. A 65, 022305 (2002)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

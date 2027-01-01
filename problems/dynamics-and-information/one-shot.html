@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -26,8 +26,8 @@
 <p class="note"><span class="lbl">The question behind it</span> Information and entropy (<a href="../../questions.md">questions.md</a>, section 10)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
 <li>Renner introduced smooth min- and max-entropies, which characterise one-shot tasks such as privacy amplification (extractable randomness given quantum side information) and compression, up to small error terms.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>The quantum asymptotic equipartition property states that $\frac1nH_{\min}^\varepsilon(A^n|B^n)$ and $\frac1nH_{\max}^\varepsilon(A^n|B^n)$ converge to $S(A|B)$ for i.i.d. states, recovering von Neumann entropies as a limit.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>In hypothesis testing, the optimal type-II error exponent for i.i.d. states is the relative entropy $D(\rho\|\sigma)$ (quantum Stein&#x27;s lemma), with a strong converse; one-shot versions use the hypothesis-testing relative entropy.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-3">[3]</a></sup></li>
+<li>The quantum asymptotic equipartition property states that \(\frac1nH_{\min}^\varepsilon(A^n|B^n)\) and \(\frac1nH_{\max}^\varepsilon(A^n|B^n)\) converge to \(S(A|B)\) for i.i.d. states, recovering von Neumann entropies as a limit.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>In hypothesis testing, the optimal type-II error exponent for i.i.d. states is the relative entropy \(D(\rho\|\sigma)\) (quantum Stein&#x27;s lemma), with a strong converse; one-shot versions use the hypothesis-testing relative entropy.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-3">[3]</a></sup></li>
 <li>Many families of quantum Rényi divergences have been introduced, and identifying which family is operationally relevant in which task is ongoing work.</li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>How the many entropies fit together is still being worked out.</p></section>
@@ -47,8 +47,5 @@
 <li id="ref-3">Ogawa &amp; Nagaoka (2000). <i>Strong converse and Stein&#x27;s lemma in quantum hypothesis testing</i>. IEEE Trans. Inf. Theory 46, 2428 (2000)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

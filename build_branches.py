@@ -53,7 +53,7 @@ def render(branch):
 
 def main():
     names = branches()
-    out = [HEAD.format(title="Active branches · Quantum foundations", css="../problems/style.css", root="../", extra=""),
+    out = [HEAD.format(title="Active branches · Quantum foundations", css="../problems/style.css", root="../"),
            '<nav class="crumbs wrap">' + LOGO + '<a href="../index.html">← Back to the map</a></nav>',
            '<header class="mast wrap"><div class="eyebrow">Frontier map · Mathematical foundations of quantum information</div>'
            '<h1>Active branches</h1><p class="claim">Work in progress in the repository. Each branch is a '

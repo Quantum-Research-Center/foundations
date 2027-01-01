@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,18 +22,18 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">On the open probability simplex in $\mathbb{R}^n$, consider Riemannian metrics, one for each $n$, that are invariant under Markov embeddings (congruent embeddings by stochastic maps) and hence contract under stochastic maps. Which metrics have this property?</p>
+<p class="lede">On the open probability simplex in \(\mathbb{R}^n\), consider Riemannian metrics, one for each \(n\), that are invariant under Markov embeddings (congruent embeddings by stochastic maps) and hence contract under stochastic maps. Which metrics have this property?</p>
 <p class="note"><span class="lbl">The question behind it</span> Inner product, norm, and distance (<a href="../../questions.md">questions.md</a>, section 3)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>Čencov&#x27;s theorem: up to an overall constant, the Fisher information metric $g(p)(u,v)=\sum_i u_iv_i/p_i$ is the unique such family of metrics.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>The Fisher metric is the Hessian of the Kullback–Leibler divergence at coinciding arguments, its geodesic distance is twice the arc-cosine of the Bhattacharyya coefficient (the Fisher–Rao distance, a spherical distance after the map $p\mapsto\sqrt p$), and it gives the Cramér–Rao bound on unbiased estimators.</li>
+<li>Čencov&#x27;s theorem: up to an overall constant, the Fisher information metric \(g(p)(u,v)=\sum_i u_iv_i/p_i\) is the unique such family of metrics.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>The Fisher metric is the Hessian of the Kullback–Leibler divergence at coinciding arguments, its geodesic distance is twice the arc-cosine of the Bhattacharyya coefficient (the Fisher–Rao distance, a spherical distance after the map \(p\mapsto\sqrt p\)), and it gives the Cramér–Rao bound on unbiased estimators.</li>
 <li>The quantum analogue fails: restricting the quantum question to commuting states recovers the Fisher metric, but on noncommuting states infinitely many monotone metrics exist.<sup><a href="#ref-2">[2]</a></sup></li>
 <li>Uniqueness has been extended beyond finite sample spaces by later work, but the infinite-dimensional statement requires additional care about which statistical models and maps are allowed.</li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>The quantum analogue has no unique answer; that is the puzzle.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
-<li><p>Čencov needs invariance for all $n$ simultaneously; which quantum assumption plays the role of this tower of embeddings, and is it precisely the failure of that compatibility which allows many quantum metrics?</p></li>
-<li><p>The map $p\mapsto\sqrt p$ sends the Fisher metric to the round sphere: is this the same mechanism that makes $\ell^2$ amplitudes natural, and can that link be made into a derivation?</p></li>
+<li><p>Čencov needs invariance for all \(n\) simultaneously; which quantum assumption plays the role of this tower of embeddings, and is it precisely the failure of that compatibility which allows many quantum metrics?</p></li>
+<li><p>The map \(p\mapsto\sqrt p\) sends the Fisher metric to the round sphere: is this the same mechanism that makes \(\ell^2\) amplitudes natural, and can that link be made into a derivation?</p></li>
 <li><p>If one adds a quantum requirement such as monotonicity under all channels together with compatibility with purification, does a Čencov-type uniqueness theorem come back?</p></li>
 <li><p>Is the Fisher metric privileged because of Markov invariance, or because of its role in asymptotic estimation, and do these two justifications part ways in the quantum case?</p></li>
 </ol></section>
@@ -46,8 +46,5 @@
 <li id="ref-2">Petz (1996). <i>Monotone metrics on matrix spaces</i>. Linear Algebra Appl. 244, 81 (1996)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,12 +22,12 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Given the density matrix of a bipartite state on $\mathbb C^{d_A}\otimes\mathbb C^{d_B}$, decide whether it lies in the convex hull of product states. The precise problem is a weak membership problem: decide separability up to a stated precision $\varepsilon$, with complexity measured in the dimensions and $\log(1/\varepsilon)$.</p>
+<p class="lede">Given the density matrix of a bipartite state on \(\mathbb C^{d_A}\otimes\mathbb C^{d_B}\), decide whether it lies in the convex hull of product states. The precise problem is a weak membership problem: decide separability up to a stated precision \(\varepsilon\), with complexity measured in the dimensions and \(\log(1/\varepsilon)\).</p>
 <p class="note"><span class="lbl">The question behind it</span> Entanglement and nonlocality (<a href="../../questions.md">questions.md</a>, section 8)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
 <li>Gurvits proved that the weak membership problem for separable states is NP-hard when the precision is exponentially small in the dimension.<sup><a href="#ref-1">[1]</a></sup></li>
 <li>NP-hardness was later extended to inverse-polynomial precision (Gharibian), so hardness is not merely an artefact of exponentially fine accuracy.</li>
-<li>In $2\otimes2$ and $2\otimes3$ the problem is easy: the positive-partial-transpose test is necessary and sufficient.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-3">[3]</a></sup></li>
+<li>In \(2\otimes2\) and \(2\otimes3\) the problem is easy: the positive-partial-transpose test is necessary and sufficient.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-3">[3]</a></sup></li>
 <li>Complete hierarchies of efficiently checkable tests exist, for example symmetric extensions (Doherty, Parrilo and Spedalieri), and quasipolynomial algorithms exist when distance is measured in weaker norms such as one-way LOCC norms.</li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>Efficient tests exist for special cases.</p></section>
@@ -47,8 +47,5 @@
 <li id="ref-3">Horodecki, Horodecki &amp; Horodecki (1996). <i>Separability of mixed states: necessary and sufficient conditions</i>. Phys. Lett. A 223, 1 (1996)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

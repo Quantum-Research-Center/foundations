@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,20 +22,20 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Given a family $U(t)$, $t\in\mathbb{R}$, of unitaries on a Hilbert space with $U(s+t)=U(s)U(t)$ and $U(0)=I$, when does it have a generator, and what kind of operator is it? Stone&#x27;s theorem answers this under strong continuity, i.e. $t\mapsto U(t)\psi$ continuous for every vector $\psi$, and identifies the generator as a possibly unbounded self-adjoint operator defined on a dense domain.</p>
+<p class="lede">Given a family \(U(t)\), \(t\in\mathbb{R}\), of unitaries on a Hilbert space with \(U(s+t)=U(s)U(t)\) and \(U(0)=I\), when does it have a generator, and what kind of operator is it? Stone&#x27;s theorem answers this under strong continuity, i.e. \(t\mapsto U(t)\psi\) continuous for every vector \(\psi\), and identifies the generator as a possibly unbounded self-adjoint operator defined on a dense domain.</p>
 <p class="note"><span class="lbl">The question behind it</span> Dynamics and channels (<a href="../../questions.md">questions.md</a>, section 9)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>Every strongly continuous one-parameter unitary group has the form $U(t)=e^{-itH}$ for a unique self-adjoint $H$, and conversely every self-adjoint $H$ generates such a group via the spectral theorem. The domain of $H$ is exactly the set of vectors on which $U(t)\psi$ is differentiable at $t=0$.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>On a separable Hilbert space, weak measurability of $t\mapsto U(t)$ already implies strong continuity (von Neumann), so the continuity assumption can be weakened to a measurability assumption but not dropped entirely.</li>
+<li>Every strongly continuous one-parameter unitary group has the form \(U(t)=e^{-itH}\) for a unique self-adjoint \(H\), and conversely every self-adjoint \(H\) generates such a group via the spectral theorem. The domain of \(H\) is exactly the set of vectors on which \(U(t)\psi\) is differentiable at \(t=0\).<sup><a href="#ref-1">[1]</a></sup></li>
+<li>On a separable Hilbert space, weak measurability of \(t\mapsto U(t)\) already implies strong continuity (von Neumann), so the continuity assumption can be weakened to a measurability assumption but not dropped entirely.</li>
 <li>A merely symmetric (Hermitian but not self-adjoint) operator does not generate a unitary group. Its self-adjoint extensions, classified by von Neumann&#x27;s deficiency indices, may be none, one, or many, and different extensions give physically different dynamics, for example different boundary conditions for a particle in a box.</li>
-<li>The theorem is the $\mathbb{R}$ case of a general correspondence: strongly continuous unitary representations of a Lie group are determined by self-adjoint representatives of its Lie algebra on a common dense domain, which is why conserved quantities appear as self-adjoint generators of symmetries.</li>
+<li>The theorem is the \(\mathbb{R}\) case of a general correspondence: strongly continuous unitary representations of a Lie group are determined by self-adjoint representatives of its Lie algebra on a common dense domain, which is why conserved quantities appear as self-adjoint generators of symmetries.</li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>It assumes continuous time and strong continuity.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
-<li><p>If time evolution were only measurable or only defined for rational $t$, which physical predictions would change, if any?</p></li>
+<li><p>If time evolution were only measurable or only defined for rational \(t\), which physical predictions would change, if any?</p></li>
 <li><p>When a Hamiltonian is given as a differential expression on smooth functions, what physical principle, rather than mathematical convenience, selects one self-adjoint extension over another?</p></li>
 <li><p>Is the self-adjointness of the Hamiltonian an independent postulate, or is it fully explained by demanding a strongly continuous unitary group?</p></li>
-<li><p>Does the group law $U(s+t)=U(s)U(t)$ itself encode a hidden assumption of time homogeneity, and what replaces Stone&#x27;s theorem for time-dependent Hamiltonians with unbounded generators?</p></li>
+<li><p>Does the group law \(U(s+t)=U(s)U(t)\) itself encode a hidden assumption of time homogeneity, and what replaces Stone&#x27;s theorem for time-dependent Hamiltonians with unbounded generators?</p></li>
 </ol></section>
 <section><h2>Connected problems</h2><ul class="rel">
 <li><a href="../numbers-and-spaces/ccr-unbounded.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>CCR need unbounded operators</span><small>Numbers &amp; spaces</small></a></li>
@@ -47,8 +47,5 @@
 <li id="ref-1">Stone (1932). <i>On one-parameter unitary groups in Hilbert space</i>. Ann. Math. 33, 643 (1932)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

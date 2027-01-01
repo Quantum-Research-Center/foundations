@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,13 +22,13 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">A pure state of $n$ qubits is specified by $2^n$ complex amplitudes, while $n$ classical bits take $n$ values. Is this exponential description a feature of physical reality (the world tracks that many parameters) or of our representation (a compact calculus for predicting probabilities)? The question bears on psi-ontology, on the source of quantum computational speedups, and on what nature must store.</p>
+<p class="lede">A pure state of \(n\) qubits is specified by \(2^n\) complex amplitudes, while \(n\) classical bits take \(n\) values. Is this exponential description a feature of physical reality (the world tracks that many parameters) or of our representation (a compact calculus for predicting probabilities)? The question bears on psi-ontology, on the source of quantum computational speedups, and on what nature must store.</p>
 <p class="note"><span class="lbl">The question behind it</span> Composite systems and the tensor product (<a href="../../questions.md">questions.md</a>, section 7)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>Holevo&#x27;s bound limits the classical information accessible from $n$ qubits to $n$ bits, so the exponential parameter count cannot be read out directly.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Holevo&#x27;s bound limits the classical information accessible from \(n\) qubits to \(n\) bits, so the exponential parameter count cannot be read out directly.<sup><a href="#ref-1">[1]</a></sup></li>
 <li>Stabilizer circuits on many qubits produce highly entangled states yet are efficiently simulable classically, and circuits with non-negative Wigner functions are too; exponential dimension alone does not yield computational power.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-3">[3]</a></sup></li>
 <li>Under the preparation-independence assumption, the PBR theorem shows that the quantum state must be ontic in any ontological model; Hardy shows that ontological models of even a single qubit require infinitely many ontic states.<sup><a href="#ref-4">[4]</a></sup><sup><a href="#ref-5">[5]</a></sup></li>
-<li>Bernstein and Vazirani show $\mathsf{BQP}\subseteq\mathsf{PSPACE}$, so the exponential state space can be simulated in polynomial space, though apparently not polynomial time.<sup><a href="#ref-6">[6]</a></sup></li>
+<li>Bernstein and Vazirani show \(\mathsf{BQP}\subseteq\mathsf{PSPACE}\), so the exponential state space can be simulated in polynomial space, though apparently not polynomial time.<sup><a href="#ref-6">[6]</a></sup></li>
 <li>Epistemic and QBist readings treat the state as a description of an agent&#x27;s expectations, for which the exponential size is a fact about the calculus, not the world.<sup><a href="#ref-7">[7]</a></sup></li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>Computational advantage hints that it does work; the interpretation is not settled.</p></section>
@@ -59,8 +59,5 @@
 <li id="ref-7">Caves, Fuchs &amp; Schack (2002). <i>Quantum probabilities as Bayesian probabilities</i>. Phys. Rev. A 65, 022305 (2002)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

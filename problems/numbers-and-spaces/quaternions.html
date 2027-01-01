@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,21 +22,21 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Can quantum theory be formulated on Hilbert spaces over the quaternions $\mathbb{H}$, and does it describe composite systems consistently? $\mathbb{H}$ is an associative division algebra but not commutative, so linear maps, eigenvalues and tensor products need care. The question is whether quaternionic theory is a real alternative or is ruled out structurally.</p>
+<p class="lede">Can quantum theory be formulated on Hilbert spaces over the quaternions \(\mathbb{H}\), and does it describe composite systems consistently? \(\mathbb{H}\) is an associative division algebra but not commutative, so linear maps, eigenvalues and tensor products need care. The question is whether quaternionic theory is a real alternative or is ruled out structurally.</p>
 <p class="note"><span class="lbl">The question behind it</span> Scalars: why the complex numbers? (<a href="../../questions.md">questions.md</a>, section 1)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>Solèr&#x27;s theorem: an infinite-dimensional orthomodular space with an infinite orthonormal sequence is a Hilbert space over $\mathbb{R}$, $\mathbb{C}$ or $\mathbb{H}$. Quaternions are therefore one of only three options allowed by the lattice-theoretic route.<sup><a href="#ref-2">[2]</a></sup></li>
+<li>Solèr&#x27;s theorem: an infinite-dimensional orthomodular space with an infinite orthonormal sequence is a Hilbert space over \(\mathbb{R}\), \(\mathbb{C}\) or \(\mathbb{H}\). Quaternions are therefore one of only three options allowed by the lattice-theoretic route.<sup><a href="#ref-2">[2]</a></sup></li>
 <li>The Jordan, von Neumann and Wigner classification of finite-dimensional formally real Jordan algebras includes quaternionic Hermitian matrices as a family of irreducible observable algebras.<sup><a href="#ref-3">[3]</a></sup></li>
-<li>Single-system quaternionic quantum mechanics is well defined and developed in detail by Adler. The trouble is composition: two quaternionic modules have no natural quaternionic tensor product, because $\mathbb{H} \otimes_{\mathbb{R}} \mathbb{H}$ is the matrix algebra $M_4(\mathbb{R})$, not a division algebra.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>Parameter counting shows that quaternionic systems would violate local tomography: the single-system state space has dimension $d(2d-1)$, which does not multiply under composition.<sup><a href="#ref-4">[4]</a></sup></li>
+<li>Single-system quaternionic quantum mechanics is well defined and developed in detail by Adler. The trouble is composition: two quaternionic modules have no natural quaternionic tensor product, because \(\mathbb{H} \otimes_{\mathbb{R}} \mathbb{H}\) is the matrix algebra \(M_4(\mathbb{R})\), not a division algebra.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Parameter counting shows that quaternionic systems would violate local tomography: the single-system state space has dimension \(d(2d-1)\), which does not multiply under composition.<sup><a href="#ref-4">[4]</a></sup></li>
 <li>Composite constructions do exist, but each needs extra structure, for example a preferred complex subfield or composites that are not themselves quaternionic. None is accepted as canonical.<sup><a href="#ref-1">[1]</a></sup></li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>Not proved impossible: restricted constructions of quaternionic composites exist, at a cost.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
 <li><p>Which composition axiom exactly fails for quaternions: associativity, symmetry of the tensor product, or the existence of product states with product statistics?</p></li>
 <li><p>If the composite of two quaternionic systems is allowed to be real or complex, is the resulting theory consistent and empirically distinguishable from complex QT?</p></li>
-<li><p>Do quaternionic theories fit the categorical axioms for Hilbert spaces, or do those axioms rule out $\mathbb{H}$ explicitly?</p></li>
-<li><p>Could quaternionic structure appear only as an effective description, for example for systems with time-reversal symmetry where $T^2 = -1$?</p></li>
+<li><p>Do quaternionic theories fit the categorical axioms for Hilbert spaces, or do those axioms rule out \(\mathbb{H}\) explicitly?</p></li>
+<li><p>Could quaternionic structure appear only as an effective description, for example for systems with time-reversal symmetry where \(T^2 = -1\)?</p></li>
 </ol></section>
 <section><h2>Connected problems</h2><ul class="rel">
 <li><a href="../numbers-and-spaces/local-tomography.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Complex from local tomography</span><small>Numbers &amp; spaces</small></a></li>
@@ -52,8 +52,5 @@
 <li id="ref-4">Hardy &amp; Wootters (2012). <i>Limited holism and real-vector-space quantum theory</i>. Found. Phys. 42, 454 (2012)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,18 +22,18 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Take as events the effects $E$ on $\mathcal H$, operators with $0\le E\le I$, which are the elements of POVMs. Suppose $v$ assigns to each effect a number in $[0,1]$ with $v(I)=1$ and $v(\sum_i E_i)=\sum_i v(E_i)$ whenever $\sum_i E_i\le I$. Must $v(E)=\operatorname{tr}(\rho E)$, and does this hold in every dimension including two?</p>
+<p class="lede">Take as events the effects \(E\) on \(\mathcal H\), operators with \(0\le E\le I\), which are the elements of POVMs. Suppose \(v\) assigns to each effect a number in \([0,1]\) with \(v(I)=1\) and \(v(\sum_i E_i)=\sum_i v(E_i)\) whenever \(\sum_i E_i\le I\). Must \(v(E)=\operatorname{tr}(\rho E)\), and does this hold in every dimension including two?</p>
 <p class="note"><span class="lbl">The question behind it</span> Measurement and the Born rule (<a href="../../questions.md">questions.md</a>, section 6)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>Every such generalized probability measure on the effects of a separable Hilbert space has the form $\operatorname{tr}(\rho E)$ for a unique density operator $\rho$, in any dimension, including $\dim\mathcal H=2$.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>The proof is short: additivity forces $v(qE)=q\,v(E)$ for rational $q$, positivity gives monotonicity and hence real homogeneity, and $v$ extends to a positive linear functional on self-adjoint operators, which in finite dimensions is $\operatorname{tr}(\rho\,\cdot)$. The heavy geometric step of Gleason&#x27;s proof is avoided.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>The result assumes that all effects are physically available as outcomes and that $v(E)$ depends only on $E$ and not on the POVM containing it. Non-contextuality for effects is a stronger assumption than for projections, because an effect sits in far more measurement contexts, so linearity is in effect assumed rather than derived.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></li>
+<li>Every such generalized probability measure on the effects of a separable Hilbert space has the form \(\operatorname{tr}(\rho E)\) for a unique density operator \(\rho\), in any dimension, including \(\dim\mathcal H=2\).<sup><a href="#ref-1">[1]</a></sup></li>
+<li>The proof is short: additivity forces \(v(qE)=q\,v(E)\) for rational \(q\), positivity gives monotonicity and hence real homogeneity, and \(v\) extends to a positive linear functional on self-adjoint operators, which in finite dimensions is \(\operatorname{tr}(\rho\,\cdot)\). The heavy geometric step of Gleason&#x27;s proof is avoided.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>The result assumes that all effects are physically available as outcomes and that \(v(E)\) depends only on \(E\) and not on the POVM containing it. Non-contextuality for effects is a stronger assumption than for projections, because an effect sits in far more measurement contexts, so linearity is in effect assumed rather than derived.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></li>
 <li>In the language of generalized probabilistic theories, the result says states are exactly the normalized positive linear functionals on the effect space; the same argument works in any theory whose effects form a cone in a finite-dimensional ordered vector space.<sup><a href="#ref-3">[3]</a></sup></li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>Assuming POVMs and effect-only dependence already does much of the work.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
 <li><p>If additivity over all POVMs already implies linearity, is the Busch theorem a derivation of the Born rule or a restatement of the assumption that states are linear functionals on effects?</p></li>
-<li><p>Can every effect in $\dim 2$ actually be realized as an outcome by a physical procedure, and if only a subset of effects is realizable, which subsets still force trace form?</p></li>
+<li><p>Can every effect in \(\dim 2\) actually be realized as an outcome by a physical procedure, and if only a subset of effects is realizable, which subsets still force trace form?</p></li>
 <li><p>Does Naimark dilation turn the POVM version back into Gleason&#x27;s projective version on a larger space, and if so why does dimension two cease to be a problem there?</p></li>
 <li><p>What is the weakest form of additivity, for example only over POVMs with at most three outcomes, under which the conclusion still holds?</p></li>
 </ol></section>
@@ -51,8 +51,5 @@
 <li id="ref-3">Barrett (2007). <i>Information processing in generalized probabilistic theories</i>. Phys. Rev. A 75, 032304 (2007)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

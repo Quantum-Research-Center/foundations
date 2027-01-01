@@ -23,3 +23,7 @@ After editing a JSON file, run `python3 build_problems.py`. It rebuilds `problem
 ## Questions to explore
 * Characterize inner product, norm, and distance
 * Which definitions give consistent formulation of quantum mechanics?
+
+## Maths
+
+Formulas and variables in the JSON files are TeX between `\\(` and `\\)` (the backslash is doubled in JSON), and MathJax sets them on every page. The build stops at maths outside TeX.

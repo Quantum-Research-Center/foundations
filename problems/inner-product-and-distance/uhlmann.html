@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,19 +22,19 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">For mixed states, the transition probability $|\langle\phi|\psi\rangle|^2$ must be generalized. Define the fidelity $F(\rho,\sigma)=\left(\operatorname{tr}\sqrt{\sqrt\rho\,\sigma\sqrt\rho}\right)^2$ (some authors use the square root). What is its operational meaning, and which metrics on state space can be built from it?</p>
+<p class="lede">For mixed states, the transition probability \(|\langle\phi|\psi\rangle|^2\) must be generalized. Define the fidelity \(F(\rho,\sigma)=\left(\operatorname{tr}\sqrt{\sqrt\rho\,\sigma\sqrt\rho}\right)^2\) (some authors use the square root). What is its operational meaning, and which metrics on state space can be built from it?</p>
 <p class="note"><span class="lbl">The question behind it</span> Inner product, norm, and distance (<a href="../../questions.md">questions.md</a>, section 3)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>Uhlmann&#x27;s theorem: $F(\rho,\sigma)$ equals the maximum of $|\langle\psi_\rho|\psi_\sigma\rangle|^2$ over all purifications of $\rho$ and $\sigma$ in a common larger space, and the maximum can be taken with one purification fixed.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>Fidelity is symmetric, lies in $[0,1]$, equals 1 exactly when $\rho=\sigma$, does not decrease under channels, and equals the minimum over measurements of the squared Bhattacharyya overlap of outcome distributions; it is a similarity, not a distance, and $1-F$ violates the triangle inequality.<sup><a href="#ref-2">[2]</a></sup></li>
-<li>The Bures distance $\sqrt{2(1-\sqrt F)}$ and the Bures angle $\arccos\sqrt F$ are genuine metrics; on pure states the Bures angle is the Fubini–Study geodesic distance.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Uhlmann&#x27;s theorem: \(F(\rho,\sigma)\) equals the maximum of \(|\langle\psi_\rho|\psi_\sigma\rangle|^2\) over all purifications of \(\rho\) and \(\sigma\) in a common larger space, and the maximum can be taken with one purification fixed.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Fidelity is symmetric, lies in \([0,1]\), equals 1 exactly when \(\rho=\sigma\), does not decrease under channels, and equals the minimum over measurements of the squared Bhattacharyya overlap of outcome distributions; it is a similarity, not a distance, and \(1-F\) violates the triangle inequality.<sup><a href="#ref-2">[2]</a></sup></li>
+<li>The Bures distance \(\sqrt{2(1-\sqrt F)}\) and the Bures angle \(\arccos\sqrt F\) are genuine metrics; on pure states the Bures angle is the Fubini–Study geodesic distance.<sup><a href="#ref-1">[1]</a></sup></li>
 <li>Infinitesimally, the Bures metric is (up to a factor) the symmetric logarithmic derivative quantum Fisher metric, the smallest of the monotone Riemannian metrics, and it governs the quantum Cramér–Rao bound in parameter estimation.<sup><a href="#ref-3">[3]</a></sup></li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>It does not say which of these is the natural distance.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
 <li><p>Uhlmann&#x27;s theorem makes fidelity depend on the existence of purifications: in a theory without purification, what would play the role of fidelity?</p></li>
 <li><p>The maximizing purification is not unique: does the phase ambiguity in choosing it connect to the Uhlmann geometric phase for mixed states, and is that phase measurable?</p></li>
-<li><p>Why should a distance be built from $\arccos\sqrt F$ rather than some other monotone function of $F$, and which tasks single out the angle versus the chord $\sqrt{2(1-\sqrt F)}$?</p></li>
+<li><p>Why should a distance be built from \(\arccos\sqrt F\) rather than some other monotone function of \(F\), and which tasks single out the angle versus the chord \(\sqrt{2(1-\sqrt F)}\)?</p></li>
 <li><p>Is the fact that Bures is the minimal monotone metric a reason to prefer it, or an accident of the ordering on operator monotone functions?</p></li>
 </ol></section>
 <section><h2>Connected problems</h2><ul class="rel">
@@ -49,8 +49,5 @@
 <li id="ref-3">Petz (1996). <i>Monotone metrics on matrix spaces</i>. Linear Algebra Appl. 244, 81 (1996)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

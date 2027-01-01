@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,17 +22,17 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">A density operator $\rho$ of rank $r&gt;1$ can be written as $\sum_i p_i |\psi_i\rangle\langle\psi_i|$ in infinitely many ways. The problem is to classify all pure-state ensembles $\{p_i,|\psi_i\rangle\}$ with a given $\rho$, and to understand whether the choice among them has any physical content once only $\rho$ determines measurement statistics.</p>
+<p class="lede">A density operator \(\rho\) of rank \(r&gt;1\) can be written as \(\sum_i p_i |\psi_i\rangle\langle\psi_i|\) in infinitely many ways. The problem is to classify all pure-state ensembles \(\{p_i,|\psi_i\rangle\}\) with a given \(\rho\), and to understand whether the choice among them has any physical content once only \(\rho\) determines measurement statistics.</p>
 <p class="note"><span class="lbl">The question behind it</span> States (<a href="../../questions.md">questions.md</a>, section 4)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>Two ensembles give the same $\rho$ if and only if their unnormalised vectors are related by an isometry: $\sqrt{p_i}|\psi_i\rangle = \sum_j u_{ij}\sqrt{q_j}|\phi_j\rangle$ for some matrix $u$ with orthonormal columns (padding the shorter ensemble with zero vectors makes $u$ unitary). The minimal number of pure states in an ensemble is the rank of $\rho$, attained by the spectral decomposition.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>Given any purification $|\Psi\rangle_{AB}$ of $\rho_A$, every ensemble for $\rho_A$ can be realised by a suitable measurement on $B$ alone, with outcome $i$ occurring with probability $p_i$ and leaving $A$ in $|\psi_i\rangle$. This is the steering phenomenon first noted by Schrödinger.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>Because the reduced state of $A$ is the same whichever measurement is made on $B$, the choice of ensemble cannot be detected locally; this is exactly why steering does not allow signalling. Conversely, any nonlinear modification of quantum dynamics that distinguishes ensembles with the same $\rho$ can be used to signal faster than light.<sup><a href="#ref-2">[2]</a></sup></li>
+<li>Two ensembles give the same \(\rho\) if and only if their unnormalised vectors are related by an isometry: \(\sqrt{p_i}|\psi_i\rangle = \sum_j u_{ij}\sqrt{q_j}|\phi_j\rangle\) for some matrix \(u\) with orthonormal columns (padding the shorter ensemble with zero vectors makes \(u\) unitary). The minimal number of pure states in an ensemble is the rank of \(\rho\), attained by the spectral decomposition.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Given any purification \(|\Psi\rangle_{AB}\) of \(\rho_A\), every ensemble for \(\rho_A\) can be realised by a suitable measurement on \(B\) alone, with outcome \(i\) occurring with probability \(p_i\) and leaving \(A\) in \(|\psi_i\rangle\). This is the steering phenomenon first noted by Schrödinger.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Because the reduced state of \(A\) is the same whichever measurement is made on \(B\), the choice of ensemble cannot be detected locally; this is exactly why steering does not allow signalling. Conversely, any nonlinear modification of quantum dynamics that distinguishes ensembles with the same \(\rho\) can be used to signal faster than light.<sup><a href="#ref-2">[2]</a></sup></li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>Whether ensemble differences are physical or only a choice of description is not decided by the theorem.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
-<li><p>If ensembles with the same $\rho$ are operationally identical, is the ensemble concept itself an artefact that should be removed from the foundations rather than classified?</p></li>
-<li><p>The ignorance reading of a proper mixture and the reduced state of an entangled system (improper mixture) are represented by the same $\rho$; is there any principled reason they must be, or is this an assumption of linearity?</p></li>
+<li><p>If ensembles with the same \(\rho\) are operationally identical, is the ensemble concept itself an artefact that should be removed from the foundations rather than classified?</p></li>
+<li><p>The ignorance reading of a proper mixture and the reduced state of an entangled system (improper mixture) are represented by the same \(\rho\); is there any principled reason they must be, or is this an assumption of linearity?</p></li>
 <li><p>Does the HJW freedom generalise to infinite dimensions and to states on von Neumann algebras without a type I factor structure, where purifications may not exist in the usual sense?</p></li>
 <li><p>Gisin&#x27;s argument ties linearity to no-signalling; how much of the convex structure of state space can be derived from no-signalling alone, without assuming the Born rule?</p></li>
 </ol></section>
@@ -45,8 +45,5 @@
 <li id="ref-2">Gisin (1990). <i>Weinberg&#x27;s non-linear quantum mechanics and supraluminal communications</i>. Phys. Lett. A 143, 1 (1990)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

@@ -7,6 +7,9 @@ results.json and directions.json, and refresh the data inside the map (index.htm
 
 Two nodes are connected when the page of one cites a source that the other rests on.
 
+Maths in the JSON files is TeX between \\( and \\), set by MathJax on every page; plain() gives its text form for
+<title>. The build stops at maths outside TeX.
+
 Run from the repository root:  python3 build_problems.py
 """
 import html
@@ -53,8 +56,43 @@ def page_path(c):
     return f"{FOLDERS[c['category']]}/{c['id']}.html"
 
 
+SIGNS = {"eta": "η", "pi": "π", "varepsilon": "ε", "psi": "ψ", "Psi": "Ψ", "phi": "φ", "Phi": "Φ", "rho": "ρ",
+         "sigma": "σ", "tau": "τ", "lambda": "λ", "mu": "μ", "kappa": "κ", "alpha": "α", "beta": "β", "hbar": "ℏ",
+         "ell": "ℓ", "le": "≤", "ge": "≥", "ne": "≠", "approx": "≈", "sim": "~", "times": "×", "cdot": "·", "pm": "±",
+         "otimes": "⊗", "to": "→", "langle": "⟨", "rangle": "⟩", "dagger": "†", "infty": "∞"}
+TEX = re.compile(r"\\\(.*?\\\)")
+# What must not stand outside TeX: mathematical symbols, Greek letters, raised and lowered digits, fractions, single-letter variables.
+BARE = re.compile(r"[√∑∏∫∇⊗⊕≤≥≠≈∈∞∂†±×°ℏħΑ-ω²³¹⁰-₟⟨⟩‖^]|[<>]=|->|\$|\b\d/\d|(?<![\w’'.-])[b-gj-ln-rt-z](?!\.?[\w’'-])")
+# The maths setting of quantumresearch.center.
+MATHJAX = ('<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script>'
+           '<script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>')
+
+
 def esc(s):
     return html.escape(str(s if s is not None else ""), quote=True)
+
+
+def plain(s):
+    """Text form of a string with TeX in it, where HTML cannot go: \\(1/\\sqrt2\\) -> 1/√2. index.html has the same function."""
+    def math(m):
+        t = re.sub(r"\\sqrt ?\{?(\w+)\}?", r"√\1", m[1])
+        t = re.sub(r"\\(?:mathrm|mathbb|mathcal|mathsf|operatorname) ?\{?([\w*]+)\}?", r"\1", t)
+        t = re.sub(r"\\([A-Za-z]+) ?", lambda n: SIGNS.get(n[1], n[1]), t).replace("^*", "*")
+        return re.sub(r"[\\{}_]", "", re.sub(r"\\[,;]", " ", t))
+    return re.sub(r"\\\((.*?)\\\)", math, str(s))
+
+
+def bare_maths(data, place=""):
+    """(where, the words around it) for each text with maths that MathJax would not set."""
+    if isinstance(data, str):
+        found = BARE.search(TEX.sub(lambda m: " " * len(m[0]), data))
+        if found:
+            yield place, data[max(0, found.start() - 25):found.end() + 25]
+    elif isinstance(data, (dict, list)):
+        for k, v in data.items() if isinstance(data, dict) else enumerate(data):
+            if k not in ("url", "venue", "authors", "key", "id", "paper"):
+                name = v.get("id") or v.get("key") or k if isinstance(v, dict) else k
+                yield from bare_maths(v, f"{place}/{name}")
 
 
 def mark(status, r=5):
@@ -107,17 +145,10 @@ HEAD = """<!doctype html>
 <link rel="stylesheet" href="{css}">
 <link rel="icon" href="{root}assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{root}assets/logo.css">
-{extra}</head>
+""" + MATHJAX + """
+</head>
 <body>
 """
-
-
-# The node pages hold formulas between dollar signs.
-KATEX = "https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/"
-MATH_CSS = f'<link rel="stylesheet" href="{KATEX}katex.min.css">\n'
-MATH_JS = (f'<script src="{KATEX}katex.min.js"></script>\n<script src="{KATEX}contrib/auto-render.min.js"></script>\n'
-           '<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],'
-           'throwOnError:false})}catch(e){}</script>\n')
 
 
 def connect(claims, results):
@@ -145,7 +176,7 @@ def node_page(c, res, dirs, papers, by_id, related, questions):
         return out
 
     cat = CATS[c["category"]]
-    out = [HEAD.format(title=esc(c["label"]) + " · Quantum foundations", css="../style.css", root="../../", extra=MATH_CSS)]
+    out = [HEAD.format(title=esc(plain(c["label"])) + " · Quantum foundations", css="../style.css", root="../../")]
     out.append('<nav class="crumbs wrap">' + LOGO +
                f'<a href="../../index.html?node={esc(c["id"])}">← Show on the map</a>'
                '<a href="../index.html">All problems</a>'
@@ -193,7 +224,7 @@ def node_page(c, res, dirs, papers, by_id, related, questions):
 
     out.append('</main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a '
                'verdict on interpretation.</footer>')
-    out.append(MATH_JS + '</body>\n</html>\n')
+    out.append('</body>\n</html>\n')
     return "\n".join(out)
 
 
@@ -208,7 +239,7 @@ def node_list(lst, prefix):
 
 def branch_page(cat, lst):
     name = CATS[cat]
-    out = [HEAD.format(title=f"{esc(name)} · Quantum foundations", css="../style.css", root="../../", extra="")]
+    out = [HEAD.format(title=f"{esc(name)} · Quantum foundations", css="../style.css", root="../../")]
     out.append('<nav class="crumbs wrap">' + LOGO + '<a href="../../index.html">← Back to the map</a>'
                '<a href="../index.html">All problems</a></nav>')
     out.append(f'<header class="mast wrap"><div class="eyebrow">Branch</div><h1>{esc(name)}</h1>'
@@ -220,7 +251,7 @@ def branch_page(cat, lst):
 
 
 def index_page(claims):
-    out = [HEAD.format(title="Problems · Quantum foundations", css="style.css", root="../", extra="")]
+    out = [HEAD.format(title="Problems · Quantum foundations", css="style.css", root="../")]
     out.append('<nav class="crumbs wrap">' + LOGO + '<a href="../index.html">← Back to the map</a></nav>')
     out.append('<header class="mast wrap"><div class="eyebrow">Frontier map · Mathematical foundations of quantum information</div>'
                '<h1>Problems</h1><p class="claim">One page per node on the map: the problem, what is known, '
@@ -296,6 +327,8 @@ footer{padding-block:20px 36px;color:var(--muted);font-size:12px}
 .list a span{color:var(--muted)}
 .list a b{color:var(--ink)}
 .list a:hover b{color:var(--accent)}
+/* A formula wider than a narrow screen scrolls in its own line (the class is set by the site's MathJax configuration) */
+.wide-inline{display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden}
 """
 
 
@@ -326,6 +359,7 @@ def check(d, results, dirs):
         cited = set(c["papers"]).union(*(r["papers"] for r in results[i]["results"]))
         bad += [f"{i}: unknown source {k}" for k in sorted(cited - keys)]
     bad += [f"{i}: not in claims.json" for i in sorted((set(results) | set(dirs)) - set(ids))]
+    bad += [f"{name}{where}: maths outside \\( \\): {text!r}" for name, data in (("claims", d), ("results", results), ("directions", dirs)) for where, text in bare_maths(data)]
     if bad:
         raise SystemExit("\n".join(bad))
 

@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,17 +22,17 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">For pure bipartite states, how many maximally entangled pairs can be extracted from $n$ copies of $|\psi\rangle_{AB}$ by LOCC (concentration), and how many are needed to create them (dilution), as $n\to\infty$? The question is whether a single number governs both.</p>
+<p class="lede">For pure bipartite states, how many maximally entangled pairs can be extracted from \(n\) copies of \(|\psi\rangle_{AB}\) by LOCC (concentration), and how many are needed to create them (dilution), as \(n\to\infty\)? The question is whether a single number governs both.</p>
 <p class="note"><span class="lbl">The question behind it</span> Entanglement and nonlocality (<a href="../../questions.md">questions.md</a>, section 8)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>Bennett, Bernstein, Popescu and Schumacher showed that concentration and dilution both proceed at the rate given by the entanglement entropy $S(\rho_A)$, so pure-state entanglement is asymptotically reversible.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Bennett, Bernstein, Popescu and Schumacher showed that concentration and dilution both proceed at the rate given by the entanglement entropy \(S(\rho_A)\), so pure-state entanglement is asymptotically reversible.<sup><a href="#ref-1">[1]</a></sup></li>
 <li>As a consequence, under natural axioms on asymptotic LOCC conversion, the entanglement entropy is the unique measure of pure bipartite entanglement.</li>
-<li>For single copies, Nielsen showed that LOCC conversion of $|\psi\rangle$ into $|\phi\rangle$ is possible exactly when the Schmidt coefficients of $|\psi\rangle$ are majorized by those of $|\phi\rangle$; this order is partial and catalysis can change it.</li>
+<li>For single copies, Nielsen showed that LOCC conversion of \(|\psi\rangle\) into \(|\phi\rangle\) is possible exactly when the Schmidt coefficients of \(|\psi\rangle\) are majorized by those of \(|\phi\rangle\); this order is partial and catalysis can change it.</li>
 <li>The same reversibility fails for mixed states and for pure multipartite states, where no single number determines asymptotic convertibility.<sup><a href="#ref-2">[2]</a></sup></li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>Single-copy conversions need majorization and are not reversible.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
-<li><p>Is the reversibility of pure-state entanglement a consequence of LOCC or of the asymptotic limit, and how fast does it break down at finite $n$?</p></li>
+<li><p>Is the reversibility of pure-state entanglement a consequence of LOCC or of the asymptotic limit, and how fast does it break down at finite \(n\)?</p></li>
 <li><p>Why is the von Neumann entropy of the reduced state, rather than another Rényi entropy, the governing quantity, and what changes under catalytic conversions?</p></li>
 <li><p>Does the analogy with thermodynamics, where entropy also governs reversible conversions, rest on a shared mathematical structure?</p></li>
 </ol></section>
@@ -45,8 +45,5 @@
 <li id="ref-2">Vidal &amp; Cirac (2001). <i>Irreversibility in asymptotic manipulations of entanglement</i>. Phys. Rev. Lett. 86, 5803 (2001)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

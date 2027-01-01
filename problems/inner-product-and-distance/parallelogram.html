@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -25,14 +25,14 @@
 <p class="lede">Given a real or complex vector space with a norm, when is there an inner product whose induced norm is exactly that norm? The question matters because the Hilbert-space formalism presupposes an inner product, whereas a norm or a metric is the weaker structure one might hope to justify operationally.</p>
 <p class="note"><span class="lbl">The question behind it</span> Inner product, norm, and distance (<a href="../../questions.md">questions.md</a>, section 3)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>A norm is induced by an inner product if and only if it satisfies the parallelogram law $\|x+y\|^2+\|x-y\|^2=2\|x\|^2+2\|y\|^2$ for all vectors; the inner product is then recovered uniquely by the polarization identity (real or complex form).<sup><a href="#ref-1">[1]</a></sup></li>
+<li>A norm is induced by an inner product if and only if it satisfies the parallelogram law \(\|x+y\|^2+\|x-y\|^2=2\|x\|^2+2\|y\|^2\) for all vectors; the inner product is then recovered uniquely by the polarization identity (real or complex form).<sup><a href="#ref-1">[1]</a></sup></li>
 <li>The condition is two-dimensional: a norm comes from an inner product as soon as its restriction to every two-dimensional subspace does.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>Among the $\ell^p$ norms on spaces of dimension at least 2, only $p=2$ satisfies the parallelogram law.</li>
+<li>Among the \(\ell^p\) norms on spaces of dimension at least 2, only \(p=2\) satisfies the parallelogram law.</li>
 <li>In finite dimensions, a norm whose isometry group acts transitively on the unit sphere is induced by an inner product, since a compact isometry group preserves an averaged inner product whose sphere must then coincide with the norm sphere. For separable infinite-dimensional Banach spaces the analogous statement is Mazur&#x27;s rotation problem, which is still open.</li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>It says nothing about why physics should pick such a norm.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
-<li><p>Is there an operational reading of the parallelogram law, for example as a statement about how distinguishability of $x+y$ and $x-y$ trades off against that of $x$ and $y$?</p></li>
+<li><p>Is there an operational reading of the parallelogram law, for example as a statement about how distinguishability of \(x+y\) and \(x-y\) trades off against that of \(x\) and \(y\)?</p></li>
 <li><p>Since only rays and squared moduli are observed, should the parallelogram law be imposed on vectors at all, or is there an analogous characterization stated purely on projective space or on density matrices?</p></li>
 <li><p>Does the transitivity argument (enough reversible symmetries forces an inner product) give a cleaner physical route to the inner product than the parallelogram law, and what does it need in infinite dimensions where Mazur&#x27;s problem is open?</p></li>
 <li><p>Which reconstruction axioms in generalized probabilistic theories play the role of the parallelogram law, i.e. at what point does a self-dual Euclidean structure enter?</p></li>
@@ -41,8 +41,5 @@
 <li id="ref-1">Jordan &amp; von Neumann (1935). <i>On inner products in linear, metric spaces</i>. Ann. Math. 36, 719 (1935)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

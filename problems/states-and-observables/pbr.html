@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,21 +22,21 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">In an ontological model each preparation of a pure state $|\psi\rangle$ induces a probability distribution $\mu_\psi$ over ontic states $\lambda$, and measurement statistics depend only on $\lambda$. The model is $\psi$-epistemic if some pair of distinct pure states have distributions that overlap, so that a single $\lambda$ is compatible with both. The question is whether quantum predictions, together with the assumption that independently prepared systems have independent ontic states (preparation independence), allow any $\psi$-epistemic model.</p>
+<p class="lede">In an ontological model each preparation of a pure state \(|\psi\rangle\) induces a probability distribution \(\mu_\psi\) over ontic states \(\lambda\), and measurement statistics depend only on \(\lambda\). The model is \(\psi\)-epistemic if some pair of distinct pure states have distributions that overlap, so that a single \(\lambda\) is compatible with both. The question is whether quantum predictions, together with the assumption that independently prepared systems have independent ontic states (preparation independence), allow any \(\psi\)-epistemic model.</p>
 <p class="note"><span class="lbl">The question behind it</span> States (<a href="../../questions.md">questions.md</a>, section 4)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>Under preparation independence, any ontological model reproducing quantum statistics must assign non-overlapping distributions to every pair of distinct pure states, so the pure state is a function of the ontic state ($\psi$-ontic). For $|0\rangle$ and $|+\rangle$ the proof uses two copies and an entangled four-outcome measurement; for states closer together more copies are needed.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Under preparation independence, any ontological model reproducing quantum statistics must assign non-overlapping distributions to every pair of distinct pure states, so the pure state is a function of the ontic state (\(\psi\)-ontic). For \(|0\rangle\) and \(|+\rangle\) the proof uses two copies and an entangled four-outcome measurement; for states closer together more copies are needed.<sup><a href="#ref-1">[1]</a></sup></li>
 <li>The argument is robust to small noise: approximate versions bound the overlap of the distributions in terms of the experimental error, which is what makes laboratory tests of the theorem meaningful.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>Dropping preparation independence reopens the door: $\psi$-epistemic models reproducing all quantum statistics for pure states have been constructed in every finite dimension. What fails in dimension three or more is maximal $\psi$-epistemicity, where the overlap would fully account for the quantum indistinguishability of states, ruled out by Kochen–Specker-type arguments.</li>
-<li>Related results reach $\psi$-ontic conclusions from different premises, for example the claim that no extension of quantum theory improves its predictions given a free-choice assumption.<sup><a href="#ref-2">[2]</a></sup></li>
+<li>Dropping preparation independence reopens the door: \(\psi\)-epistemic models reproducing all quantum statistics for pure states have been constructed in every finite dimension. What fails in dimension three or more is maximal \(\psi\)-epistemicity, where the overlap would fully account for the quantum indistinguishability of states, ruled out by Kochen–Specker-type arguments.</li>
+<li>Related results reach \(\psi\)-ontic conclusions from different premises, for example the claim that no extension of quantum theory improves its predictions given a free-choice assumption.<sup><a href="#ref-2">[2]</a></sup></li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>It drops if preparation independence is denied, and does not touch views that reject ontological models altogether.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
 <li><p>Preparation independence is a claim about ontic states of systems that never interacted; what physical principle, if any, justifies it beyond its role in classical statistics?</p></li>
 <li><p>If the ontic state of a joint system need not factorise even for product preparations, does that move the PBR argument into the same territory as Bell&#x27;s locality assumption?</p></li>
-<li><p>How large an overlap between $\mu_\psi$ and $\mu_\phi$ do current experiments actually exclude, and does any realistic noise level leave a quantitatively meaningful $\psi$-epistemic model alive?</p></li>
+<li><p>How large an overlap between \(\mu_\psi\) and \(\mu_\phi\) do current experiments actually exclude, and does any realistic noise level leave a quantitatively meaningful \(\psi\)-epistemic model alive?</p></li>
 <li><p>Does the theorem tell a QBist or an operationalist anything, given that they reject the ontological-model framework it is stated in?</p></li>
-<li><p>Is the dichotomy between $\psi$-ontic and $\psi$-epistemic itself well posed for mixed states, or for systems described only by an algebra of observables rather than a Hilbert space?</p></li>
+<li><p>Is the dichotomy between \(\psi\)-ontic and \(\psi\)-epistemic itself well posed for mixed states, or for systems described only by an algebra of observables rather than a Hilbert space?</p></li>
 </ol></section>
 <section><h2>Connected problems</h2><ul class="rel">
 <li><a href="../states-and-observables/what-state.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-4.8L4.8,0L0,4.8L-4.8,0Z" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>What is a quantum state?</span><small>States &amp; observables</small></a></li>
@@ -51,8 +51,5 @@
 <li id="ref-2">Colbeck &amp; Renner (2011). <i>No extension of quantum theory can have improved predictive power</i>. Nat. Commun. 2, 411 (2011)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,13 +22,13 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Quantum predictions depend on states only through rays, so the inner product $\langle\phi|\psi\rangle$ is defined only up to phases of the representing vectors. Which functions of the inner product are invariant under these rephasings, are those invariants experimentally accessible, and does that make the complex inner product physical or a derived bookkeeping device?</p>
+<p class="lede">Quantum predictions depend on states only through rays, so the inner product \(\langle\phi|\psi\rangle\) is defined only up to phases of the representing vectors. Which functions of the inner product are invariant under these rephasings, are those invariants experimentally accessible, and does that make the complex inner product physical or a derived bookkeeping device?</p>
 <p class="note"><span class="lbl">The question behind it</span> Inner product, norm, and distance (<a href="../../questions.md">questions.md</a>, section 3)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>Transition probabilities $|\langle\phi|\psi\rangle|^2$ determine the symmetry structure only up to unitary versus antiunitary implementation, so they cannot by themselves detect complex conjugation.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-1">[1]</a></sup></li>
-<li>Products around closed cycles, the Bargmann invariants $\langle\psi_1|\psi_2\rangle\langle\psi_2|\psi_3\rangle\cdots\langle\psi_n|\psi_1\rangle$, are invariant under rephasing; their phases are flipped by antiunitary maps, so they carry information beyond transition probabilities.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Transition probabilities \(|\langle\phi|\psi\rangle|^2\) determine the symmetry structure only up to unitary versus antiunitary implementation, so they cannot by themselves detect complex conjugation.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-1">[1]</a></sup></li>
+<li>Products around closed cycles, the Bargmann invariants \(\langle\psi_1|\psi_2\rangle\langle\psi_2|\psi_3\rangle\cdots\langle\psi_n|\psi_1\rangle\), are invariant under rephasing; their phases are flipped by antiunitary maps, so they carry information beyond transition probabilities.<sup><a href="#ref-1">[1]</a></sup></li>
 <li>The phase of the three-vertex Bargmann invariant is the Pancharatnam geometric phase, equal (up to sign convention) to the symplectic area of the geodesic triangle on projective space, a quantity expressible in the Kähler geometry of the state space.<sup><a href="#ref-3">[3]</a></sup><sup><a href="#ref-4">[4]</a></sup></li>
-<li>Bargmann invariants of mixed states, $\operatorname{tr}(\rho_1\rho_2\cdots\rho_n)$, are measurable by interferometry or by a cyclic-shift generalization of the swap test, and geometric phases have been observed in many systems.</li>
+<li>Bargmann invariants of mixed states, \(\operatorname{tr}(\rho_1\rho_2\cdots\rho_n)\), are measurable by interferometry or by a cyclic-shift generalization of the swap test, and geometric phases have been observed in many systems.</li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>Whether the full complex inner product is physical or derived remains debated.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
@@ -51,8 +51,5 @@
 <li id="ref-4">Ashtekar &amp; Schilling (1999). <a href="https://arxiv.org/abs/gr-qc/9706069" target="_blank" rel="noopener"><i>Geometrical formulation of quantum mechanics</i></a>. On Einstein&#x27;s Path, Springer (1999); arXiv:gr-qc/9706069</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

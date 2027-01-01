@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,18 +22,18 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Sorkin defines a hierarchy of interference terms: for paths $A,B,C$, the second-order term $I_{AB}=P_{AB}-P_A-P_B$ and the third-order term $I_{ABC}=P_{ABC}-P_{AB}-P_{BC}-P_{AC}+P_A+P_B+P_C$, where $P_X$ is the detection probability with only the slits in $X$ open. Classical probability has $I_{AB}=0$; does quantum theory stop at second order, and how well is that tested?</p>
+<p class="lede">Sorkin defines a hierarchy of interference terms: for paths \(A,B,C\), the second-order term \(I_{AB}=P_{AB}-P_A-P_B\) and the third-order term \(I_{ABC}=P_{ABC}-P_{AB}-P_{BC}-P_{AC}+P_A+P_B+P_C\), where \(P_X\) is the detection probability with only the slits in \(X\) open. Classical probability has \(I_{AB}=0\); does quantum theory stop at second order, and how well is that tested?</p>
 <p class="note"><span class="lbl">The question behind it</span> Measurement and the Born rule (<a href="../../questions.md">questions.md</a>, section 6)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>If probabilities are the squared modulus of a sum of path amplitudes, $I_{AB}$ can be nonzero but $I_{ABC}$ and all higher terms vanish identically; quantum theory is a measure theory of order two in Sorkin&#x27;s hierarchy.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>A rule $|\psi|^p$ with $p\ne 2$ would generally produce nonzero third-order terms, so triple-slit experiments test the exponent in the Born rule rather than its interpretation.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>If probabilities are the squared modulus of a sum of path amplitudes, \(I_{AB}\) can be nonzero but \(I_{ABC}\) and all higher terms vanish identically; quantum theory is a measure theory of order two in Sorkin&#x27;s hierarchy.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>A rule \(|\psi|^p\) with \(p\ne 2\) would generally produce nonzero third-order terms, so triple-slit experiments test the exponent in the Born rule rather than its interpretation.<sup><a href="#ref-1">[1]</a></sup></li>
 <li>Sinha and coworkers measured the normalized third-order term in a photon triple-slit experiment and found it consistent with zero, with a bound at roughly the percent level relative to second-order interference.<sup><a href="#ref-2">[2]</a></sup></li>
-<li>Even exact quantum theory predicts a small nonzero apparent $I_{ABC}$ in real slit experiments, because the &#x27;only slits in $X$ open&#x27; approximation neglects looped, nonclassical paths; precision tests must subtract this effect before attributing a signal to new physics.</li>
+<li>Even exact quantum theory predicts a small nonzero apparent \(I_{ABC}\) in real slit experiments, because the &#x27;only slits in \(X\) open&#x27; approximation neglects looped, nonclassical paths; precision tests must subtract this effect before attributing a signal to new physics.</li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>A tested bound, not a proof that the rule is exact.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
 <li><p>The bound is on a specific optical setup; what would a third-order test with massive particles, or with internal degrees of freedom instead of spatial paths, add?</p></li>
-<li><p>Does $I_{ABC}=0$ single out the Born rule among all theories, or are there non-quantum generalized probabilistic theories that also have no third-order interference?</p></li>
+<li><p>Does \(I_{ABC}=0\) single out the Born rule among all theories, or are there non-quantum generalized probabilistic theories that also have no third-order interference?</p></li>
 <li><p>The sum over paths assumes that blocking a slit removes exactly its amplitude and nothing else; how much of the test is a test of this idealization?</p></li>
 <li><p>If a nonzero third-order term were found, which other postulate would have to give way: linearity of amplitudes, the squared modulus, or the composition rule?</p></li>
 </ol></section>
@@ -46,8 +46,5 @@
 <li id="ref-2">Sinha et al. (2010). <i>Ruling out multi-order interference in quantum mechanics</i>. Science 329, 418 (2010)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

@@ -12,22 +12,22 @@
   "Does an analogous network test separate complex quantum theory from quaternionic or Jordan-algebraic theories?"
  ],
  "real-single": [
-  "If $J$ must commute with every observable, is it a superselection rule? What physical quantity, if any, does it correspond to?",
+  "If \\(J\\) must commute with every observable, is it a superselection rule? What physical quantity, if any, does it correspond to?",
   "Is time-reversal symmetry, realized antiunitarily in complex theory, the natural place where the complex structure shows itself physically?",
-  "Can a real theory with a different rule for composing $J$s reproduce all multipartite complex predictions while staying local?",
+  "Can a real theory with a different rule for composing \\(J\\)s reproduce all multipartite complex predictions while staying local?",
   "Does the rebit simulation cost something measurable, such as dimension, communication or entanglement, that could be tested directly?"
  ],
  "quaternions": [
   "Which composition axiom exactly fails for quaternions: associativity, symmetry of the tensor product, or the existence of product states with product statistics?",
   "If the composite of two quaternionic systems is allowed to be real or complex, is the resulting theory consistent and empirically distinguishable from complex QT?",
-  "Do quaternionic theories fit the categorical axioms for Hilbert spaces, or do those axioms rule out $\\mathbb{H}$ explicitly?",
-  "Could quaternionic structure appear only as an effective description, for example for systems with time-reversal symmetry where $T^2 = -1$?"
+  "Do quaternionic theories fit the categorical axioms for Hilbert spaces, or do those axioms rule out \\(\\mathbb{H}\\) explicitly?",
+  "Could quaternionic structure appear only as an effective description, for example for systems with time-reversal symmetry where \\(T^2 = -1\\)?"
  ],
  "finite-field": [
   "Is there a finite-field model in which a Bell-type argument goes through modally, so that some outcome pattern is impossible for every local model but possible in the theory?",
   "Do features that survive in modal QT necessarily survive in any linear theory over any field? If so, are they really quantum features?",
   "What is the weakest algebraic structure on the scalars, such as an ordered field or a semiring, that is needed to bring back the Born rule?",
-  "Could $p$-adic amplitudes, which have a valuation but no order compatible with the field operations, sit between modal and probabilistic quantum theory?"
+  "Could \\(p\\)-adic amplitudes, which have a valuation but no order compatible with the field operations, sit between modal and probabilistic quantum theory?"
  ],
  "nonlinear-signal": [
   "Does the signalling argument still go through if the measurement postulate is changed along with the dynamics, for example if collapse is replaced by something nonlinear too?",
@@ -61,14 +61,14 @@
  ],
  "need-infinite": [
   "Is there a finite-dimensional theory that reproduces all experimentally accessible continuous-variable results to any required accuracy? Would it treat the canonical commutation relation as only approximate?",
-  "Does the separation in MIP* = RE correspond to anything physically realizable, or only to the mathematics of commuting operators?",
+  "Does the separation in \\(\\mathrm{MIP}^*=\\mathrm{RE}\\) correspond to anything physically realizable, or only to the mathematics of commuting operators?",
   "Which quantum information results depend on separability of the Hilbert space, and what breaks for non-separable spaces in field theory?",
   "Do energy constraints play the same role in infinite dimensions as dimension in finite dimensions? Is there a precise dictionary?"
  ],
  "ccr-unbounded": [
   "Is the commutation relation or its Weyl form the physically basic statement? Which one do experiments actually test?",
-  "Since no measurement ever yields an arbitrarily large position, should unboundedness be seen as an idealization? What is lost by working with bounded functions of x and p only?",
-  "Can discrete clock-and-shift systems in large dimension d approximate the continuous canonical commutation relation in a controlled way, and in what topology?",
+  "Since no measurement ever yields an arbitrarily large position, should unboundedness be seen as an idealization? What is lost by working with bounded functions of \\(x\\) and \\(p\\) only?",
+  "Can discrete clock-and-shift systems in large dimension \\(d\\) approximate the continuous canonical commutation relation in a controlled way, and in what topology?",
   "Are domain subtleties, such as the choice of self-adjoint extension, ever physically observable, for example as boundary conditions in a box?"
  ],
  "stone-vn": [
@@ -84,19 +84,19 @@
   "Does a finitist theory have to give up exact no-go theorems, like Bell's, or survive them because they only need finitely many outcomes?"
  ],
  "parallelogram": [
-  "Is there an operational reading of the parallelogram law, for example as a statement about how distinguishability of $x+y$ and $x-y$ trades off against that of $x$ and $y$?",
+  "Is there an operational reading of the parallelogram law, for example as a statement about how distinguishability of \\(x+y\\) and \\(x-y\\) trades off against that of \\(x\\) and \\(y\\)?",
   "Since only rays and squared moduli are observed, should the parallelogram law be imposed on vectors at all, or is there an analogous characterization stated purely on projective space or on density matrices?",
   "Does the transitivity argument (enough reversible symmetries forces an inner product) give a cleaner physical route to the inner product than the parallelogram law, and what does it need in infinite dimensions where Mazur's problem is open?",
   "Which reconstruction axioms in generalized probabilistic theories play the role of the parallelogram law, i.e. at what point does a self-dual Euclidean structure enter?"
  ],
  "lp-isometries": [
   "Why should the conserved quantity under reversible dynamics be a norm of the state vector at all, rather than, say, the set of outcome probabilities computed some other way?",
-  "If probabilities are given by $|x_i|^p$, what goes wrong beyond the isometry group, for instance with composite systems or measurement updates, and do these obstacles independently single out $p=2$?",
+  "If probabilities are given by \\(|x_i|^p\\), what goes wrong beyond the isometry group, for instance with composite systems or measurement updates, and do these obstacles independently single out \\(p=2\\)?",
   "Does the rigidity survive if one allows nonlinear but continuous norm-preserving dynamics, and would such dynamics necessarily allow signalling?",
-  "Is there a family of non-$\\ell^p$ norms (for example norms with large but finite symmetry groups) that supports a nontrivial reversible theory, and what would its state space look like?"
+  "Is there a family of non-\\(\\ell^p\\) norms (for example norms with large but finite symmetry groups) that supports a nontrivial reversible theory, and what would its state space look like?"
  ],
  "wigner-thm": [
-  "Since symmetries only need to preserve $|\\langle\\phi|\\psi\\rangle|^2$, which further physical requirement (continuity, connection to the identity) is what rules out antiunitary symmetries for continuous time evolution?",
+  "Since symmetries only need to preserve \\(|\\langle\\phi|\\psi\\rangle|^2\\), which further physical requirement (continuity, connection to the identity) is what rules out antiunitary symmetries for continuous time evolution?",
   "Uhlhorn's theorem uses only orthogonality: is orthogonality, an operationally simple notion of perfect distinguishability, the more fundamental primitive than the transition probability?",
   "Why does Uhlhorn's theorem fail for qubits, and does that failure point to anything physically special about dimension 2?",
   "What is the analogue of Wigner's theorem in real or quaternionic Hilbert spaces, or in a general probabilistic theory, and does the answer distinguish the complex case?"
@@ -110,19 +110,19 @@
  "helstrom": [
   "Is minimum average error with fixed priors the right figure of merit, or do unambiguous discrimination, minimax, and Neyman–Pearson formulations each pick out different distances with equal claim?",
   "Trace distance is contractive under positive maps, not just completely positive ones: what does this say about whether the distinguishability notion knows about the composite-system structure of quantum theory?",
-  "Among the Schatten $p$-norms, why is only $p=1$ contractive under all channels, and is that the cleanest characterization of why the trace norm and not the Hilbert–Schmidt norm is physical?",
+  "Among the Schatten \\(p\\)-norms, why is only \\(p=1\\) contractive under all channels, and is that the cleanest characterization of why the trace norm and not the Hilbert–Schmidt norm is physical?",
   "If the experimenter can hold quantum side information or an entangled reference, the relevant quantity becomes the diamond norm on channels: does that suggest distance should be defined for processes first and states second?"
  ],
  "uhlmann": [
   "Uhlmann's theorem makes fidelity depend on the existence of purifications: in a theory without purification, what would play the role of fidelity?",
   "The maximizing purification is not unique: does the phase ambiguity in choosing it connect to the Uhlmann geometric phase for mixed states, and is that phase measurable?",
-  "Why should a distance be built from $\\arccos\\sqrt F$ rather than some other monotone function of $F$, and which tasks single out the angle versus the chord $\\sqrt{2(1-\\sqrt F)}$?",
+  "Why should a distance be built from \\(\\arccos\\sqrt F\\) rather than some other monotone function of \\(F\\), and which tasks single out the angle versus the chord \\(\\sqrt{2(1-\\sqrt F)}\\)?",
   "Is the fact that Bures is the minimal monotone metric a reason to prefer it, or an accident of the ordering on operator monotone functions?"
  ],
  "fvdg": [
   "When two measures order pairs of states differently, is there any task whose figure of merit is sensitive only to the ordering, and which measure does it follow?",
   "The bounds are dimension independent; do they remain the right comparison in infinite dimensions, where trace-norm and weaker topologies on states differ?",
-  "Is there a single-parameter family of quantities interpolating between $T$ and $1-\\sqrt F$ (for instance via Rényi-type divergences), and does each member have an operational meaning?",
+  "Is there a single-parameter family of quantities interpolating between \\(T\\) and \\(1-\\sqrt F\\) (for instance via Rényi-type divergences), and does each member have an operational meaning?",
   "Fuchs and van de Graaf were motivated by cryptography: which security definitions actually require trace distance, and which could equally be stated with fidelity at a quadratic loss?"
  ],
  "petz": [
@@ -132,15 +132,15 @@
   "Is the lack of uniqueness a defect of quantum theory or a sign that the question (one metric for all purposes) is ill posed, as it would be for asymmetric classical tasks?"
  ],
  "chentsov": [
-  "Čencov needs invariance for all $n$ simultaneously; which quantum assumption plays the role of this tower of embeddings, and is it precisely the failure of that compatibility which allows many quantum metrics?",
-  "The map $p\\mapsto\\sqrt p$ sends the Fisher metric to the round sphere: is this the same mechanism that makes $\\ell^2$ amplitudes natural, and can that link be made into a derivation?",
+  "Čencov needs invariance for all \\(n\\) simultaneously; which quantum assumption plays the role of this tower of embeddings, and is it precisely the failure of that compatibility which allows many quantum metrics?",
+  "The map \\(p\\mapsto\\sqrt p\\) sends the Fisher metric to the round sphere: is this the same mechanism that makes \\(\\ell^2\\) amplitudes natural, and can that link be made into a derivation?",
   "If one adds a quantum requirement such as monotonicity under all channels together with compatibility with purification, does a Čencov-type uniqueness theorem come back?",
   "Is the Fisher metric privileged because of Markov invariance, or because of its role in asymptotic estimation, and do these two justifications part ways in the quantum case?"
  ],
  "stein": [
   "Stein's lemma fixes i.i.d. copies: for correlated or adversarially prepared sequences, which divergence governs the rate, and does Umegaki relative entropy survive?",
-  "The asymmetry of $D$ reflects asymmetric treatment of the hypotheses; is there any setting where a symmetric task forces relative entropy, or is its prominence entirely due to asymmetric tasks such as compression and testing?",
-  "Since collective measurements are needed, is $D(\\rho\\|\\sigma)$ a property of the pair of states or of the measurement resources assumed available?",
+  "The asymmetry of \\(D\\) reflects asymmetric treatment of the hypotheses; is there any setting where a symmetric task forces relative entropy, or is its prominence entirely due to asymmetric tasks such as compression and testing?",
+  "Since collective measurements are needed, is \\(D(\\rho\\|\\sigma)\\) a property of the pair of states or of the measurement resources assumed available?",
   "Rényi divergences interpolate between Stein, Chernoff and strong converse exponents: is the right object a one-parameter family rather than a single distance?"
  ],
  "right-distance": [
@@ -158,9 +158,9 @@
  "pbr": [
   "Preparation independence is a claim about ontic states of systems that never interacted; what physical principle, if any, justifies it beyond its role in classical statistics?",
   "If the ontic state of a joint system need not factorise even for product preparations, does that move the PBR argument into the same territory as Bell's locality assumption?",
-  "How large an overlap between $\\mu_\\psi$ and $\\mu_\\phi$ do current experiments actually exclude, and does any realistic noise level leave a quantitatively meaningful $\\psi$-epistemic model alive?",
+  "How large an overlap between \\(\\mu_\\psi\\) and \\(\\mu_\\phi\\) do current experiments actually exclude, and does any realistic noise level leave a quantitatively meaningful \\(\\psi\\)-epistemic model alive?",
   "Does the theorem tell a QBist or an operationalist anything, given that they reject the ontological-model framework it is stated in?",
-  "Is the dichotomy between $\\psi$-ontic and $\\psi$-epistemic itself well posed for mixed states, or for systems described only by an algebra of observables rather than a Hilbert space?"
+  "Is the dichotomy between \\(\\psi\\)-ontic and \\(\\psi\\)-epistemic itself well posed for mixed states, or for systems described only by an algebra of observables rather than a Hilbert space?"
  ],
  "excess-baggage": [
   "Hardy's argument uses idealised measurements with arbitrarily precise settings; does the conclusion survive if only finitely many, finite-precision measurements are physically available?",
@@ -170,14 +170,14 @@
  ],
  "what-state": [
   "If the state is an agent's belief, what fixes the Hilbert space dimension and the algebra of observables that the belief is about, and are those also personal?",
-  "Is there an experiment whose outcome would distinguish a $\\psi$-ontic from a preparation-dependent $\\psi$-epistemic model, or is the debate empirically closed once quantum predictions are fixed?",
+  "Is there an experiment whose outcome would distinguish a \\(\\psi\\)-ontic from a preparation-dependent \\(\\psi\\)-epistemic model, or is the debate empirically closed once quantum predictions are fixed?",
   "Does the operationalist reading, state as an equivalence class of preparations, already presuppose the convex-linear structure it is supposed to explain?",
   "Are pure states fundamental with mixtures as ignorance, or is the mixed state basic and purity a special limit; does the answer change between finite and infinite dimensions?",
-  "Which assumptions of the ontological-model framework (single ontic state per run, response functions independent of preparation, classical probability over $\\Lambda$) are doing real work in the no-go theorems?"
+  "Which assumptions of the ontological-model framework (single ontic state per run, response functions independent of preparation, classical probability over \\(\\Lambda\\)) are doing real work in the no-go theorems?"
  ],
  "hjw": [
-  "If ensembles with the same $\\rho$ are operationally identical, is the ensemble concept itself an artefact that should be removed from the foundations rather than classified?",
-  "The ignorance reading of a proper mixture and the reduced state of an entangled system (improper mixture) are represented by the same $\\rho$; is there any principled reason they must be, or is this an assumption of linearity?",
+  "If ensembles with the same \\(\\rho\\) are operationally identical, is the ensemble concept itself an artefact that should be removed from the foundations rather than classified?",
+  "The ignorance reading of a proper mixture and the reduced state of an entangled system (improper mixture) are represented by the same \\(\\rho\\); is there any principled reason they must be, or is this an assumption of linearity?",
   "Does the HJW freedom generalise to infinite dimensions and to states on von Neumann algebras without a type I factor structure, where purifications may not exist in the usual sense?",
   "Gisin's argument ties linearity to no-signalling; how much of the convex structure of state space can be derived from no-signalling alone, without assuming the Born rule?"
  ],
@@ -201,20 +201,20 @@
  ],
  "gns": [
   "When inequivalent representations exist, is the physics in the abstract algebra or in the particular representation picked out by a physically preferred state such as the vacuum?",
-  "The GNS construction takes the C*-norm and positivity as given; what operational argument fixes those, rather than, say, a Jordan or merely ordered vector space structure?",
-  "Is the choice between C*-algebras and von Neumann algebras (norm versus weak closure) physical, given that it decides which states, normal or singular, are allowed?",
+  "The GNS construction takes the \\(C^*\\)-norm and positivity as given; what operational argument fixes those, rather than, say, a Jordan or merely ordered vector space structure?",
+  "Is the choice between \\(C^*\\)-algebras and von Neumann algebras (norm versus weak closure) physical, given that it decides which states, normal or singular, are allowed?",
   "If the algebra is primary, what plays the role of the tensor product for subsystems, and does commutation of local algebras suffice to define independence?"
  ],
  "jordan": [
   "Why should the observable algebra be formally real; is this a consequence of positivity of probabilities or a separate assumption?",
-  "The Jordan product encodes only the symmetric part of $AB$; where does the commutator, and with it the link to dynamics, come from in a purely Jordan-algebraic theory?",
+  "The Jordan product encodes only the symmetric part of \\(AB\\); where does the commutator, and with it the link to dynamics, come from in a purely Jordan-algebraic theory?",
   "Spin factors describe 'qubits' with Bloch balls of any dimension; which physical principle rules out a Bloch ball of dimension other than three?",
   "Is there any consistent way to compose the exceptional algebra with other systems, and if not, is that a principled reason to exclude it?"
  ],
  "pt-symmetry": [
-  "If a positive metric $\\eta$ always restores Hermiticity, is PT symmetry a new theory or a choice of coordinates, and what experiment could tell the difference?",
+  "If a positive metric \\(\\eta\\) always restores Hermiticity, is PT symmetry a new theory or a choice of coordinates, and what experiment could tell the difference?",
   "How does one compose PT-symmetric systems: which metric does a tensor product carry, and does locality or no-signalling survive the choice?",
-  "In infinite dimensions the metric $\\eta$ may be unbounded or have an unbounded inverse; is the equivalence to Hermitian theory then still exact?",
+  "In infinite dimensions the metric \\(\\eta\\) may be unbounded or have an unbounded inverse; is the equivalence to Hermitian theory then still exact?",
   "Is the real lesson that observables need not be self-adjoint, or that the inner product of Hilbert space is not given a priori but is fixed by the dynamics?"
  ],
  "kochen-specker": [
@@ -242,7 +242,7 @@
   "Does the failure for qubits indicate that contextuality is a coincidental proxy for Wigner negativity in odd dimension rather than a fundamental explanation?"
  ],
  "gleason": [
-  "Is non-contextuality of $\\mu$ a physical assumption about measurement, or is it built in by declaring that a projection is the same event in every basis that contains it?",
+  "Is non-contextuality of \\(\\mu\\) a physical assumption about measurement, or is it built in by declaring that a projection is the same event in every basis that contains it?",
   "Gleason's proof needs the whole continuum of projections; what is the smallest set of projections, or the weakest additivity condition, that already forces trace form, and could finite experiments ever distinguish it from a non-Gleason measure?",
   "The theorem gives the form of probabilities but not that they are probabilities of anything; what does it tell us about the frequencies actually observed in repeated runs?",
   "Gleason holds over real and quaternionic Hilbert spaces too; does that mean the Born rule says nothing about why amplitudes are complex?",
@@ -250,7 +250,7 @@
  ],
  "busch": [
   "If additivity over all POVMs already implies linearity, is the Busch theorem a derivation of the Born rule or a restatement of the assumption that states are linear functionals on effects?",
-  "Can every effect in $\\dim 2$ actually be realized as an outcome by a physical procedure, and if only a subset of effects is realizable, which subsets still force trace form?",
+  "Can every effect in \\(\\dim 2\\) actually be realized as an outcome by a physical procedure, and if only a subset of effects is realizable, which subsets still force trace form?",
   "Does Naimark dilation turn the POVM version back into Gleason's projective version on a larger space, and if so why does dimension two cease to be a problem there?",
   "What is the weakest form of additivity, for example only over POVMs with at most three outcomes, under which the conclusion still holds?"
  ],
@@ -261,14 +261,14 @@
   "Could a rational agent consistently adopt a non-Born rule that violates one of Wallace's axioms while still being empirically unrefuted on its own branch?"
  ],
  "envariance": [
-  "Exactly which step of the envariance argument fails for a rule such as $|a_k|^p$ with $p\\ne 2$, and is that step an assumption about physics or about probability?",
-  "Why should the probability of an outcome on $S$ be unaffected by a swap on $E$ when the two are entangled; is this a no-signalling assumption in disguise?",
-  "Does the argument say what probability is, or only that whatever it is must be a function of $|a_k|^2$?",
+  "Exactly which step of the envariance argument fails for a rule such as \\(|a_k|^p\\) with \\(p\\ne 2\\), and is that step an assumption about physics or about probability?",
+  "Why should the probability of an outcome on \\(S\\) be unaffected by a swap on \\(E\\) when the two are entangled; is this a no-signalling assumption in disguise?",
+  "Does the argument say what probability is, or only that whatever it is must be a function of \\(|a_k|^2\\)?",
   "How does the argument extend to mixed global states, infinite dimensions or continuous spectra where fine-graining by finite equal-amplitude pieces is unavailable?"
  ],
  "third-order": [
   "The bound is on a specific optical setup; what would a third-order test with massive particles, or with internal degrees of freedom instead of spatial paths, add?",
-  "Does $I_{ABC}=0$ single out the Born rule among all theories, or are there non-quantum generalized probabilistic theories that also have no third-order interference?",
+  "Does \\(I_{ABC}=0\\) single out the Born rule among all theories, or are there non-quantum generalized probabilistic theories that also have no third-order interference?",
   "The sum over paths assumes that blocking a slit removes exactly its amplitude and nothing else; how much of the test is a test of this idealization?",
   "If a nonzero third-order term were found, which other postulate would have to give way: linearity of amplitudes, the squared modulus, or the composition rule?"
  ],
@@ -279,7 +279,7 @@
   "How should we quote a confidence bound on the Born rule when every test assumes the Born rule to model detector noise and calibration?"
  ],
  "naimark": [
-  "If the larger space $\\mathcal K$ always exists mathematically, is it physically real, and what forces nature to supply an ancilla of the needed dimension?",
+  "If the larger space \\(\\mathcal K\\) always exists mathematically, is it physically real, and what forces nature to supply an ancilla of the needed dimension?",
   "Is there an analogue of Naimark dilation in generalized probabilistic theories, and does its failure in some theories single out quantum theory?",
   "Should foundational derivations of quantum theory take POVMs or projective measurements as primitive, and does the choice change which postulates are needed?",
   "For continuous POVMs such as covariant phase or time-of-arrival measurements, is the dilated projective measurement ever an observable one could build?"
@@ -300,7 +300,7 @@
   "Is the product-state assumption between system and probe at the start of a measurement justified, and what replaces complete positivity when it fails?",
   "Can complete positivity of measurement-induced state change be derived from no-signalling or from the requirement that local operations compose with arbitrary ancillas?",
   "Ozawa's model exists mathematically; is there a physical argument that every such probe and coupling can be engineered, or is this the same question as whether every POVM is realizable?",
-  "In theories where the system's algebra is not $B(\\mathcal H)$, such as quantum field theory, does the correspondence between instruments and measurement models survive?"
+  "In theories where the system's algebra is not \\(B(\\mathcal H)\\), such as quantum field theory, does the correspondence between instruments and measurement models survive?"
  ],
  "collapse": [
   "Apart from collapse models, does any interpretation predict a difference that could be measured, even in principle, for example in a reversible Wigner's-friend experiment on a quantum computer?",
@@ -309,9 +309,9 @@
   "Does decoherence make the question of collapse empirically meaningless, or just currently untestable?"
  ],
  "diosi-penrose": [
-  "If the regularization length is a free parameter, is the gravity-collapse idea still falsifiable, or can every null result be absorbed by moving $R_0$?",
+  "If the regularization length is a free parameter, is the gravity-collapse idea still falsifiable, or can every null result be absorbed by moving \\(R_0\\)?",
   "Is there a version of gravity-related collapse that conserves energy exactly and so emits no radiation, and what experiment would test it?",
-  "How would experiments that put mesoscopic masses in superposition, rather than radiation searches, test the collapse time $\\hbar/\\Delta E_G$ directly?",
+  "How would experiments that put mesoscopic masses in superposition, rather than radiation searches, test the collapse time \\(\\hbar/\\Delta E_G\\) directly?",
   "Is it physically meaningful to compute the gravitational self-energy of a superposition before knowing how gravity couples to quantum matter?"
  ],
  "frauchiger-renner": [
@@ -345,14 +345,14 @@
   "Does the derivation survive in infinite dimensions, where the tensor product itself must be chosen among inequivalent completions?"
  ],
  "mip-re": [
-  "Is there an explicit Bell scenario, with a computable gap, separating $C_{qa}$ from $C_{qc}$, and how large can the gap be?",
+  "Is there an explicit Bell scenario, with a computable gap, separating \\(C_{qa}\\) from \\(C_{qc}\\), and how large can the gap be?",
   "Which model does relativistic quantum field theory, built on commuting local algebras, actually realise for spacelike-separated labs, and does the split property force the tensor-product side?",
   "Could any finite-precision experiment ever distinguish the two sets, or is the difference operationally invisible?",
   "How much independent verification does a proof of this length and complexity need before its consequences are treated as established?"
  ],
  "tsirelson-finite": [
   "Is there a physical argument that every laboratory system has an effectively finite-dimensional algebra of accessible observables, which would make the distinction moot?",
-  "How large must the dimension be, as a function of inputs and outputs, to approximate a given commuting-operator correlation to precision $\\varepsilon$, when it can be approximated at all?",
+  "How large must the dimension be, as a function of inputs and outputs, to approximate a given commuting-operator correlation to precision \\(\\varepsilon\\), when it can be approximated at all?",
   "Does the direct-sum decomposition hide a physically meaningful superselection label that both parties share?"
  ],
  "virtual-subsystems": [
@@ -393,7 +393,7 @@
  "ppt": [
   "Why does the partial transpose, which is not a physical operation, carry so much physical information?",
   "What is the volume fraction of PPT entangled states as the dimension grows, and does it matter for typical states?",
-  "Is there a physical principle that explains why $2\\otimes2$ and $2\\otimes3$ are special, or is it an accident of positive maps in low dimension?"
+  "Is there a physical principle that explains why \\(2\\otimes2\\) and \\(2\\otimes3\\) are special, or is it an accident of positive maps in low dimension?"
  ],
  "bound-entanglement": [
   "Is bound entanglement a sign that LOCC is the wrong class of free operations, rather than that some entanglement is inert?",
@@ -402,14 +402,14 @@
  ],
  "npt-bound": [
   "Is the difficulty in proving the conjecture due to the unbounded number of copies, and could a regularisation-free characterisation of distillability exist?",
-  "Could the question be undecidable in the computability sense, given that distillability involves a limit over $n$?",
+  "Could the question be undecidable in the computability sense, given that distillability involves a limit over \\(n\\)?",
   "Would a proof that all NPT states are distillable make PPT the exact boundary of bound entanglement, and what would that say about the role of transposition?",
   "Which numerical evidence, if any, distinguishes the conjecture's truth from slow but positive distillability?"
  ],
  "tsirelson-bound": [
   "Why does the bound equal the value attained by qubits, and why do larger systems not help in this scenario?",
   "Is the Tsirelson bound a consequence of the Hilbert-space inner product, of the complex field, or of something weaker shared with the almost-quantum set?",
-  "How tight are experimental upper bounds on $S$, and could a slight excess over $2\\sqrt2$ be detected at all?"
+  "How tight are experimental upper bounds on \\(S\\), and could a slight excess over \\(2\\sqrt2\\) be detected at all?"
  ],
  "pr-box": [
   "Is no-signalling the right formalisation of relativistic causality for correlations, or should it be strengthened to include constraints on composition of boxes?",
@@ -427,7 +427,7 @@
   "Why should a principle about large collections of systems constrain the correlations of a single pair?"
  ],
  "comm-complexity": [
-  "Is the remaining gap between $0.854$ and $0.908$ closed by any communication-complexity argument, or is it intrinsic to this approach?",
+  "Is the remaining gap between \\(0.854\\) and \\(0.908\\) closed by any communication-complexity argument, or is it intrinsic to this approach?",
   "Why should nature prefer non-trivial communication complexity, and is the principle physical or a statement about our computational world?",
   "Does trivial communication complexity conflict with any established physical principle, such as thermodynamics or relativity?"
  ],
@@ -438,12 +438,12 @@
  ],
  "why-tsirelson": [
   "Should the answer come from correlations alone, or must it involve dynamics, composition or measurement structure?",
-  "If an algebraic structure such as the Hilbert-space inner product fixes $2\\sqrt2$, which physical principle fixes that structure?",
+  "If an algebraic structure such as the Hilbert-space inner product fixes \\(2\\sqrt2\\), which physical principle fixes that structure?",
   "Could the quantum set be selected by thermodynamic or computational constraints rather than information-theoretic ones?",
   "Is it possible that no simple principle exists, and the quantum set is an accident of the specific mathematics nature uses?"
  ],
  "pure-entanglement": [
-  "Is the reversibility of pure-state entanglement a consequence of LOCC or of the asymptotic limit, and how fast does it break down at finite $n$?",
+  "Is the reversibility of pure-state entanglement a consequence of LOCC or of the asymptotic limit, and how fast does it break down at finite \\(n\\)?",
   "Why is the von Neumann entropy of the reduced state, rather than another Rényi entropy, the governing quantity, and what changes under catalytic conversions?",
   "Does the analogy with thermodynamics, where entropy also governs reversible conversions, rest on a shared mathematical structure?"
  ],
@@ -454,10 +454,10 @@
   "Does the absence of a unique measure for mixed states show that entanglement is a family of resources rather than one?"
  ],
  "stone": [
-  "If time evolution were only measurable or only defined for rational $t$, which physical predictions would change, if any?",
+  "If time evolution were only measurable or only defined for rational \\(t\\), which physical predictions would change, if any?",
   "When a Hamiltonian is given as a differential expression on smooth functions, what physical principle, rather than mathematical convenience, selects one self-adjoint extension over another?",
   "Is the self-adjointness of the Hamiltonian an independent postulate, or is it fully explained by demanding a strongly continuous unitary group?",
-  "Does the group law $U(s+t)=U(s)U(t)$ itself encode a hidden assumption of time homogeneity, and what replaces Stone's theorem for time-dependent Hamiltonians with unbounded generators?"
+  "Does the group law \\(U(s+t)=U(s)U(t)\\) itself encode a hidden assumption of time homogeneity, and what replaces Stone's theorem for time-dependent Hamiltonians with unbounded generators?"
  ],
  "unitarity": [
   "Wigner's theorem assumes the state space is the full set of rays; does unitarity still follow if only a subset of pure states is physically preparable?",
@@ -467,7 +467,7 @@
  ],
  "continuous-time": [
   "Can any experiment distinguish a fundamentally discrete time step from a continuous evolution with a large-bandwidth cutoff?",
-  "If the clock defining $t$ is itself a quantum system, does the reduced dynamics of the rest remain exactly unitary, and under what conditions?",
+  "If the clock defining \\(t\\) is itself a quantum system, does the reduced dynamics of the rest remain exactly unitary, and under what conditions?",
   "Which theorems of quantum information, beyond Stone's theorem and Lindblad's theorem, silently use continuity in time?",
   "Do quantum walks and quantum cellular automata recover standard continuous-time field theories in a limit, and what is lost in that limit?"
  ],
@@ -481,7 +481,7 @@
   "Complete positivity is justified by allowing an arbitrary uncorrelated ancilla; if no such ancilla exists in a given situation, what replaces it as the physical constraint?",
   "Why should the matrix-unit basis play any role, and what is the basis-independent physical content of the Choi matrix?",
   "Is there a physical, rather than mathematical, reason why the ancilla dimension needed to detect non-complete positivity equals the input dimension?",
-  "In infinite dimensions or for C*-algebras without a trace, what plays the role of the Choi matrix and what fails?"
+  "In infinite dimensions or for \\(C^*\\)-algebras without a trace, what plays the role of the Choi matrix and what fails?"
  ],
  "cp-correlations": [
   "Is the failure of complete positivity a property of the dynamics, or of our insistence on assigning one map to every initial system state?",
@@ -492,7 +492,7 @@
  "gksl": [
   "Is the Lindblad form a fundamental law for some systems, or always a coarse-grained approximation of a unitary system-bath evolution?",
   "Does complete positivity of a semigroup survive when the secular approximation is dropped, and if not, what does that say about the approximation chain?",
-  "Which physical quantities, such as heat currents or entropy production, are sensitive to the non-uniqueness of the $(H,L_k)$ decomposition?",
+  "Which physical quantities, such as heat currents or entropy production, are sensitive to the non-uniqueness of the \\((H,L_k)\\) decomposition?",
   "What replaces the Lindblad theorem for unbounded generators, and is there a physically motivated domain condition that restores a classification?"
  ],
  "non-markov": [
@@ -538,9 +538,9 @@
   "What does no-deleting imply for the claim that information is lost in black hole evaporation?"
  ],
  "holevo": [
-  "Why is $\\log d$, rather than the continuum of parameters needed to specify a state, the right measure of what a quantum system carries?",
+  "Why is \\(\\log d\\), rather than the continuum of parameters needed to specify a state, the right measure of what a quantum system carries?",
   "Does the Holevo bound carry over unchanged to generalised probabilistic theories, and what feature of quantum theory does it really express?",
-  "For channels where the Holevo quantity is not additive, what is the operational meaning of the single-letter $\\chi$?",
+  "For channels where the Holevo quantity is not additive, what is the operational meaning of the single-letter \\(\\chi\\)?",
   "How should one count the classical communication capacity of a qubit when entanglement is free but its distribution is not?"
  ],
  "schumacher": [
@@ -604,10 +604,10 @@
   "Can the bound be derived purely within quantum information theory, without gravity, and if not, what does gravity add?"
  ],
  "hardy-axioms": [
-  "If the simplicity axiom is removed, is there any consistent theory with $r\\geq 3$ satisfying the remaining four axioms, or do the other axioms already exclude it?",
+  "If the simplicity axiom is removed, is there any consistent theory with \\(r\\geq 3\\) satisfying the remaining four axioms, or do the other axioms already exclude it?",
   "Hardy identifies probabilities with limiting relative frequencies; does the reconstruction need that interpretation, or only a convex structure on states?",
-  "Why should $K$ be finite for a system with finite $N$, and is this an assumption about nature or about what we choose to call a system?",
-  "Does the subspace axiom (a system restricted to $M$ distinguishable states behaves like a system with $N=M$) smuggle in a lattice structure that already points to Hilbert spaces?"
+  "Why should \\(K\\) be finite for a system with finite \\(N\\), and is this an assumption about nature or about what we choose to call a system?",
+  "Does the subspace axiom (a system restricted to \\(M\\) distinguishable states behaves like a system with \\(N=M\\)) smuggle in a lattice structure that already points to Hilbert spaces?"
  ],
  "cdp": [
   "Purification guarantees that ignorance can always be seen as entanglement with an environment; is there an operational experiment that could test purification directly, as opposed to testing its consequences?",
@@ -623,9 +623,9 @@
  ],
  "dakic-brukner": [
   "Is 'at most one bit per elementary system' a physical principle or a definition of what is meant by elementary?",
-  "The title asks whether entanglement is special: if a theory with $d\\neq 3$ balls had no entangled states, would it be ruled out by any principle other than the demand for entanglement?",
+  "The title asks whether entanglement is special: if a theory with \\(d\\neq 3\\) balls had no entangled states, would it be ruled out by any principle other than the demand for entanglement?",
   "How does the derivation extend from qubits to systems of arbitrary finite dimension, and are additional assumptions needed there?",
-  "Could the dimension $d=3$ of the Bloch ball be related to the three dimensions of physical space, or is the coincidence purely formal?"
+  "Could the dimension \\(d=3\\) of the Bloch ball be related to the three dimensions of physical space, or is the coincidence purely formal?"
  ],
  "which-axiom": [
   "Is there a single framework in which all major reconstructions can be stated, so that their axiom sets can be compared as logical statements rather than informally?",
@@ -659,7 +659,7 @@
  ],
  "soler": [
   "What is the physical meaning of an infinite orthonormal sequence, and would a universe with only finite-dimensional systems lose this route to the real, complex and quaternionic numbers?",
-  "Once $\\mathbb{R}$, $\\mathbb{C}$ and $\\mathbb{H}$ are reached, what principle chooses $\\mathbb{C}$ among them, and is it a statement about single systems or about composition?",
+  "Once \\(\\mathbb{R}\\), \\(\\mathbb{C}\\) and \\(\\mathbb{H}\\) are reached, what principle chooses \\(\\mathbb{C}\\) among them, and is it a statement about single systems or about composition?",
   "Why should the propositions of a physical system form an orthomodular lattice with the covering property in the first place?",
   "Does the theorem have an operational counterpart in the GPT framework, connecting lattice axioms to convex state spaces?"
  ],

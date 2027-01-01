@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -17,24 +17,24 @@
 <header class="mast wrap">
 <div class="eyebrow">Numbers &amp; spaces</div>
 <h1>Real QT mimics single systems</h1>
-<p class="claim">A complex Hilbert space of dimension d can be represented as a real one of dimension 2d with a fixed complex structure, reproducing every single-system prediction.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></p>
+<p class="claim">A complex Hilbert space of dimension \(d\) can be represented as a real one of dimension 2d with a fixed complex structure, reproducing every single-system prediction.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></p>
 <div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Can a real Hilbert space reproduce all predictions of complex quantum theory for a single system? The construction views $\mathbb{C}^d$ as $\mathbb{R}^{2d}$ with an operator $J$ satisfying $J^2 = -1$ that represents multiplication by $i$. The question is what $J$ does physically and where the equivalence breaks.</p>
+<p class="lede">Can a real Hilbert space reproduce all predictions of complex quantum theory for a single system? The construction views \(\mathbb{C}^d\) as \(\mathbb{R}^{2d}\) with an operator \(J\) satisfying \(J^2 = -1\) that represents multiplication by \(i\). The question is what \(J\) does physically and where the equivalence breaks.</p>
 <p class="note"><span class="lbl">The question behind it</span> Scalars: why the complex numbers? (<a href="../../questions.md">questions.md</a>, section 1)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>Stueckelberg showed that quantum theory can be written on a real Hilbert space if there is an operator $J$ with $J^2 = -1$ that commutes with all observables. That recovers complex theory, with $J$ playing the role of $i$.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>Realification sends a d-dimensional complex system to a 2d-dimensional real one. Unitaries become orthogonal maps commuting with $J$, and Born probabilities are unchanged, so no single-system experiment can tell the two descriptions apart.</li>
-<li>For composite systems the construction needs one $J$ for the whole system, not one per subsystem, so the simulation is not local. Hardy and Wootters describe real theory as having limited holism: some correlations are invisible to local measurements.<sup><a href="#ref-2">[2]</a></sup></li>
+<li>Stueckelberg showed that quantum theory can be written on a real Hilbert space if there is an operator \(J\) with \(J^2 = -1\) that commutes with all observables. That recovers complex theory, with \(J\) playing the role of \(i\).<sup><a href="#ref-1">[1]</a></sup></li>
+<li>Realification sends a \(d\)-dimensional complex system to a 2d-dimensional real one. Unitaries become orthogonal maps commuting with \(J\), and Born probabilities are unchanged, so no single-system experiment can tell the two descriptions apart.</li>
+<li>For composite systems the construction needs one \(J\) for the whole system, not one per subsystem, so the simulation is not local. Hardy and Wootters describe real theory as having limited holism: some correlations are invisible to local measurements.<sup><a href="#ref-2">[2]</a></sup></li>
 <li>One can simulate complex quantum theory inside real quantum theory by adding a single global rebit that encodes real and imaginary parts and is shared by all parties. This simulation is non-local in the sense that matters for network tests.<sup><a href="#ref-3">[3]</a></sup></li>
 </ul></section>
 <section id="limits"><h2>What it does not say</h2><p>The simulation fails to respect locality for composite systems; that is where real and complex theories split.</p></section>
 <section id="directions"><h2>Research directions</h2><ol class="dirs">
-<li><p>If $J$ must commute with every observable, is it a superselection rule? What physical quantity, if any, does it correspond to?</p></li>
+<li><p>If \(J\) must commute with every observable, is it a superselection rule? What physical quantity, if any, does it correspond to?</p></li>
 <li><p>Is time-reversal symmetry, realized antiunitarily in complex theory, the natural place where the complex structure shows itself physically?</p></li>
-<li><p>Can a real theory with a different rule for composing $J$s reproduce all multipartite complex predictions while staying local?</p></li>
+<li><p>Can a real theory with a different rule for composing \(J\)s reproduce all multipartite complex predictions while staying local?</p></li>
 <li><p>Does the rebit simulation cost something measurable, such as dimension, communication or entanglement, that could be tested directly?</p></li>
 </ol></section>
 <section><h2>Connected problems</h2><ul class="rel">
@@ -55,8 +55,5 @@
 <li id="ref-3">Renou et al. (2021). <i>Quantum theory based on real numbers can be experimentally falsified</i>. Nature 600, 625 (2021)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>

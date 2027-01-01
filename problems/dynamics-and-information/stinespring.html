@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,11 +22,11 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#limits">What it does not say</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Given a completely positive map $\Phi$ from a C*-algebra into the bounded operators on a Hilbert space, can it be written as a *-representation followed by compression by an operator? In quantum information this becomes: is every quantum channel a unitary interaction with an environment prepared in a fixed state, followed by discarding the environment?</p>
+<p class="lede">Given a completely positive map \(\Phi\) from a \(C^*\)-algebra into the bounded operators on a Hilbert space, can it be written as a *-representation followed by compression by an operator? In quantum information this becomes: is every quantum channel a unitary interaction with an environment prepared in a fixed state, followed by discarding the environment?</p>
 <p class="note"><span class="lbl">The question behind it</span> Dynamics and channels (<a href="../../questions.md">questions.md</a>, section 9)</p></section>
 <section id="known"><h2>What is known</h2><ul class="res">
-<li>Stinespring&#x27;s theorem: a map $\Phi:A\to B(H)$ on a unital C*-algebra is completely positive if and only if $\Phi(a)=V^*\pi(a)V$ for some representation $\pi$ of $A$ on a Hilbert space $K$ and bounded $V:H\to K$. For unital $\Phi$, $V$ is an isometry.<sup><a href="#ref-1">[1]</a></sup></li>
-<li>In finite dimensions, a channel from $d_A$- to $d_B$-dimensional systems has an isometric dilation $V:\mathbb{C}^{d_A}\to\mathbb{C}^{d_B}\otimes\mathbb{C}^{r}$ with $\rho\mapsto\operatorname{tr}_E(V\rho V^*)$, where the minimal environment dimension $r$ equals the Kraus rank, which is at most $d_Ad_B$.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></li>
+<li>Stinespring&#x27;s theorem: a map \(\Phi:A\to B(H)\) on a unital \(C^*\)-algebra is completely positive if and only if \(\Phi(a)=V^*\pi(a)V\) for some representation \(\pi\) of \(A\) on a Hilbert space \(K\) and bounded \(V:H\to K\). For unital \(\Phi\), \(V\) is an isometry.<sup><a href="#ref-1">[1]</a></sup></li>
+<li>In finite dimensions, a channel from \(d_A\)- to \(d_B\)-dimensional systems has an isometric dilation \(V:\mathbb{C}^{d_A}\to\mathbb{C}^{d_B}\otimes\mathbb{C}^{r}\) with \(\rho\mapsto\operatorname{tr}_E(V\rho V^*)\), where the minimal environment dimension \(r\) equals the Kraus rank, which is at most \(d_Ad_B\).<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></li>
 <li>The minimal dilation is unique up to a unitary on the environment, and any two dilations are related by a partial isometry on the environment. This makes the complementary channel to the environment well defined up to such an isometry.<sup><a href="#ref-1">[1]</a></sup></li>
 <li>Every isometric dilation extends to a unitary on system plus environment with the environment initialised in a fixed pure state, which is the usual physical reading of the theorem.</li>
 </ul></section>
@@ -50,12 +50,9 @@
 <li><a href="../reconstructions-and-tests/physics-vs-math.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-4.8L4.8,0L0,4.8L-4.8,0Z" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>Physics or convention?</span><small>Reconstructions &amp; tests</small></a></li>
 </ul></section>
 <section><h2>Sources</h2><ol class="srcs">
-<li id="ref-1">Stinespring (1955). <i>Positive functions on C*-algebras</i>. Proc. Amer. Math. Soc. 6, 211 (1955)</li>
+<li id="ref-1">Stinespring (1955). <i>Positive functions on \(C^*\)-algebras</i>. Proc. Amer. Math. Soc. 6, 211 (1955)</li>
 <li id="ref-2">Choi (1975). <i>Completely positive linear maps on complex matrices</i>. Linear Algebra Appl. 10, 285 (1975)</li>
 </ol></section>
 </main><footer class="wrap">A status summarises what the cited literature proves or claims. It is not a verdict on interpretation.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>try{renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false})}catch(e){}</script>
 </body>
 </html>
