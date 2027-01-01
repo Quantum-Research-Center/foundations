@@ -21,7 +21,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      # Writes branches/index.html. If it fails, the committed page is published.
+        with:
+          fetch-depth: 0  # Inspect the studies on the other branches for the homepage.
+      # Refresh the directory and the homepage links. Keep the committed pages on failure.
       - name: Refresh the list of active branches
         continue-on-error: true
         run: python3 build_branches.py
@@ -38,7 +40,14 @@ jobs:
             [ "$id" = index ] && continue
             to="../../$f"
             mkdir -p "_site/problems/$id"
-            echo "<!doctype html><meta charset=utf-8><title>Moved</title><meta http-equiv=refresh content='1;url=$to'><script>location.replace('$to'+location.hash)</script><a href='$to'>This page has moved</a>" > "_site/problems/$id/index.html"
+            cat > "_site/problems/$id/index.html" <<EOF
+          <!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved</title>
+          <meta name="viewport" content="width=device-width, initial-scale=1">
+          <link rel="stylesheet" href="../style.css">
+          <meta http-equiv="refresh" content="1;url=$to">
+          <script>location.replace('$to'+location.hash)</script></head>
+          <body><p class="wrap"><a href="$to">This page has moved</a></p></body></html>
+          EOF
           done
           touch _site/.nojekyll
       # The studies on the other branches, and the page that lists them. Pushing a branch does not start this workflow;
@@ -48,11 +57,8 @@ jobs:
         uses: Quantum-Research-Center/research/.github/actions/active-branches@main
         with:
           site: _site
-      # The bar, breadcrumb and appearance setting of quantumresearch.center, on every page that is not a redirect.
-      # The site builds both files (scripts/project_bar.py in its repository) and a change there needs no deploy here.
-      - name: Add the site's bar
-        run: |
-          grep -rLZiE --include='*.html' 'http-equiv="?refresh' _site | xargs -0 sed -i 's#</head>#<link rel="stylesheet" href="/assets/project-bar.css"><script src="/assets/project-bar.js" data-project="Quantum foundations"></script></head>#'
+      - name: Add the center's logo, favicon and site bar
+        run: python3 brand_pages.py _site
       - uses: actions/configure-pages@v6
         with:
           enablement: true

@@ -10,3 +10,6 @@
 nav.crumbs{flex-wrap:wrap;align-items:center;row-gap:8px}
 nav.crumbs .site-logo{margin-right:10px}
 @media (max-width:640px){nav.crumbs .site-logo{flex-basis:100%;margin:0 0 6px}}
+/* The shared bar's stylesheet hides the local logo even if its script never runs. */
+body:not(:has(>header.site-bar)) nav .site-logo{display:inline-flex!important}
+body:not(:has(>header.site-bar)) header.mast nav.home{display:block!important}

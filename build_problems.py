@@ -145,6 +145,9 @@ LOGO = ('<a class="site-logo" href="https://quantumresearch.center/">'
         '<rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg>'
         '<span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a>')
 
+FAVICON = '<link rel="icon" href="{root}assets/icon.svg" type="image/svg+xml">'
+LOGO_CSS = '<link rel="stylesheet" href="{root}assets/logo.css">'
+
 HEAD = """<!doctype html>
 <html lang="en">
 <head>
@@ -154,9 +157,7 @@ HEAD = """<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="{css}">
-<link rel="icon" href="{root}assets/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="{root}assets/logo.css">
-""" + MATHJAX + """
+""" + "\n".join((FAVICON, LOGO_CSS, MATHJAX)) + """
 </head>
 <body>
 """
