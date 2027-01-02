@@ -1,0 +1,20 @@
+{
+ "title": "Must amplitudes be complex?",
+ "domain": "Numbers and spaces",
+ "question": "Must the amplitudes of quantum theory be complex numbers, or could real or quaternionic numbers give the same predictions?",
+ "why": "Every later structure of the theory, from the inner product to states, measurement and composition, is built over the numbers that amplitudes take, so the framework settles this first.",
+ "first": "State the candidate conditions, such as local tomography and the tensor-product rule for independent sources, and check which of them rule out real and quaternionic amplitudes.",
+ "done": "A stated physical condition is shown to single out the complex numbers, or a real or quaternionic theory is shown to match every prediction.",
+ "fixes": "The number field of amplitudes, the state space as a vector space over it, and the condition that picks the field.",
+ "stage": "question",
+ "opened": "2027-01-02",
+ "updated": "2027-01-02",
+ "results": [],
+ "open": [],
+ "log": [
+  {
+   "date": "2027-01-02",
+   "text": "The question was chosen and the branch opened."
+  }
+ ]
+}
